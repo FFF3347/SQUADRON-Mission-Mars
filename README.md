@@ -25,6 +25,13 @@ Le prototype comporte un mode enfant, des ennemis, des tirs, un boss et une musi
 - Textures procédurales de roche, sable et strates directement dans le shader WebGL, sans images externes.
 - L'édition reste entièrement autonome dans `index.html`.
 
+## Correctif 1.2 — stabilité de l'image
+
+- Projection avec découpage de proximité réel, sans écrasement des sommets derrière la caméra.
+- Textures de terrain ancrées aux coordonnées du monde pour éviter qu'elles glissent lorsque le canyon défile.
+- Détails procéduraux adoucis à distance pour limiter le scintillement et les bavures.
+- Les rochers et le sol utilisent seuls le matériau rocheux ; le vaisseau et les objets mobiles n'en héritent plus.
+
 ## Développement et état
 
 - Le jeu tient dans un unique fichier `index.html`.
