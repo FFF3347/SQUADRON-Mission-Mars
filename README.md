@@ -32,6 +32,16 @@ Le prototype comporte un mode enfant, des ennemis, des tirs, un boss et une musi
 - Détails procéduraux adoucis à distance pour limiter le scintillement et les bavures.
 - Les rochers et le sol utilisent seuls le matériau rocheux ; le vaisseau et les objets mobiles n'en héritent plus.
 
+## Version 1.5 — campagne Mars + Europa
+
+- **Couloir deux fois plus large :** la largeur de tous les biomes et la plage latérale de pilotage ont été multipliées par deux.
+- **Victoire cinématique :** caméra orbitale à **360° autour du vaisseau** pendant 6,6 secondes après chaque boss.
+- **Mission 2 — Europa :** lancement automatique après la victoire sur Mars, avec palette glacée, aiguilles de glace, installations scientifiques, grande silhouette de Jupiter, nouveau boss plus résistant et tonalité musicale adaptée.
+- Le score et les cibles détruites sont conservés entre les deux missions ; une victoire finale termine la campagne.
+- Le jeu conserve son fonctionnement autonome et la touche M ainsi que le bouton TEST / SON.
+
+**À vérifier en navigateur :** cadrage du vaisseau pendant la rotation, rendu des décors d'Europa, commandes, son et transitions complètes.
+
 ## Version 1.4 — Décors martiens enrichis
 
 La mission progresse désormais à travers six zones :
