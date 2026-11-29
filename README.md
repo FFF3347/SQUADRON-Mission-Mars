@@ -32,6 +32,19 @@ Le prototype comporte un mode enfant, des ennemis, des tirs, un boss et une musi
 - Détails procéduraux adoucis à distance pour limiter le scintillement et les bavures.
 - Les rochers et le sol utilisent seuls le matériau rocheux ; le vaisseau et les objets mobiles n'en héritent plus.
 
+## Version 1.4 — Décors martiens enrichis
+
+La mission progresse désormais à travers six zones :
+
+1. **Entrée du canyon** — reliefs ouverts et rochers bas.
+2. **Gorges étroites** — falaises rapprochées et arches élevées.
+3. **Aiguilles rocheuses** — pics minéraux, colonnes et passages sous arches.
+4. **Avant-poste ennemi** — plateformes, antennes radar et structures industrielles.
+5. **Bassin des tempêtes** — zone plus ouverte, dunes et épaves.
+6. **Forteresse martienne** — fortifications, pylônes et approche du boss.
+
+Le profil du canyon varie progressivement entre les zones. Les éléments de décor sont liés aux segments de terrain pour conserver une position stable pendant le défilement. Cette mise à jour ne modifie pas le moteur audio ni le pilotage. Vérification visuelle sur navigateur toujours requise.
+
 ## Développement et état
 
 - Le jeu tient dans un unique fichier `index.html`.
