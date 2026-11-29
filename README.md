@@ -19,6 +19,12 @@ Ouvrir `index.html` dans un navigateur récent avec WebGL activé. Aucun serveur
 
 Le prototype comporte un mode enfant, des ennemis, des tirs, un boss et une musique générative.
 
+## Mise à jour 1.1 — terrain et rendu
+
+- Défilement du canyon corrigé pour stabiliser les raccords des segments et rochers.
+- Textures procédurales de roche, sable et strates directement dans le shader WebGL, sans images externes.
+- L'édition reste entièrement autonome dans `index.html`.
+
 ## Développement et état
 
 - Le jeu tient dans un unique fichier `index.html`.
