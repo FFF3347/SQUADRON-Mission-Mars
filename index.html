@@ -68,6 +68,18 @@ function landscape(){
   }
   prev=row;
   if(zz>5||zz<-216||((id%2)+2)%2)continue;
+  // Europa uses separate glacier formations, fissures and scientific outposts.
+  if(level===2){
+   const iceSeed=id*37+881,iceSide=hash(iceSeed)>.5?1:-1;
+   const iceX=iceSide*(Math.max(19,env.width*.72)+hash(iceSeed+1)*8);
+   if(n===0||n===1){if(id%3===0)rockNeedle(iceX,zz,iceSeed,true);}
+   else if(n===2){if(id%2===0){rockNeedle(iceX,zz,iceSeed,true);rockNeedle(iceX+iceSide*3,zz-2,iceSeed+7,false)}}
+   else if(n===3){if(id%4===0)basePlatform(iceX,zz,iceSeed);else if(id%3===0)antenna(iceX,zz,iceSeed);}
+   else if(n===4){if(id%3===0)for(let blade=0;blade<3;blade++)jewel(iceX+iceSide*blade*2,-2.4,zz-blade*1.5,1.2+blade*.3,3+hash(iceSeed+blade)*3,1.2,C.sand);}
+   else{if(id%3===0)basePlatform(iceX,zz,iceSeed);if(id%7===0){box(-30,4,zz,3,16,4,C.metal,C.sand);box(30,4,zz,3,16,4,C.metal,C.sand);box(0,12,zz,61,2,3,C.metalDark,C.metal)}}
+   continue;
+  }
+
   const seed=id*19+412,side=hash(seed)>.5?1:-1;
   const x=side*(Math.max(18,env.width*.7)+hash(seed+1)*9);
   if(n===0){
@@ -97,12 +109,19 @@ function landscape(){
   const seed=k+71,x=(k-6)*15,zz=-205+hash(seed)*16;
   cone(x,-7,zz,9+hash(seed+2)*7,13+hash(seed+3)*17,C.shadow,5);
  }
+ // Europa: enormous striped Jupiter looming beyond the frozen horizon.
+ if(level===2){
+  const jz=-211;for(let i=0;i<32;i++){const a=i*Math.PI/16,b=(i+1)*Math.PI/16;
+   const col=i%4===0?[.82,.63,.47]:i%4===1?[.92,.79,.60]:i%4===2?[.65,.54,.48]:[.83,.75,.62];
+   tri([-25,23,jz],[-25+17*Math.cos(a),23+17*Math.sin(a),jz],[-25+17*Math.cos(b),23+17*Math.sin(b),jz],col);
+  }
+ }
  const sunZ=-215;for(let i=0;i<14;i++){const a=i*Math.PI/7,b=(i+1)*Math.PI/7;
  tri([23,22,sunZ],[23+9*Math.cos(a),22+9*Math.sin(a),sunZ],[23+9*Math.cos(b),22+9*Math.sin(b),sunZ],C.bright)}
 }
 let level=1,victoryTimer=0,sceneZone=0;let state='menu',easy=false,muted=false,player,bullets,foeBullets,enemies,particles,boss,spawnTimer,elapsed,distance,total=0,score=0,kills=0,boostEnergy=100,camX=0,camY=2,messageUntil=0,fireTimer=0,invulnerable=0,rumble=0,high=0;try{high=Number(localStorage.getItem('lowlight_squadron_mars_high')||0)}catch{}
 function reset(nextLevel=1,keepProgress=false){const previousScore=score,previousKills=kills;level=nextLevel;setPlanetPalette(level);victoryTimer=0;player={x:0,y:1.1,z:2,vx:0,vy:0,hp:100,roll:0,pitch:0,yaw:0};bullets=[];foeBullets=[];enemies=[];particles=[];boss=null;spawnTimer=1.5;elapsed=0;distance=0;sceneZone=0;score=keepProgress?previousScore:0;kills=keepProgress?previousKills:0;boostEnergy=100;camX=0;camY=2;fireTimer=0;invulnerable=0;rumble=0;messageUntil=0;msg.classList.remove('show');$('bossbar').style.display='none';$('score').textContent='000000';$('phase').textContent='01';$('kills').innerHTML='00 <span style="font-size:11px;color:#ffb88c">CIBLES</span>';updateHUD();}
-function showMenu(){state='menu';menu.style.display='flex';pause.style.display='none';end.style.display='none';hud.style.display='none';$('bossbar').style.display='none';audioStop()}function begin(){reset();$('right').querySelector('.small').innerHTML='MISSION MARS / <span id="phase">01</span>';state='playing';menu.style.display='none';pause.style.display='none';end.style.display='none';hud.style.display='block';banner('MISSION 01 — MARS CANYON',3.5);audioInit();musicClock=0;beat=0;}function togglePause(){if(state==='playing'){state='paused';pause.style.display='flex'}else if(state==='paused'){state='playing';pause.style.display='none';last=performance.now()}}function finish(success){if(success&&level===1){state='victory';victoryTimer=0;enemies.length=0;foeBullets.length=0;bullets.length=0;particles.length=0;banner('VICTOIRE — TOUR D’HONNEUR 360°',7);audioWin(true);$('bossbar').style.display='none';return;}state='ended';end.style.display='flex';hud.style.display='none';$('endLabel').textContent=success?'MISSION ACCOMPLIE':'MISSION ÉCHOUÉE';$('endTitle').textContent=success?'VICTOIRE !':'VAISSEAU PERDU';$('endDetail').textContent='Score : '+score.toLocaleString('fr-FR')+' · Cibles détruites : '+kills+' · Record : '+Math.max(score,high).toLocaleString('fr-FR');if(score>high){high=score;try{localStorage.setItem('lowlight_squadron_mars_high',String(high))}catch{}}audioWin(success)}function banner(txt,dur=2.3){msg.textContent=txt;msg.classList.add('show');messageUntil=total+dur}function updateHUD(){$('shieldfill').style.width=player.hp+'%';$('boostfill').style.width=boostEnergy+'%';$('score').textContent=String(score).padStart(6,'0');$('kills').innerHTML=String(kills).padStart(2,'0')+' <span style="font-size:11px;color:#ffb88c">CIBLES</span>';if(boss){$('bossbar').style.display='block';$('bossfill').style.width=Math.max(0,boss.hp/boss.max*100)+'%'}else $('bossbar').style.display='none'}
+function showMenu(){state='menu';menu.style.display='flex';pause.style.display='none';end.style.display='none';hud.style.display='none';$('bossbar').style.display='none';audioStop()}function begin(){reset();$('right').querySelector('.small').innerHTML='MISSION MARS / <span id="phase">01</span>';state='playing';menu.style.display='none';pause.style.display='none';end.style.display='none';hud.style.display='block';banner('MISSION 01 — MARS CANYON',3.5);audioInit();musicClock=0;beat=0;}function togglePause(){if(state==='playing'){state='paused';pause.style.display='flex'}else if(state==='paused'){state='playing';pause.style.display='none';last=performance.now()}}function finish(success){if(success){state='victory';victoryTimer=0;enemies.length=0;foeBullets.length=0;bullets.length=0;particles.length=0;banner(level===1?'VICTOIRE — CAP SUR EUROPA':'VICTOIRE — CAMPAGNE ACHEVÉE',7);audioWin(true);$('bossbar').style.display='none';return;}state='ended';end.style.display='flex';hud.style.display='none';$('endLabel').textContent=success?'MISSION ACCOMPLIE':'MISSION ÉCHOUÉE';$('endTitle').textContent=success?'VICTOIRE !':'VAISSEAU PERDU';$('endDetail').textContent='Score : '+score.toLocaleString('fr-FR')+' · Cibles détruites : '+kills+' · Record : '+Math.max(score,high).toLocaleString('fr-FR');if(score>high){high=score;try{localStorage.setItem('lowlight_squadron_mars_high',String(high))}catch{}}audioWin(success)}function banner(txt,dur=2.3){msg.textContent=txt;msg.classList.add('show');messageUntil=total+dur}function updateHUD(){$('shieldfill').style.width=player.hp+'%';$('boostfill').style.width=boostEnergy+'%';$('score').textContent=String(score).padStart(6,'0');$('kills').innerHTML=String(kills).padStart(2,'0')+' <span style="font-size:11px;color:#ffb88c">CIBLES</span>';if(boss){$('bossbar').style.display='block';$('bossfill').style.width=Math.max(0,boss.hp/boss.max*100)+'%'}else $('bossbar').style.display='none'}
 $('start').onclick=begin;$('easy').onclick=()=>{easy=!easy;$('easy').textContent='MODE ENFANT : '+(easy?'OUI':'NON');$('easy').style.borderColor=easy?'#a7ffe0':'#835969'};$('resume').onclick=togglePause;$('restartPause').onclick=begin;$('menuPause').onclick=showMenu;$('again').onclick=begin;$('endMenu').onclick=showMenu;
 function gamepad(){const p=navigator.getGamepads?.()[0];if(!p)return {x:0,y:0,fire:false,boost:false};let x=p.axes[0]||0,y=p.axes[1]||0;return{x:Math.abs(x)>.14?x:0,y:Math.abs(y)>.14?-y:0,fire:p.buttons[0]?.pressed||p.buttons[7]?.pressed,boost:p.buttons[1]?.pressed||p.buttons[6]?.pressed}}
 function spawn(type,x,y,z){const size=type==='turret'?1.25:type==='fighter'?1.35:.85;enemies.push({type,x,y,z,homeX:x,hp:type==='fighter'?5:type==='turret'?4:2,size,t:Math.random()*6,cool:1+Math.random()*2,phase:Math.random()*7})}
@@ -194,6 +213,6 @@ audioButton.addEventListener('click',()=>{
  if(ac&&ac.state==='running')play();else if(ac){ac.resume().then(play).catch(e=>{audioError=String(e);audioLabel()})}
 });
 audioLabel();
-let last=performance.now();function loop(t){const dt=Math.min(.05,Math.max(0,(t-last)/1000));last=t;let boosted=false;if(state==='playing')boosted=update(dt);else if(state==='victory'){victoryTimer+=dt;total+=dt; if(victoryTimer>=6.6){reset(2,true);state='playing';$('right').querySelector('.small').innerHTML='MISSION EUROPA / <span id="phase">01</span>';banner('MISSION 02 — EUROPA / GLACIERS',4);musicClock=0;beat=0;}}else total+=dt*.23;drawWorld(boosted);requestAnimationFrame(loop)}reset();requestAnimationFrame(loop);document.addEventListener('visibilitychange',()=>{if(document.hidden&&state==='playing')togglePause()});
+let last=performance.now();function loop(t){const dt=Math.min(.05,Math.max(0,(t-last)/1000));last=t;let boosted=false;if(state==='playing')boosted=update(dt);else if(state==='victory'){victoryTimer+=dt;total+=dt; if(victoryTimer>=6.6){if(level===1){reset(2,true);state='playing';$('right').querySelector('.small').innerHTML='MISSION EUROPA / <span id="phase">01</span>';banner('MISSION 02 — EUROPA / GLACIERS',4);musicClock=0;beat=0;}else{state='ended';end.style.display='flex';hud.style.display='none';$('endLabel').textContent='CAMPAGNE TERMINÉE';$('endTitle').textContent='VICTOIRE !';$('endDetail').textContent='Mars et Europa libérées · Score : '+score.toLocaleString('fr-FR')+' · Cibles : '+kills;if(score>high){high=score;try{localStorage.setItem('lowlight_squadron_mars_high',String(high))}catch{}}}}}else total+=dt*.23;drawWorld(boosted);requestAnimationFrame(loop)}reset();requestAnimationFrame(loop);document.addEventListener('visibilitychange',()=>{if(document.hidden&&state==='playing')togglePause()});
 })();
 </script></body></html>
