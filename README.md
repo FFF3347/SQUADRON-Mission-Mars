@@ -1,0 +1,39 @@
+# LOWLIGHT — SQUADRON: Mission Mars
+
+Prototype autonome de **shoot'em up spatial 3D arcade**, dans un canyon martien.
+
+## Jouer
+
+Ouvrir `index.html` dans un navigateur récent avec WebGL activé. Aucun serveur ou téléchargement de ressources externes n'est requis.
+
+### Commandes
+
+| Touche | Action |
+|---|---|
+| Flèches / WASD | Piloter |
+| Espace | Laser |
+| Maj | Boost |
+| P | Pause |
+| M | Son |
+| Échap | Menu |
+
+Le prototype comporte un mode enfant, des ennemis, des tirs, un boss et une musique générative.
+
+## Développement et état
+
+- Le jeu tient dans un unique fichier `index.html`.
+- La syntaxe JavaScript a été vérifiée.
+- Les tests de rendu et de gameplay dans un navigateur n'ont pas pu être menés à leur terme dans l'environnement de test ; la jouabilité réelle doit être validée.
+- Dépôt actuellement privé ; GitHub Pages peut nécessiter une modification de visibilité selon l'abonnement GitHub.
+
+## Attribution
+
+Projet inspiré de l'univers de **[LOWLIGHT par Kevin Ngo](https://github.com/kevintngo/lowlight)**, dont la licence MIT est conservée dans [LICENSE](LICENSE). Cette nouvelle déclinaison n'est pas un fork GitHub formel de l'original et ne revendique aucune affiliation avec Star Fox ou Nintendo.
+
+---
+
+# English
+
+**LOWLIGHT — SQUADRON: Mission Mars** is a self-contained 3D arcade space shooter prototype. Open `index.html` in a modern WebGL-enabled browser. Arrow keys/WASD steer; Space shoots; Shift boosts; P pauses; M mutes; Escape returns to the menu.
+
+This is an independent fan-made derivative concept acknowledging Kevin Ngo's MIT-licensed LOWLIGHT project. Visual, audio, and gameplay testing is still required.
