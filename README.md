@@ -32,6 +32,19 @@ Le prototype comporte un mode enfant, des ennemis, des tirs, un boss et une musi
 - Détails procéduraux adoucis à distance pour limiter le scintillement et les bavures.
 - Les rochers et le sol utilisent seuls le matériau rocheux ; le vaisseau et les objets mobiles n'en héritent plus.
 
+## Version 1.6 — Reliefs procéduraux et optimisation
+
+- **Relief fractal stable** : reliefs plus organiques obtenus par trois couches de bruit lissé (inspiration FastNoise, sans dépendance externe).
+- **Géométries réutilisables** : le maillage de chaque portion fixe de terrain, ses rochers et ses installations est calculé une seule fois et conservé en cache pendant son passage à l'écran.
+- **LOD distant** : les portions de terrain éloignées utilisent une grille transversale plus légère ; les zones rapprochées conservent leurs détails.
+- **Cache borné** : les portions qui quittent le champ sont libérées pour éviter une croissance permanente de la mémoire.
+- **Tampon WebGL réutilisé** : la zone mémoire pour les sommets est redimensionnée seulement lorsqu'elle devient insuffisante ; les mises à jour utilisent `bufferSubData`.
+- **Fonctionnalités préservées** : Mars, Europa, musique, contrôles et rotation de victoire à 360°.
+
+L'architecture reste un seul `index.html` autonome. Il s'agit d'une implémentation maison inspirée des principes des outils cités, **pas** d'une intégration de FastNoise2, de meshoptimizer ou de Terrain3D.
+
+**Validation restante** : essais WebGL réels, stabilité des textures aux jonctions, performances et restitution audio sur le matériel cible.
+
 ## Version 1.5 — campagne Mars + Europa
 
 - **Couloir deux fois plus large :** la largeur de tous les biomes et la plage latérale de pilotage ont été multipliées par deux.
