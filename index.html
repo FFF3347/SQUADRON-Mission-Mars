@@ -251,8 +251,8 @@ function audioWin(ok){if(!ac)return;for(let i=0;i<7;i++)tone((ok?[220,277,330,44
 function audioStop(){musicNextAt=0}
 function audioStep(dt,isBoss,boosted){
  if(!ac||muted||ac.state!=='running'||state!=='playing')return;
- musicClock-=dt;if(musicClock>0)return;
- musicClock=isBoss?.18:.255;
+ const now=ac.currentTime;if(now<musicNextAt)return;
+ musicNextAt=now+(isBoss?.18:.255);
  const sequence=[0,3,7,10,7,3,5,12,0,5,8,12,15,12,8,5],n=sequence[beat%sequence.length];
  const root=isBoss?(level===2?123.47:110):(level===2?164.81:146.83),lead=root*Math.pow(2,n/12);
  tone(lead*2,.23,isBoss?.13:.11,'sawtooth',0,musicBus);
@@ -260,7 +260,6 @@ function audioStep(dt,isBoss,boosted){
  if(beat%4===0){tone(root*.5,.52,.18,'sawtooth',0,musicBus,.72);tone(root*1.5,.8,.095,'sine',0,musicBus)}
  if(beat%2===0)tone(isBoss?97:115,.11,.105,'triangle',0,musicBus,.57);
  if(isBoss&&beat%3===0)tone(220,.12,.11,'square',0,musicBus,.63);
- if(boosted&&beat%3===0)tone(320,.09,.08,'square',0,musicBus,.63);
  beat++;
 }
 audioButton.addEventListener('click',()=>{
