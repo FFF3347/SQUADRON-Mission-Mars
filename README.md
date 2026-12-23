@@ -1,5 +1,12 @@
 # LOWLIGHT — SQUADRON: Mission Mars
 
+## Version 1.7 — boost hyperespace
+
+- **Accélération du gameplay :** le boost multiplie la vitesse de simulation par 2,25 (défilement, ennemis, tirs, boss et animations).
+- **Effet hyperespace :** surimpression animée et traînées cyan en 3D qui traversent le champ de vision.
+- **Réacteurs et commandes conservés :** clavier, manette et joystick tactile utilisent toujours la même commande de boost.
+- La jauge se vide à son rythme habituel, indépendamment de l'accélération du jeu.
+
 Prototype autonome de **shoot'em up spatial 3D arcade**, dans un canyon martien.
 
 ## Jouer
