@@ -1,5 +1,55 @@
 # LOWLIGHT — SQUADRON: Mission Mars
 
+## Version 2.9 — ponts ancrés, textures suivant la structure, musique actuelle
+
+- **Ponts et arches ancrés :** piliers enterrés sous le terrain échantillonné autour de leur emprise, semelles enterrées, poutre qui monte avec les parois du canyon et arche supprimée quand les parois sont trop hautes. L'arche sans piliers de l'avant-poste a disparu. Aiguilles rocheuses, antennes, plateformes, épaves et cristaux sont aussi posés sur le terrain échantillonné.
+- **Textures suivant la structure 3D :** projection triplanaire en coordonnées monde réelles (x, hauteur, progression de mission) pour le terrain et les structures, échelle cohérente par matériau, plus aucun glissement lié au défilement ni retournement d'orientation sur les pentes. UV attachées aux objets pour vaisseaux et boss, fondu vers les UV pendant la rotation de victoire. Atlas procédural léger conservé, qualité adaptative conservée.
+- **Musique encore plus moderne :** 808 saturées syncopées avec glissandos, basse reese désaccordée, kick punchy, caisse claire doublée d'un clap, charley en doubles-croches avec ouvertures en contretemps et rolls trap, sidechain plus profond et rapide, lead supersaw, arpèges gatés, silence pré-drop et montée de caisse claire avant le drop, tempos relevés. Identité héroïque conservée, aucun asset externe.
+- Marqueur **V2.9** visible au menu et dans le HUD, validation iPhone avant merge.
+
+## Version 2.8 — musique modernisée
+
+- Production moderne, identité héroïque escadron conservée : sidechain léger sous le kick, basse synthé punchy avec sub et filtre d'attaque, drums trap et breakbeat dosés (rolls de charley, ghost notes, kick syncopé), arpèges synthwave en doubles-croches à haute intensité.
+- Pads larges enrichis en 7e et 9e, réverbération générée en code, écho pointé synchronisé au tempo, lead expressif avec vibrato et glissando en début de phrase, accords plaqués en contretemps.
+- Montées (risers) en fin de phrase, impacts et drops au début des phrases boss, couches dynamiques selon l'intensité, limiteur renforcé pour iPhone. Aucun asset externe, bouton TEST / SON et touche M conservés.
+- Marqueur **V2.8** visible au menu et dans le HUD, validation iPhone avant merge.
+
+## Version 2.7 — finition production console
+
+- Logo studio fictif original **LOWLIGHT WORKS**, letterbox cinématique, titres de chapitre, transitions en fondu, portraits radio colorés pour NOVA, ORION et VEGA, bips radio synthétisés, traînées de réacteur, lens flare discret et vibrations haptiques si l'appareil les propose.
+- Sauvegarde locale de la progression, reprise de campagne, médailles et rangs S/A/B/C, écran de résultats, galerie des boss vaincus, mode Arcade score ×2, tutoriel intégré et options qualité/accessibilité persistantes.
+- Aucune marque, aucun logo et aucun asset PlayStation ou Star Fox copiés : identité, noms et visuels originaux, tout généré en code.
+- Marqueur **V2.7** visible au menu et dans le HUD.
+
+## Version 2.6 — accueil, boss variés, niveau spatial et méga-boss
+
+- **Accueil élaboré :** titre animé, planète, étoiles, escadron en formation, briefing Mars, présentation de NOVA, ORION et VEGA, menu Jouer / Reprise rapide / Carte galactique / Mode enfant / Son / Crédits. Introduction scénarisée d'environ 12 secondes, appels radio, passage en un tap, animations réduites si le système le demande.
+- **Boss distincts, phases 66 % et 33 %, point faible exposé, barre segmentée :** Mars tourelles destructibles puis cœur ; Europa noyau de glace qui se fissure et invoque des drones ; Lune anneau rotatif et tirs radiaux avec brèche ; Titan cônes lance-missiles à tête chercheuse lente ; Io trois modules orbitaux destructibles ; Encelade geysers télégraphiés qui masquent et repoussent.
+- **Niveau spatial original :** après Encelade, ceinture d'astéroïdes destructibles en gravité nulle, planète en fond, puis tranchée d'une station orbitale géante, tourelles et cœur de station. Aucun asset ni design copié d'une franchise existante. Accès rapide depuis l'accueil : **TEST : NIVEAU ESPACE**.
+- **Méga-boss final :** introduction théâtrale, alerte, obscurcissement, musique coupée puis montée, escadron radio, silhouette immense, nom affiché, quatre modules destructibles, attaques radiales, murs de tirs avec brèche, missiles lents, renforts, point faible et fanfare de victoire. Accès rapide : **TEST : BOSS FINAL**.
+- Marqueur **V2.6** visible au menu et dans le HUD. Mode enfant conservé, validation iPhone avant merge.
+
+## Version 2.2 — textures 32 bits légères
+
+- Atlas procédural unique 512×256 généré en canvas au démarrage, environ 0,7 Mo avec mipmaps : roche stratifiée, sable, glace fissurée, métal, panneaux de coque, technologie sombre et cristal. Aucun asset externe.
+- Normales par face, éclairage directionnel et hémisphérique, spéculaire Phong léger, relief simulé par le canal alpha de l'atlas, rim light cartoon, brouillard exponentiel, étalonnage et vignettage.
+- Qualité adaptative selon le FPS mesuré : DPR 1,75 / 1,35 / 1,05 et détail shader réduit si nécessaire, pour garder la légèreté sur iPhone.
+
+## Version 2.1 — musique dynamique enrichie
+
+- Le style synthétique héroïque d'origine est conservé, mais la boucle de 16 notes devient une partition adaptative de 4 mesures : progression i–VI–III–VII, pad harmonique, basse suivant les accords, arpèges et batterie synthétisée (kick, caisse claire, charley).
+- Chaque monde a sa tonalité, son tempo et son timbre : Mars ré mineur, Europa mi mineur cristallin, Lune do mineur dépouillé, Titan fa mineur chaud, Io sol mineur plus agressif, Encelade la mineur lumineux.
+- L'intensité monte progressivement avec les zones, la pression ennemie, le combo, le boost et le boss, sans changement brutal de tempo. Signal d'alerte boss, fanfare d'escadron pendant la victoire 360°, écho généré en code et limiteur de bus pour éviter la saturation sur iPhone.
+- Aucun asset audio externe, aucune licence tierce : tout est synthétisé en WebAudio après interaction, bouton TEST / SON et touche M conservés.
+- Marqueur **V2.1** visible au menu et dans le HUD.
+
+## Version 2.0 — lots 0+1 : debug visuel et consistance
+
+- **Lot 0, debug visuel :** caméra clampée au couloir du canyon, plus aucune géométrie dessinée derrière le joueur (z > 8), plan proche relevé, LOD sans saut, tourelles posées au sol, victoire 360° recentrée avec fondu du terrain et easing.
+- **Lot 1, consistance :** missions de 2 min 30 avant boss, spawn scénarisé en formations et vagues (lignes, V, colonnes, croix, tourelles, champs d'astéroïdes/cristaux, convois), mini-événements par zone, power-ups réparation / tir triple / boost, multiplicateur de score ×1 à ×5, difficulté graduée par monde. Le boost accélère le défilement sans raccourcir le minuteur de mission. Mode enfant conservé.
+- **Escadron ami (inspiration Star Fox) :** NOVA, ORION et VEGA décollent en formation au début de chaque mission, appels radio courts, dispersion après environ 11 s, retour en formation de victoire pendant la rotation 360°. Vaisseaux non hostiles, aucun tir possible sur eux, couleurs distinctes.
+- Marqueur **V2.0** visible au menu et dans le HUD.
+
 ## Version 1.7 — boost hyperespace
 
 - **Accélération du gameplay :** le boost multiplie la vitesse de simulation par 2,25 (défilement, ennemis, tirs, boss et animations).
