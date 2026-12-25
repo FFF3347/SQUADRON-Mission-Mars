@@ -3,8 +3,8 @@
 <style>
 *{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#090714;color:#fff;font-family:system-ui,Segoe UI,Arial,sans-serif}canvas{position:absolute;inset:0;width:100%;height:100%;display:block}#hud{position:absolute;inset:0;pointer-events:none;display:none}#top{display:flex;justify-content:space-between;align-items:flex-start;padding:18px 22px;text-shadow:0 2px 5px #000}#stat{min-width:160px}.small{font-size:11px;letter-spacing:2px;color:#ffcba4;font-weight:700}#shield{width:160px;height:10px;margin:5px 0 8px;border:1px solid #ffd2ad;background:#221623;border-radius:6px;overflow:hidden}#shieldfill{width:100%;height:100%;background:linear-gradient(90deg,#3cddfb,#b2fcff);transition:width .2s}.nums{font-size:22px;font-weight:800;letter-spacing:1px}#right{text-align:right}#boostbar{width:110px;height:7px;background:#3a2030;border:1px solid #ddaa80;margin:5px 0 0 auto}#boostfill{width:100%;height:100%;background:#ffbc5b}#msg{position:absolute;left:50%;top:19%;transform:translateX(-50%);text-align:center;font-weight:900;letter-spacing:3px;font-size:clamp(18px,3vw,36px);color:#ffe8c8;text-shadow:0 0 20px #e75322,0 4px 9px black;opacity:0;transition:opacity .18s;white-space:nowrap}#msg.show{opacity:1}#radio{position:absolute;left:22px;bottom:64px;max-width:min(420px,80vw);background:#0b1626cc;border:1px solid #6fd8ff88;border-left:4px solid #6fd8ff;border-radius:8px;padding:9px 12px;font-size:13px;letter-spacing:.4px;color:#dff6ff;opacity:0;transition:opacity .2s}#radio.show{opacity:1}#squad{position:absolute;left:14px;bottom:44px;display:flex;gap:6px;font-size:10px;letter-spacing:.08em}.squad-chip{padding:4px 7px;border:1px solid currentColor;border-radius:999px;background:rgba(5,10,25,.55)}.squad-chip.down{opacity:.35;text-decoration:line-through}#radio b{color:#8cecff;letter-spacing:1.5px}#bossbar{position:absolute;left:50%;top:72px;transform:translateX(-50%);width:min(330px,45vw);display:none}#bossbar label{font-size:11px;letter-spacing:3px;color:#ff9f91}#bossmeter{height:10px;border:1px solid #ff968d;background:#2b1b2c;margin-top:4px}#bossfill{width:100%;height:100%;background:linear-gradient(90deg,#fc3c41,#ffc65e)}#bottom{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);text-align:center;font-size:12px;letter-spacing:1px;color:#fff8;text-shadow:1px 2px 4px black;white-space:nowrap}
 #galaxyMap{display:none;background:radial-gradient(ellipse at 50% 42%,#182b4b 0%,#10152d 42%,#070914 100%);z-index:6}#galaxyMap .panel{width:min(760px,96vw);padding:clamp(16px,3vw,30px);background:linear-gradient(145deg,#101d39f2,#080d20f5);border-color:#68c9e977}#galaxyMap .eyebrow{color:#8cecff}#galaxyMap .heading{font-size:clamp(25px,5vw,42px);margin:8px 0}#galaxyMap .story{margin:8px auto 12px;font-size:13px}#starChart{position:relative;width:100%;height:clamp(235px,43vh,340px);margin:12px auto 8px;overflow:hidden;border:1px solid #6bb9df55;border-radius:13px;background:radial-gradient(ellipse at 50% 50%,#263d6533,transparent 65%),repeating-radial-gradient(ellipse at 50% 50%,transparent 0 58px,#78b9df12 59px 60px),linear-gradient(135deg,#080e20,#101b35)}#starChart:before{content:'';position:absolute;inset:0;background-image:radial-gradient(1px 1px at 8% 18%,#fff 99%,transparent),radial-gradient(1px 1px at 21% 73%,#9eeaff 99%,transparent),radial-gradient(2px 2px at 77% 22%,#fff 99%,transparent),radial-gradient(1px 1px at 88% 81%,#fff 99%,transparent),radial-gradient(1px 1px at 53% 13%,#fff 99%,transparent),radial-gradient(1px 1px at 41% 86%,#fff 99%,transparent);background-size:100% 100%}#starChart svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.star-route{fill:none;stroke:#5b92c8;stroke-width:.7;stroke-dasharray:2 2;opacity:.8}.star-route.active{stroke:#8cf3ff;stroke-width:1.35;stroke-dasharray:3 1;filter:drop-shadow(0 0 2px #4bdcff)}.planet-node{position:absolute;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:3px;min-width:55px;color:#b9c9e5;font-size:10px;font-weight:800;letter-spacing:1px;text-shadow:0 1px 5px #000}.planet-orb{width:24px;height:24px;border-radius:50%;border:1px solid #a7c8e8;background:radial-gradient(circle at 30% 28%,#fff,#9b8c91 22%,#4c526b 66%,#151c36);box-shadow:0 0 12px #76bce855}.planet-node.done .planet-orb{border-color:#76edc8;box-shadow:0 0 13px #49e8c988}.planet-node.current{color:#fff}.planet-node.current .planet-orb{width:31px;height:31px;background:radial-gradient(circle at 30% 25%,#fff2c8,#f28a55 30%,#8d3c42 70%,#321e39);box-shadow:0 0 20px #ff956c}.planet-node.target{color:#a5f5ff}.planet-node.target .planet-orb{width:34px;height:34px;border:2px solid #9df8ff;background:radial-gradient(circle at 30% 25%,#fff,#8cecff 28%,#2876b5 70%,#102445);box-shadow:0 0 22px #59eaff;animation:targetPulse 1.5s ease-in-out infinite alternate}.planet-node .tag{font-size:8px;color:#8cecff;letter-spacing:1.4px}@keyframes targetPulse{to{box-shadow:0 0 30px #59eaff,0 0 8px #fff}}#mapStatus{display:flex;justify-content:center;gap:clamp(10px,4vw,30px);flex-wrap:wrap;font-size:11px;letter-spacing:1.5px;color:#d7eaff}#mapStatus strong{color:#fff}#mapStatus .arrow{color:#83f0ff;font-size:16px}@media(max-height:520px){#starChart{height:190px}#galaxyMap .panel{padding:12px}#galaxyMap .story{display:none}#galaxyMap .buttons{margin:10px auto}}.screen{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,#09091abb,#150919ed);z-index:4;padding:18px}#pause,#end{display:none}.panel{width:min(650px,94vw);max-height:95vh;overflow:auto;background:linear-gradient(145deg,#2b1924f0,#090c21f4);border:1px solid #ee936a85;border-radius:18px;box-shadow:0 20px 95px #0009,0 0 35px #9d4b3318;padding:clamp(22px,5vw,48px);text-align:center}.eyebrow{font-size:12px;letter-spacing:5px;color:#ffab82}.heading{font-size:clamp(32px,7vw,58px);letter-spacing:3px;line-height:1.06;margin:14px 0 3px;font-weight:900}.accent{color:#ff8b5c}h2{margin:16px 0}p{color:#dbc4c0;line-height:1.55}.story{font-size:15px;max-width:460px;margin:18px auto}.buttons{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px auto}button{font:inherit;cursor:pointer;border:1px solid #f8a67d;border-radius:9px;background:#d65b42;color:white;padding:13px 23px;font-weight:750;letter-spacing:1px}button:hover{filter:brightness(1.15)}button.secondary{background:#251a31;border-color:#835969}.chip{display:inline-block;border:1px solid #a06f66;color:#ffceae;border-radius:6px;padding:5px 10px;font-size:11px;letter-spacing:1px;margin:4px}.controls{margin:15px 0 0;font-size:13px;color:#ceb5b3}.controls strong{color:#fff}.warning{color:#ffdaac;font-size:12px}
-@media(pointer:coarse),(any-pointer:coarse),(max-width:650px){#bottom{display:none}#top{padding:10px 13px}.nums{font-size:18px}#soundbar{bottom:181px;right:6px}}
-#soundbar{position:absolute;bottom:48px;right:14px;pointer-events:auto;display:flex;align-items:center;gap:7px;background:#101626e3;border:1px solid #66b8c466;border-radius:9px;padding:6px 8px;color:#e1faff;font-size:11px;letter-spacing:.3px;z-index:3}#soundbar button{padding:6px 10px;font-size:11px;background:#176779;border:1px solid #8ad9df}#audioStatus{min-width:75px;text-align:center}@media(pointer:coarse),(any-pointer:coarse),(max-width:650px){#soundbar{bottom:190px;right:6px}}@media(max-width:480px) and (orientation:portrait){#soundbar{bottom:245px;right:6px}}#fallback{position:absolute;inset:0;background:#100c1c;display:none;z-index:10;padding:30px;text-align:center;align-content:center}\n#hyperspace{position:fixed;inset:-15%;z-index:2;pointer-events:none;opacity:0;display:none;background:repeating-linear-gradient(90deg,transparent 0 7%,#8ceeff22 7.1% 7.25%,transparent 7.4% 14%),radial-gradient(ellipse at center,transparent 28%,#4bdcff18 70%,#7ceaff35 100%);mix-blend-mode:screen;transform:perspective(500px) scaleX(.85);}\n#hyperspace.active{display:block;opacity:1;animation:hyperWarp .22s linear infinite;}\n@keyframes hyperWarp{0%{transform:perspective(500px) scaleX(.78) translateX(-1.5%);filter:brightness(1.1)}50%{transform:perspective(500px) scaleX(1.12) translateX(1.5%);filter:brightness(1.8)}100%{transform:perspective(500px) scaleX(.78) translateX(-1.5%);filter:brightness(1.1)}}
+@media(pointer:coarse),(any-pointer:coarse),(max-width:650px){#bottom{display:none}#top{padding:10px 13px}.nums{font-size:18px}}
+#fallback{position:absolute;inset:0;background:#100c1c;display:none;z-index:10;padding:30px;text-align:center;align-content:center}\n#hyperspace{position:fixed;inset:-15%;z-index:2;pointer-events:none;opacity:0;display:none;background:repeating-linear-gradient(90deg,transparent 0 7%,#8ceeff22 7.1% 7.25%,transparent 7.4% 14%),radial-gradient(ellipse at center,transparent 28%,#4bdcff18 70%,#7ceaff35 100%);mix-blend-mode:screen;transform:perspective(500px) scaleX(.85);}\n#hyperspace.active{display:block;opacity:1;animation:hyperWarp .22s linear infinite;}\n@keyframes hyperWarp{0%{transform:perspective(500px) scaleX(.78) translateX(-1.5%);filter:brightness(1.1)}50%{transform:perspective(500px) scaleX(1.12) translateX(1.5%);filter:brightness(1.8)}100%{transform:perspective(500px) scaleX(.78) translateX(-1.5%);filter:brightness(1.1)}}
 
 #menu{background:linear-gradient(180deg,#05081655,#160919aa 58%,#090714e8);overflow:hidden}
 #menu .panel{width:min(920px,97vw);max-height:98vh;padding:clamp(14px,3vw,34px);background:linear-gradient(145deg,#1c1838d9,#090c21e8);backdrop-filter:blur(3px)}
@@ -70,7 +70,7 @@ button:focus-visible{outline:3px solid #8cecff;outline-offset:2px}
 @keyframes creditsScroll{from{transform:translateY(18px)}to{transform:translateY(-55px)}}
 @media(prefers-reduced-motion:reduce){.credits-scroll{animation:none}#letterboxTop,#letterboxBottom,#chapter{transition:none}}
 </style></head><body><canvas id="gl"></canvas><div id="hyperspace" aria-hidden="true"></div><div id="lensflare" aria-hidden="true"></div><div id="letterboxTop"></div><div id="letterboxBottom"></div><div id="chapter" aria-live="polite"><small id="chapterKicker"></small><div id="chapterTitle"></div></div><div id="tutorial"></div><div id="results" aria-live="polite"></div><div id="fade"></div><div id="fallback">Ce navigateur n'a pas permis d'initialiser WebGL. Essaie Chrome ou Edge avec l'accélération graphique activée.</div>
-<div id="hud"><div id="top"><div id="stat"><div class="small">BOUCLIER</div><div id="shield"><div id="shieldfill"></div></div><div class="small">SCORE</div><div class="nums" id="score">000000</div></div><div id="right"><div class="small">MISSION MARS / <span id="phase">01</span></div><div class="nums" id="kills">00 <span style="font-size:11px;color:#ffb88c">CIBLES</span></div><div class="small" style="margin-top:7px">BOOST</div><div id="boostbar"><div id="boostfill"></div></div></div></div><div id="bossbar"><label id="bossLabel">BOSS</label><div id="bossmeter"><div id="bossfill"></div><div id="bossSegments"></div></div></div><div id="msg"></div><div id="radio"></div><div id="squad" aria-label="État de l’escadron"></div><div id="soundbar"><span id="audioStatus">SON : PRÊT</span><button id="audioButton" type="button">TEST / SON</button></div><div id="bottom">V3.1 · FLÈCHES / WASD · PILOTAGE &nbsp; | &nbsp; ESPACE · LASER &nbsp; | &nbsp; MAJ · BOOST &nbsp; | &nbsp; P · PAUSE &nbsp; | &nbsp; M · SON</div></div>
+<div id="hud"><div id="top"><div id="stat"><div class="small">BOUCLIER</div><div id="shield"><div id="shieldfill"></div></div><div class="small">SCORE</div><div class="nums" id="score">000000</div></div><div id="right"><div class="small">MISSION MARS / <span id="phase">01</span></div><div class="nums" id="kills">00 <span style="font-size:11px;color:#ffb88c">CIBLES</span></div><div class="small" style="margin-top:7px">BOOST</div><div id="boostbar"><div id="boostfill"></div></div></div></div><div id="bossbar"><label id="bossLabel">BOSS</label><div id="bossmeter"><div id="bossfill"></div><div id="bossSegments"></div></div></div><div id="msg"></div><div id="radio"></div><div id="squad" aria-label="État de l’escadron"></div><div id="bottom">V3.2 · FLÈCHES / WASD · PILOTAGE &nbsp; | &nbsp; ESPACE · LASER &nbsp; | &nbsp; MAJ · BOOST &nbsp; | &nbsp; P · PAUSE &nbsp; | &nbsp; M · SON</div></div>
 <div id="menu" class="screen"><div class="panel">
 <div class="title-art" aria-hidden="true"><div class="squadron-art"><div class="ship-art vega"></div><div class="ship-art nova"></div><div class="ship-art leader"></div><div class="ship-art orion"></div></div></div>
 <div class="logo-lockup"><div id="studioLogo">LOWLIGHT <span>WORKS</span> · PRÉSENTE</div><div class="eyebrow">LOWLIGHT UNIVERSE / ÉPISODE 01</div><div class="heading">LOWLIGHT<br><span class="accent">SQUADRON</span></div><div style="letter-spacing:5px;color:#ffd9b5;margin-top:8px;font-size:14px">MISSION MARS — CAMPAGNE SYSTÈME SOLAIRE</div></div>
@@ -87,16 +87,16 @@ button:focus-visible{outline:3px solid #8cecff;outline-offset:2px}
 <button id="quickStart" type="button">REPRISE RAPIDE</button>
 <button id="menuMap" class="secondary" type="button">CARTE GALACTIQUE</button>
 <button id="easy" class="secondary" type="button" aria-pressed="false">MODE ENFANT : NON</button>
-<button id="menuSound" class="secondary" type="button">SON : TESTER</button>
+<button id="menuSound" class="secondary" type="button">SON : ON</button>
 <button id="menuCredits" class="secondary" type="button" aria-expanded="false">CRÉDITS</button>
 <button id="continueCampaign" type="button">CONTINUER LA CAMPAGNE</button><button id="arcadeMode" type="button">MODE ARCADE SCORE ×2</button><button id="menuOptions" class="secondary" type="button" aria-expanded="false">OPTIONS / ACCESSIBILITÉ</button><button id="menuGallery" class="secondary" type="button" aria-expanded="false">GALERIE BOSS</button><button id="testSpace" class="secondary" type="button">TEST : NIVEAU ESPACE</button><button id="testMega" class="secondary" type="button">TEST : BOSS FINAL</button>
 </nav>
 <div id="optionsPanel"><label>Qualité graphique <select id="optQuality"><option value="auto">Automatique adaptative</option><option value="2">Haute</option><option value="1">Équilibrée</option><option value="0">Éco iPhone</option></select></label><label>Vibrations haptiques <input id="optHaptics" type="checkbox" checked></label><label>Tutoriel intégré <input id="optTutorial" type="checkbox" checked></label><label>Réduire les flashs <input id="optFlashes" type="checkbox"></label></div>
 <div id="galleryPanel"><h3 style="margin:0 0 9px;color:#8cecff;letter-spacing:2px">GALERIE DES BOSS</h3><div class="gallery-grid" id="galleryGrid"></div></div>
-<div id="credits" tabindex="-1"><div class="credits-scroll"><strong>LOWLIGHT SQUADRON</strong> — jeu WebGL autonome, aucun asset externe. Musique, textures et vaisseaux générés en code. Inspiration arcade escadron, sans asset copié. Conception et développement : projet FFF3347. Version V3.1, validation iPhone en cours.<br><br>Musique, textures, vaisseaux et station générés en code.<br>Merci à l’escadron NOVA, ORION et VEGA.</div></div>
+<div id="credits" tabindex="-1"><div class="credits-scroll"><strong>LOWLIGHT SQUADRON</strong> — jeu WebGL autonome, aucun asset externe. Musique, textures et vaisseaux générés en code. Inspiration arcade escadron, sans asset copié. Conception et développement : projet FFF3347. Version V3.2, validation iPhone en cours.<br><br>Musique, textures, vaisseaux et station générés en code.<br>Merci à l’escadron NOVA, ORION et VEGA.</div></div>
 <div><span class="chip">6 MONDES + ESPACE + MÉGA-BOSS</span><span class="chip">ESCADRON RADIO</span><span class="chip">BOSS VARIÉS</span><span class="chip">MUSIQUE DYNAMIQUE</span><span class="chip">TEXTURES 32 BITS</span></div>
 <div class="controls"><strong>Flèches / WASD</strong> pilotage · <strong>Espace</strong> tirs · <strong>Maj</strong> boost · <strong>P</strong> pause · <strong>M</strong> son · <strong>Manette</strong> compatible · joystick tactile Orbital</div>
-<p class="warning">Version V3.1 — finition production console, résultats et sauvegarde · Fichier autonome · Audio activé après interaction</p>
+<p class="warning">Version V3.2 — finition production console, résultats et sauvegarde · Fichier autonome · Audio activé après interaction</p>
 </div></div>
 <div id="intro" role="dialog" aria-modal="true" aria-labelledby="introTitle"><div class="intro-card">
 <div class="intro-kicker" id="introKicker">TRANSMISSION ESCADRON</div><div id="introTitle">DÉCOLLAGE</div>
@@ -304,7 +304,7 @@ const shipMesh=[[[0,.12,-2.15],[-.55,-.18,1],[.55,-.18,1],C.metal],[[0,.62,.5],[
 function drawShip(x,y,z,roll,pitch,yaw,scale=1,boost=false,hostile=false,tint=null){const oldOrigin=textureOrigin;textureOrigin=[x,y,z];for(const [a,b,c,col] of shipMesh)tri(transform(a,x,y,z,roll,pitch,yaw,scale),transform(b,x,y,z,roll,pitch,yaw,scale),transform(c,x,y,z,roll,pitch,yaw,scale),hostile?(col===C.glass?C.red:C.enemy):tint?(col===C.glass?[1,1,1]:col===C.metal?tint:col===C.metalDark?[tint[0]*.45,tint[1]*.45,tint[2]*.55]:col):col,col===C.glass?6:5);textureOrigin=oldOrigin;const len=(boost?1.9:.7)*(0.72+Math.sin(total*24)*.16)*scale;for(const side of [-1,1]){const p=transform([side*.65,-.17,1.06],x,y,z,roll,pitch,yaw,scale);const q=transform([side*.65,-.17,1.06+len],x,y,z,roll,pitch,yaw,scale);const l=transform([side*.85,-.17,1.06],x,y,z,roll,pitch,yaw,scale);tri(p,q,l,hostile?C.red:C.cyan);tri(l,q,transform([side*.65,.08,1.06],x,y,z,roll,pitch,yaw,scale),C.engine)}}
 function hash(n){const s=Math.sin(n*127.1+23.7)*43758.5453;return s-Math.floor(s)}function smooth(n){return n*n*(3-2*n)}function ridge(x,z){return .65*Math.sin(z*.018+x*.2)+1.8*Math.sin(z*.007+x*.34)}
 const ZONE_NAMES=['ENTRÉE DU CANYON','GORGES ÉTROITES','AIGUILLES ROCHEUSES','AVANT-POSTE ENNEMI','BASSIN DES TEMPÊTES','FORTERESSE MARTIENNE'];
-const ZONE_LENGTH=850;const MISSION_TIME=150;const VERSION="V3.1";
+const ZONE_LENGTH=850;const MISSION_TIME=150;const VERSION="V3.2";
 const SPACE_ZONE_NAMES=['CEINTURE D’ASTÉROÏDES','CEINTURE DENSE','APPROCHE DE LA STATION','BALISES D’ENTRÉE','TRANCHÉE DE LA STATION','CŒUR DE LA STATION'];
 // Long, eased asteroid-belt -> station-trench approach (about 53 s at cruise
 // speed, longer while the mid-approach scroll dip is active). Everything that
@@ -466,10 +466,11 @@ function landscape(){
   return;
  }
  const base=Math.floor(distance/TILE_STEP),remainder=distance%TILE_STEP;
- const visibleKeys=new Set();
+ const visibleKeys=new Set();let nearestEdge=-Infinity;
  for(let i=1;i<32;i++){
   const id=base+22-i,zz=-226+i*TILE_STEP+remainder;
   if(zz>8||zz<-220)continue;
+  if(zz>nearestEdge)nearestEdge=zz;
   const lod=0,key=level+':'+id+':'+lod;
   visibleKeys.add(key);
   let tile=terrainTiles.get(key);
@@ -478,6 +479,28 @@ function landscape(){
    verts.push(tile[k],tile[k+1],tile[k+2]+zz,tile[k+3],tile[k+4],tile[k+5],tile[k+6],tile[k+7],tile[k+8],tile[k+9],tile[k+10],tile[k+11]);
   }
   tris+=tile.length/36;
+ }
+ // Foreground apron: tiles stop at zz<=8 while their front edge can sit up to
+ // one tile step (10 units) short of the camera, leaving a flat untextured
+ // band at the bottom of portrait screens. Extend the same terrain surface
+ // (same heights, colours and triplanar texture, no set pieces) from the
+ // nearest tile edge right up to the camera so the ground always fills the
+ // bottom of the frame.
+ if(state!=='victory'&&nearestEdge<9.4){
+  const oldPass=terrainPass,oldOrigin=textureOrigin;terrainPass=true;textureOrigin=[0,0,distance];
+  const z0=nearestEdge,z1=9.4,steps=3;
+  for(let k=0;k<steps;k++){
+   const za=z0+(z1-z0)*k/steps,zb=z0+(z1-z0)*(k+1)/steps;
+   const pa=Math.max(0,distance-za),pb=Math.max(0,distance-zb);
+   const envA=biome(pa),centerA=canyonCenter(pa),n=zoneFor(pa);
+   for(let j=0;j<12;j++){
+    const xa=(j-6)*TILE_WIDTH,xb=(j-5)*TILE_WIDTH,mid=(xa+xb)/2;
+    const wall=Math.abs(mid-centerA)>envA.width*.65;
+    let col=wall?[C.rust,C.sand2,C.rock,C.shadow,C.sand,C.metalDark][n]:[C.ground,C.sand,C.sand2,C.ground,C.sand,C.ground][n];
+    quad([xa,terrainHeightAt(xa,pa),za],[xb,terrainHeightAt(xb,pa),za],[xb,terrainHeightAt(xb,pb),zb],[xa,terrainHeightAt(xa,pb),zb],col);
+   }
+  }
+  terrainPass=oldPass;textureOrigin=oldOrigin;
  }
  // Bound cache memory: never retain tiles that are no longer in the camera window.
  if(terrainTiles.size>90){for(const key of terrainTiles.keys())if(!visibleKeys.has(key))terrainTiles.delete(key)}
@@ -521,12 +544,43 @@ const INTRO_STEPS=[
  {t:6,k:'OBJECTIF',title:'LA FORTERESSE',text:'VEGA — Au bout du canyon, détruis d’abord les deux tourelles. Le cœur ne s’exposera qu’ensuite.'},
  {t:9,k:'PRÊT AU COMBAT',title:'À TOI DE PILOTER',text:'NOVA — Joystick et tir à deux pouces. On se disperse après le décollage… Bonne chasse, SQUADRON !'}
 ];
+// Cinematic intro score: same D-minor i-VI-III-VII harmony and modern palette
+// as the in-game music (detuned pads, sub bass, soft kick, supersaw lead,
+// riser into the mission), replacing the old chiptune triangle blips. One
+// 3-second cue per briefing step, building toward takeoff.
+function introScore(step){
+ if(!ac||muted||ac.state!=='running')return;
+ const w=WORLD_MUSIC[1],t0=ac.currentTime+.03,chord=w.chords[step%4],root=w.root+chord[0];
+ // Wide detuned pad, slow attack, low-passed: strings/synth bed, not 8-bit.
+ chord.forEach((n,i)=>{const f=midiHz(root+12+n);
+  toneAt(f,t0,3.4,.020+step*.004,'sawtooth',duckBus,0,i%2?.38:-.38,1500+step*350,.85);
+  toneAt(f*1.0045,t0,3.4,.013,'sawtooth',duckBus,0,i%2?-.3:.3,1200+step*300,1.0);
+  toneAt(f/2,t0,3.4,.010,'triangle',duckBus,0,0,900,.7)});
+ // Sub bass root and fifth, modern weight under the briefing voices.
+ bassAt(root-12,t0,2.9,.11+step*.02,.5);
+ bass808At(root-12,t0+1.5,1.3,.10+step*.02,root-5);
+ // Heartbeat kick that firms up into a pulse by the last step.
+ kickAt(t0,.10+step*.025);kickAt(t0+1.5,.08+step*.025);
+ if(step>=2){kickAt(t0+.75,.06);kickAt(t0+2.25,.07);hatAt(t0+1.5,.014,true,.2)}
+ if(step>=3){snareAt(t0+1.5,.05);hatAt(t0+2.25,.016,true,-.2)}
+ // Heroic supersaw lead motif, one phrase per step, answering upward.
+ const motif=[[12,null,15],[19,null,15],[12,19,22],[24,19,15]][step%4];
+ motif.forEach((n,i)=>{if(n===null)return;const f=midiHz(w.root+12+n),tt=t0+.25+i*.95;
+  toneAt(f,tt,1.15,.040+step*.006,'sawtooth',duckBus,0,-.1,3200,.06,.006,.94);
+  toneAt(f*1.0058,tt,1.05,.018,'sawtooth',duckBus,0,-.36,3600,.07,.005,.94);
+  toneAt(f*.9942,tt,1.05,.018,'sawtooth',duckBus,0,.32,3600,.07,.005,.94);
+  toneAt(f*2.005,tt,.8,.010,'triangle',duckBus,0,.14,5200,.04,.004,0)});
+ // Sparse shimmer, quiet and high, texture rather than melody.
+ [0,7,12,19].forEach((n,i)=>toneAt(midiHz(root+24+n),t0+.5+i*.62,.7,.006,'triangle',duckBus,0,i%2?.4:-.4,6000,.02));
+ // Final step: riser and impact hand over to the mission music drop.
+ if(step>=3){riserAt(t0+1.6,1.35,.06);impactAt(t0+2.95,.16)}
+}
 function startIntro(){audioInit();state='intro';introTimer=0;introStep=-1;menu.style.display='none';hud.style.display='none';$('intro').style.display='flex';reset(1);updateIntro(0);last=performance.now()}
 function updateIntro(dt){
  introTimer+=dt;total+=dt;distance+=dt*13;
  let step=0;for(let i=0;i<INTRO_STEPS.length;i++)if(introTimer>=INTRO_STEPS[i].t)step=i;
  if(step!==introStep){introStep=step;const q=INTRO_STEPS[step];$('introKicker').textContent=q.k;$('introTitle').textContent=q.title;$('introText').textContent=q.text;
-  if(ac&&!muted&&ac.state==='running'){const w=WORLD_MUSIC[1];[0,7,12].forEach((n,i)=>tone(midiHz(w.root+12+n),.32,.055,'triangle',i*.13,musicBus))}}
+  introScore(step)}
  $('introFill').style.width=Math.min(100,introTimer/12*100)+'%';
  updateWingmen(dt);
  if(introTimer>=12)begin();
@@ -535,7 +589,7 @@ $('continueFlight').onclick=()=>{if(state!=='map')return;if(mapFromMenu)showMenu
 $('start').onclick=startIntro;$('quickStart').onclick=begin;$('skipIntro').onclick=e=>{e.stopPropagation();begin()};$('intro').onclick=()=>{if(state==='intro')begin()};
 $('menuMap').onclick=()=>{reset(1);showGalaxyMap(true)};
 $('easy').onclick=()=>{easy=!easy;$('easy').textContent='MODE ENFANT : '+(easy?'OUI':'NON');$('easy').setAttribute('aria-pressed',String(easy));$('easy').style.borderColor=easy?'#a7ffe0':'#835969'};
-$('menuSound').onclick=()=>{audioInit();const b=document.getElementById('audioButton');if(b)b.click();$('menuSound').textContent=muted?'SON : OFF':'SON : ON'};
+$('menuSound').onclick=()=>{toggleMute();$('menuSound').textContent=muted?'SON : OFF':'SON : ON'};
 $('menuCredits').onclick=()=>{const c=$('credits'),open=c.style.display!=='block';c.style.display=open?'block':'none';$('menuCredits').setAttribute('aria-expanded',String(open));if(open)c.focus()};
 $('testSpace').onclick=()=>beginSpaceTest();$('testMega').onclick=()=>beginMegaTest();
 $('skipMega').onclick=()=>{if(state==='megaIntro')startMegaBossFight()};
@@ -854,13 +908,12 @@ if(state==='victory'){
 }
 const count=verts.length;if(vertexStaging.length<count){vertexStaging=new Float32Array(Math.ceil(count*1.3));gl.bindBuffer(gl.ARRAY_BUFFER,vbo);gl.bufferData(gl.ARRAY_BUFFER,vertexStaging.byteLength,gl.DYNAMIC_DRAW)}vertexStaging.set(verts);gl.bindBuffer(gl.ARRAY_BUFFER,vbo);gl.bufferSubData(gl.ARRAY_BUFFER,0,vertexStaging.subarray(0,count));bindVertexLayout();gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,textureAtlas);gl.uniform1i(uAtlas,0);gl.uniform1f(uQuality,qualityLevel);gl.uniform2f(uResolution,W,H);gl.uniform1f(uTime,total);gl.uniform1f(uWorld,level);gl.uniform1f(uTexBlend,state==='victory'?Math.min(1,victoryTimer/1.6):0);const cameraX=state==='victory'?0:camX+(rumble?Math.sin(total*110)*rumble*.1:0),cameraY=state==='victory'?0:camY;gl.uniform3f(uCam,cameraX,cameraY,11);gl.uniform1f(uAspect,W/H);const approachDraw=spaceApproach(),fogBase=PLANETS[level]?.fog||PLANETS[1].fog,fogNow=level===7?mixColor(fogBase,[.05,.08,.18],approachDraw*.55):fogBase,bgBase=PLANETS[level]?.bg||PLANETS[1].bg;gl.uniform3f(uFog,...fogNow);gl.uniform1f(uScroll,distance);gl.uniform1f(uLight,1-.1*Math.sin(Math.PI*approachDraw));gl.clearColor(bgBase[0]*(1-.35*approachDraw),bgBase[1]*(1-.25*approachDraw),bgBase[2]*(1-.1*approachDraw),bgBase[3]);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.drawArrays(gl.TRIANGLES,0,tris*3)}
 // Web Audio instruments and self-contained arcade soundtrack. All audio starts from a user gesture.
-// V3.1 assumes current production while keeping the heroic squadron identity:
+// V3.2 assumes current production while keeping the heroic squadron identity:
 // saturated 808s with glides, detuned reese bass, punchy kick/clap, 16th-note
 // hats with trap rolls, deep fast sidechain, supersaw lead, gated arpeggios,
 // pre-drop gaps and drops. No external asset.
 let ac,master,musicBus,duckBus,drumBus,sfxBus,musicFilter,noiseBuffer,echoDelay,bassDrive,musicNextAt=0,beat=0,audioError="";
 let musicIntensity=.32,musicTempo=118,musicBossSeen=false;
-const audioStatus=document.getElementById('audioStatus'),audioButton=document.getElementById('audioButton');
 // root = tonic MIDI note. chords = [root offset, third] for i–VI–III–VII in each world.
 const WORLD_MUSIC=[null,
  {root:50,bpm:128,chords:[[0,3,10,14],[-4,4,11,14],[3,4,11,14],[-2,4,11,14]],lead:'sawtooth',cutoff:2600,arp:.72}, // Mars, D minor
@@ -872,7 +925,7 @@ const WORLD_MUSIC=[null,
  {root:45,bpm:132,chords:[[0,3,10,14],[-4,4,11,14],[3,4,11,14],[-2,4,11,14]],lead:'square',cutoff:3600,arp:1} // Orbite, A minor, driving space arp
 ];
 const midiHz=m=>440*Math.pow(2,(m-69)/12);
-function audioLabel(){if(!audioStatus)return;audioStatus.textContent=audioError?'SON : ERREUR':muted?'SON : OFF':!ac?'SON : PRÊT':ac.state==='running'?'SON : ON':'SON : BLOQUÉ';audioStatus.title=audioError||(!ac?'Démarre la mission ou clique sur TEST / SON':'État audio : '+ac.state)}
+function audioLabel(){const b=document.getElementById('menuSound');if(b)b.textContent=muted?'SON : OFF':'SON : ON'}
 function audioInit(){
  try{
   if(!ac){
@@ -1079,14 +1132,6 @@ function audioStep(dt,isBoss,boosted){
   beat=(beat+1)%64;
  }
 }
-audioButton.addEventListener('click',()=>{
- if(muted)muted=false;
- audioInit();
- if(master&&ac)master.gain.setTargetAtTime(.72,ac.currentTime,.02);
- // audible test cue played directly after a deliberate user action
- const play=()=>{if(ac&&ac.state==='running'){const w=WORLD_MUSIC[level]||WORLD_MUSIC[1];[0,7,12,16].forEach((n,i)=>tone(midiHz(w.root+12+n),.34,.09,'triangle',i*.16,musicBus));musicNextAt=0;audioLabel()}else audioLabel()};
- if(ac&&ac.state==='running')play();else if(ac){ac.resume().then(play).catch(e=>{audioError=String(e);audioLabel()})}
-});
 audioLabel();
 let last=performance.now();function loop(t){const dt=Math.min(.05,Math.max(0,(t-last)/1000));last=t;adaptQuality(dt);let boosted=false;if(state==='playing')boosted=update(dt);else if(state==='intro')updateIntro(dt);else if(state==='megaIntro')updateMegaIntro(dt);else if(state==='victory'){victoryTimer+=dt;total+=dt;const easeK=Math.min(1,dt*1.4);player.x+=(0-player.x)*easeK;player.y+=(1.4-player.y)*easeK;player.roll+=(0-player.roll)*easeK;player.pitch+=(0-player.pitch)*easeK;player.yaw+=(0-player.yaw)*easeK;updateWingmen(dt); if(victoryTimer>=6.6){if(level<7){showGalaxyMap();}else{state='ended';end.style.display='flex';hud.style.display='none';$('endLabel').textContent='CAMPAGNE TERMINÉE';$('endTitle').textContent='VICTOIRE !';$('endDetail').textContent='Six mondes libérés · Score : '+score.toLocaleString('fr-FR')+' · Cibles : '+kills;if(score>high){high=score;try{localStorage.setItem('lowlight_squadron_mars_high',String(high))}catch{}}}}}else if(state==='map'){total+=dt*.23;if(!mapFromMenu){mapTimer+=dt;$('mapCountdown').textContent=String(Math.max(0,Math.ceil(7-mapTimer)));if(mapTimer>=7)launchNextLevel()}}else{total+=dt*.23;if(state==='menu')distance+=dt*7}orbitalTouch.setVisible(state==='playing');drawWorld(boosted);requestAnimationFrame(loop)}reset();refreshMenuProgress();requestAnimationFrame(loop);document.addEventListener('visibilitychange',()=>{if(document.hidden&&state==='playing')togglePause()});
 })();
