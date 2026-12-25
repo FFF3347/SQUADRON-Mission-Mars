@@ -70,7 +70,7 @@ button:focus-visible{outline:3px solid #8cecff;outline-offset:2px}
 @keyframes creditsScroll{from{transform:translateY(18px)}to{transform:translateY(-55px)}}
 @media(prefers-reduced-motion:reduce){.credits-scroll{animation:none}#letterboxTop,#letterboxBottom,#chapter{transition:none}}
 </style></head><body><canvas id="gl"></canvas><div id="hyperspace" aria-hidden="true"></div><div id="lensflare" aria-hidden="true"></div><div id="letterboxTop"></div><div id="letterboxBottom"></div><div id="chapter" aria-live="polite"><small id="chapterKicker"></small><div id="chapterTitle"></div></div><div id="tutorial"></div><div id="results" aria-live="polite"></div><div id="fade"></div><div id="fallback">Ce navigateur n'a pas permis d'initialiser WebGL. Essaie Chrome ou Edge avec l'accélération graphique activée.</div>
-<div id="hud"><div id="top"><div id="stat"><div class="small">BOUCLIER</div><div id="shield"><div id="shieldfill"></div></div><div class="small">SCORE</div><div class="nums" id="score">000000</div></div><div id="right"><div class="small">MISSION MARS / <span id="phase">01</span></div><div class="nums" id="kills">00 <span style="font-size:11px;color:#ffb88c">CIBLES</span></div><div class="small" style="margin-top:7px">BOOST</div><div id="boostbar"><div id="boostfill"></div></div></div></div><div id="bossbar"><label id="bossLabel">BOSS</label><div id="bossmeter"><div id="bossfill"></div><div id="bossSegments"></div></div></div><div id="msg"></div><div id="radio"></div><div id="soundbar"><span id="audioStatus">SON : PRÊT</span><button id="audioButton" type="button">TEST / SON</button></div><div id="bottom">V2.8 · FLÈCHES / WASD · PILOTAGE &nbsp; | &nbsp; ESPACE · LASER &nbsp; | &nbsp; MAJ · BOOST &nbsp; | &nbsp; P · PAUSE &nbsp; | &nbsp; M · SON</div></div>
+<div id="hud"><div id="top"><div id="stat"><div class="small">BOUCLIER</div><div id="shield"><div id="shieldfill"></div></div><div class="small">SCORE</div><div class="nums" id="score">000000</div></div><div id="right"><div class="small">MISSION MARS / <span id="phase">01</span></div><div class="nums" id="kills">00 <span style="font-size:11px;color:#ffb88c">CIBLES</span></div><div class="small" style="margin-top:7px">BOOST</div><div id="boostbar"><div id="boostfill"></div></div></div></div><div id="bossbar"><label id="bossLabel">BOSS</label><div id="bossmeter"><div id="bossfill"></div><div id="bossSegments"></div></div></div><div id="msg"></div><div id="radio"></div><div id="soundbar"><span id="audioStatus">SON : PRÊT</span><button id="audioButton" type="button">TEST / SON</button></div><div id="bottom">V2.9 · FLÈCHES / WASD · PILOTAGE &nbsp; | &nbsp; ESPACE · LASER &nbsp; | &nbsp; MAJ · BOOST &nbsp; | &nbsp; P · PAUSE &nbsp; | &nbsp; M · SON</div></div>
 <div id="menu" class="screen"><div class="panel">
 <div class="title-art" aria-hidden="true"><div class="squadron-art"><div class="ship-art vega"></div><div class="ship-art nova"></div><div class="ship-art leader"></div><div class="ship-art orion"></div></div></div>
 <div class="logo-lockup"><div id="studioLogo">LOWLIGHT <span>WORKS</span> · PRÉSENTE</div><div class="eyebrow">LOWLIGHT UNIVERSE / ÉPISODE 01</div><div class="heading">LOWLIGHT<br><span class="accent">SQUADRON</span></div><div style="letter-spacing:5px;color:#ffd9b5;margin-top:8px;font-size:14px">MISSION MARS — CAMPAGNE SYSTÈME SOLAIRE</div></div>
@@ -93,10 +93,10 @@ button:focus-visible{outline:3px solid #8cecff;outline-offset:2px}
 </nav>
 <div id="optionsPanel"><label>Qualité graphique <select id="optQuality"><option value="auto">Automatique adaptative</option><option value="2">Haute</option><option value="1">Équilibrée</option><option value="0">Éco iPhone</option></select></label><label>Vibrations haptiques <input id="optHaptics" type="checkbox" checked></label><label>Tutoriel intégré <input id="optTutorial" type="checkbox" checked></label><label>Réduire les flashs <input id="optFlashes" type="checkbox"></label></div>
 <div id="galleryPanel"><h3 style="margin:0 0 9px;color:#8cecff;letter-spacing:2px">GALERIE DES BOSS</h3><div class="gallery-grid" id="galleryGrid"></div></div>
-<div id="credits" tabindex="-1"><div class="credits-scroll"><strong>LOWLIGHT SQUADRON</strong> — jeu WebGL autonome, aucun asset externe. Musique, textures et vaisseaux générés en code. Inspiration arcade escadron, sans asset copié. Conception et développement : projet FFF3347. Version V2.8, validation iPhone en cours.<br><br>Musique, textures, vaisseaux et station générés en code.<br>Merci à l’escadron NOVA, ORION et VEGA.</div></div>
+<div id="credits" tabindex="-1"><div class="credits-scroll"><strong>LOWLIGHT SQUADRON</strong> — jeu WebGL autonome, aucun asset externe. Musique, textures et vaisseaux générés en code. Inspiration arcade escadron, sans asset copié. Conception et développement : projet FFF3347. Version V2.9, validation iPhone en cours.<br><br>Musique, textures, vaisseaux et station générés en code.<br>Merci à l’escadron NOVA, ORION et VEGA.</div></div>
 <div><span class="chip">6 MONDES + ESPACE + MÉGA-BOSS</span><span class="chip">ESCADRON RADIO</span><span class="chip">BOSS VARIÉS</span><span class="chip">MUSIQUE DYNAMIQUE</span><span class="chip">TEXTURES 32 BITS</span></div>
 <div class="controls"><strong>Flèches / WASD</strong> pilotage · <strong>Espace</strong> tirs · <strong>Maj</strong> boost · <strong>P</strong> pause · <strong>M</strong> son · <strong>Manette</strong> compatible · joystick tactile Orbital</div>
-<p class="warning">Version V2.8 — finition production console, résultats et sauvegarde · Fichier autonome · Audio activé après interaction</p>
+<p class="warning">Version V2.9 — finition production console, résultats et sauvegarde · Fichier autonome · Audio activé après interaction</p>
 </div></div>
 <div id="intro" role="dialog" aria-modal="true" aria-labelledby="introTitle"><div class="intro-card">
 <div class="intro-kicker" id="introKicker">TRANSMISSION ESCADRON</div><div id="introTitle">DÉCOLLAGE</div>
@@ -115,29 +115,48 @@ const canvas=document.getElementById('gl'),fallback=document.getElementById('fal
 const vs=`attribute vec3 aPosition;attribute vec3 aColor;attribute float aMaterial;attribute vec3 aNormal;attribute vec2 aUv;uniform vec3 uCamera;uniform float uAspect;uniform float uLight;varying vec3 vColor;varying vec3 vWorld;varying float vMaterial;varying float vDistance;varying vec3 vNormal;varying vec2 vUv;void main(){float d=uCamera.z-aPosition.z;gl_Position=vec4((aPosition.x-uCamera.x)*1.65,(aPosition.y-uCamera.y)*1.65*uAspect,d*1.00125-3.0019,d);vDistance=d;vColor=aColor*uLight;vWorld=aPosition;vMaterial=aMaterial;vNormal=aNormal;vUv=aUv;}`;
 const fs=`precision highp float;
 varying vec3 vColor;varying vec3 vWorld;varying float vMaterial;varying float vDistance;varying vec3 vNormal;varying vec2 vUv;
-uniform vec3 uFog;uniform float uScroll;uniform sampler2D uAtlas;uniform float uQuality;uniform vec2 uResolution;uniform float uTime;uniform float uWorld;
+uniform vec3 uFog;uniform float uScroll;uniform sampler2D uAtlas;uniform float uQuality;uniform vec2 uResolution;uniform float uTime;uniform float uWorld;uniform float uTexBlend;
 float hash12(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
 vec2 atlasUv(float mat,vec2 uv){
  float tile=max(mat-1.0,0.0);vec2 cell=vec2(mod(tile,4.0),floor(tile/4.0));
  vec2 local=fract(uv);local=local*(120.0/128.0)+(4.0/128.0);
  return (cell+local)/vec2(4.0,2.0);
 }
+vec4 sampleAtlas(float mat,vec2 uv){return texture2D(uAtlas,atlasUv(mat,uv));}
 void main(){
- vec3 base=vColor;float mat=floor(vMaterial+.5);
+ vec3 base=vColor;float mat=floor(vMaterial+.01);float worldFlag=step(.25,fract(vMaterial));
  vec3 N=normalize(vNormal);vec3 V=vec3(0.0,0.0,1.0);if(dot(N,V)<0.0)N=-N;
  float detail=1.0;float height=.5;float rough=.82;float emissive=0.0;
  if(mat>0.5&&mat<7.5){
-  float scale=(mat<3.5)?0.16:0.42;
-  vec2 uv=vUv*scale;
-  if(mat<3.5)uv.y+=(uScroll*scale);
-  vec4 tex=texture2D(uAtlas,atlasUv(mat,uv));
+  // Coherent world scale per material: one atlas repeat spans a fixed number of
+  // world units, so strata/panels keep the same size on every face and structure.
+  float scale=mat<1.5?0.14:mat<2.5?0.09:mat<3.5?0.11:mat<4.5?0.24:mat<5.5?0.42:mat<6.5?0.30:0.45;
+  vec4 tex;
+  if(worldFlag>.5&&mat<4.5&&uQuality>.5){
+   // Triplanar projection in true world space (x, height, mission progress).
+   // The texture is anchored to the terrain/structure and can no longer swim
+   // with the scroll or flip orientation where a slope crosses 45 degrees.
+   float prog=uScroll-vWorld.z;
+   vec3 w=pow(abs(N),vec3(4.0));w/=max(w.x+w.y+w.z,0.0001);
+   tex=sampleAtlas(mat,vec2(prog,vWorld.y)*scale)*w.x
+      +sampleAtlas(mat,vec2(vWorld.x,prog)*scale)*w.y
+      +sampleAtlas(mat,vec2(vWorld.x,vWorld.y)*scale)*w.z;
+   // Victory orbit rotates positions: blend to the baked UVs while terrain fades.
+   if(uTexBlend>.01)tex=mix(tex,sampleAtlas(mat,vUv*scale),uTexBlend);
+  }else{
+   // Object-attached UVs (ships, boss, backdrop): no scroll term, ever.
+   tex=sampleAtlas(mat,vUv*scale);
+  }
   float fade=clamp((150.0-vDistance)/120.0,0.25,1.0);
-  detail=mix(1.0,tex.r,fade);height=tex.a;
-  base*=mix(vec3(1.0),tex.rgb,fade*.72);
-  if(uQuality>1.5&&vDistance<95.0){
-   float hx=texture2D(uAtlas,atlasUv(mat,uv+vec2(.012,0.0))).a;
-   float hy=texture2D(uAtlas,atlasUv(mat,uv+vec2(0.0,.012))).a;
-   N=normalize(N+vec3((height-hx)*1.15,(height-hy)*1.15,0.0));
+  detail=mix(1.0,0.82+0.36*tex.r,fade*0.8);height=tex.a;
+  base*=mix(vec3(1.0),tex.rgb*1.18,fade*0.58);
+  if(uQuality>1.5&&vDistance<95.0&&worldFlag<.5){
+   vec2 uv=vUv*scale;
+   float hx=sampleAtlas(mat,uv+vec2(.012,0.0)).a;
+   float hy=sampleAtlas(mat,uv+vec2(0.0,.012)).a;
+   vec3 T=abs(N.y)>.7?vec3(1.0,0.0,0.0):abs(N.x)>.7?vec3(0.0,0.0,1.0):vec3(1.0,0.0,0.0);
+   vec3 B=normalize(cross(N,T));T=normalize(cross(B,N));
+   N=normalize(N+(T*(height-hx)+B*(height-hy))*1.35);
   }
   rough=(mat>4.5&&mat<6.5)?0.34:((uWorld>1.5&&(uWorld<2.5||uWorld>5.5)&&mat<3.5)?0.42:0.84);
  }
@@ -167,7 +186,7 @@ void main(){
 function shader(type,src){const s=gl.createShader(type);gl.shaderSource(s,src);gl.compileShader(s);if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(s));return s}
 let prog;try{prog=gl.createProgram();gl.attachShader(prog,shader(gl.VERTEX_SHADER,vs));gl.attachShader(prog,shader(gl.FRAGMENT_SHADER,fs));gl.linkProgram(prog);if(!gl.getProgramParameter(prog,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(prog))}catch(err){fallback.style.display='block';fallback.textContent='Erreur de compilation WebGL : '+err.message;return}gl.useProgram(prog);
 const aPos=gl.getAttribLocation(prog,'aPosition'),aColor=gl.getAttribLocation(prog,'aColor'),aMat=gl.getAttribLocation(prog,'aMaterial'),aNormal=gl.getAttribLocation(prog,'aNormal'),aUv=gl.getAttribLocation(prog,'aUv');
-const uCam=gl.getUniformLocation(prog,'uCamera'),uAspect=gl.getUniformLocation(prog,'uAspect'),uFog=gl.getUniformLocation(prog,'uFog'),uScroll=gl.getUniformLocation(prog,'uScroll'),uLight=gl.getUniformLocation(prog,'uLight'),uAtlas=gl.getUniformLocation(prog,'uAtlas'),uQuality=gl.getUniformLocation(prog,'uQuality'),uResolution=gl.getUniformLocation(prog,'uResolution'),uTime=gl.getUniformLocation(prog,'uTime'),uWorld=gl.getUniformLocation(prog,'uWorld');
+const uCam=gl.getUniformLocation(prog,'uCamera'),uAspect=gl.getUniformLocation(prog,'uAspect'),uFog=gl.getUniformLocation(prog,'uFog'),uScroll=gl.getUniformLocation(prog,'uScroll'),uLight=gl.getUniformLocation(prog,'uLight'),uAtlas=gl.getUniformLocation(prog,'uAtlas'),uQuality=gl.getUniformLocation(prog,'uQuality'),uResolution=gl.getUniformLocation(prog,'uResolution'),uTime=gl.getUniformLocation(prog,'uTime'),uWorld=gl.getUniformLocation(prog,'uWorld'),uTexBlend=gl.getUniformLocation(prog,'uTexBlend');
 const vbo=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,vbo);
 for(const a of [aPos,aColor,aMat,aNormal,aUv])gl.enableVertexAttribArray(a);
 function bindVertexLayout(){const stride=48;gl.vertexAttribPointer(aPos,3,gl.FLOAT,false,stride,0);gl.vertexAttribPointer(aColor,3,gl.FLOAT,false,stride,12);gl.vertexAttribPointer(aMat,1,gl.FLOAT,false,stride,24);gl.vertexAttribPointer(aNormal,3,gl.FLOAT,false,stride,28);gl.vertexAttribPointer(aUv,2,gl.FLOAT,false,stride,40)}
@@ -263,7 +282,7 @@ function materialFor(col){
  return terrainPass?1:5;
 }
 function tri(a,b,c,col,matOverride){
- const material=matOverride!==undefined?matOverride:materialFor(col);
+ const material=(matOverride!==undefined?matOverride:materialFor(col))+(terrainPass?.5:0);
  const ux=b[0]-a[0],uy=b[1]-a[1],uz=b[2]-a[2],vx=c[0]-a[0],vy=c[1]-a[1],vz=c[2]-a[2];
  let nx=uy*vz-uz*vy,ny=uz*vx-ux*vz,nz=ux*vy-uy*vx;const nl=Math.hypot(nx,ny,nz)||1;nx/=nl;ny/=nl;nz/=nl;
  const ax=Math.abs(nx),ay=Math.abs(ny),az=Math.abs(nz);
@@ -285,7 +304,7 @@ const shipMesh=[[[0,.12,-2.15],[-.55,-.18,1],[.55,-.18,1],C.metal],[[0,.62,.5],[
 function drawShip(x,y,z,roll,pitch,yaw,scale=1,boost=false,hostile=false,tint=null){const oldOrigin=textureOrigin;textureOrigin=[x,y,z];for(const [a,b,c,col] of shipMesh)tri(transform(a,x,y,z,roll,pitch,yaw,scale),transform(b,x,y,z,roll,pitch,yaw,scale),transform(c,x,y,z,roll,pitch,yaw,scale),hostile?(col===C.glass?C.red:C.enemy):tint?(col===C.glass?[1,1,1]:col===C.metal?tint:col===C.metalDark?[tint[0]*.45,tint[1]*.45,tint[2]*.55]:col):col,col===C.glass?6:5);textureOrigin=oldOrigin;const len=(boost?1.9:.7)*(0.72+Math.sin(total*24)*.16)*scale;for(const side of [-1,1]){const p=transform([side*.65,-.17,1.06],x,y,z,roll,pitch,yaw,scale);const q=transform([side*.65,-.17,1.06+len],x,y,z,roll,pitch,yaw,scale);const l=transform([side*.85,-.17,1.06],x,y,z,roll,pitch,yaw,scale);tri(p,q,l,hostile?C.red:C.cyan);tri(l,q,transform([side*.65,.08,1.06],x,y,z,roll,pitch,yaw,scale),C.engine)}}
 function hash(n){const s=Math.sin(n*127.1+23.7)*43758.5453;return s-Math.floor(s)}function smooth(n){return n*n*(3-2*n)}function ridge(x,z){return .65*Math.sin(z*.018+x*.2)+1.8*Math.sin(z*.007+x*.34)}
 const ZONE_NAMES=['ENTRÉE DU CANYON','GORGES ÉTROITES','AIGUILLES ROCHEUSES','AVANT-POSTE ENNEMI','BASSIN DES TEMPÊTES','FORTERESSE MARTIENNE'];
-const ZONE_LENGTH=850;const MISSION_TIME=150;const VERSION="V2.8";
+const ZONE_LENGTH=850;const MISSION_TIME=150;const VERSION="V2.9";
 const ZONE_WIDTH=[38,22.6,32,44,54,48];
 const ZONE_HEIGHT=[5,11,8,6,3,8];
 const ZONE_COLORS=[C.rust,C.sand2,C.rock,C.ground,C.sand,C.shadow];
@@ -297,11 +316,13 @@ const PLANETS=[null,{name:'MARS',title:'MARS — CANYONS ROUGES',fog:[.36,.19,.1
 function setPlanetPalette(stage){const palette=PLANETS[stage]?.tones||MARS_TONES;for(const [key,val] of Object.entries(palette))C[key]=val;}
 
 function biome(p){const n=zoneFor(p),t=Math.max(0,Math.min(1,(p-n*ZONE_LENGTH)/ZONE_LENGTH)),blend=smooth(Math.max(0,Math.min(1,(t-.75)/.25))),next=Math.min(5,n+1);return {n,width:ZONE_WIDTH[n]+(ZONE_WIDTH[next]-ZONE_WIDTH[n])*blend,height:ZONE_HEIGHT[n]+(ZONE_HEIGHT[next]-ZONE_HEIGHT[n])*blend}}
-function rockNeedle(x,z,seed,tall=false){const h=(tall?12:6)+hash(seed+21)*(tall?13:9),r=1.1+hash(seed+22)*1.8;
-cone(x,-3.0,z,r*1.65,h*.63,C.rock,6);cone(x+.2,-3.0+h*.48,z-.2,r*.8,h*.52,C.sand2,5)}
-function antenna(x,z,seed){box(x,-1.6,z,.8,4,.8,C.metalDark,C.metal);box(x,1.7,z,.17,3,.17,C.metal);box(x,3.2,z,2.9,.15,.15,C.metalDark);jewel(x,3.6,z,.35,.35,.35,C.red)}
-function wreck(x,z,seed){const angle=hash(seed+4)*1.2-.6;box(x,-2.9,z,4.5,.8,2.4,C.metalDark,C.metal);box(x+Math.sin(angle)*2,-2.4,z+1,3.5,.25,1,C.shadow);box(x+1.2,-2.1,z-1,.55,1.1,.5,C.enemy);jewel(x-1,-2.4,z,1.1,.38,.6,C.metal)}
-function basePlatform(x,z,seed){box(x,-1.5,z,6,2.6,8,C.metalDark,C.metal);box(x,0.2,z-1.5,4.7,1.1,3,C.shadow,C.metal);for(const side of [-1,1]){box(x+side*2.6,1.6,z, .45,2.5,7,C.metal);jewel(x+side*2.6,3,z, .32,.3,.4,C.red)}if(hash(seed)>.35)antenna(x+3,z-3,seed)}
+function groundDy(x,progress,bottom,embed=1.2){return progress===undefined?0:(terrainHeightAt(x,progress)-embed)-bottom}
+function rockNeedle(x,z,seed,tall=false,progress){const h=(tall?12:6)+hash(seed+21)*(tall?13:9),r=1.1+hash(seed+22)*1.8;
+const base=(progress===undefined?-4.85:terrainHeightAt(x,progress))-2.2;
+cone(x,base,z,r*1.65,h*.63+2.2,C.rock,6);cone(x+.2,base+2.2+h*.48,z-.2,r*.8,h*.52,C.sand2,5)}
+function antenna(x,z,seed,progress){const dy=groundDy(x,progress,-3.6);box(x,-1.6+dy,z,.8,4,.8,C.metalDark,C.metal);box(x,1.7+dy,z,.17,3,.17,C.metal);box(x,3.2+dy,z,2.9,.15,.15,C.metalDark);jewel(x,3.6+dy,z,.35,.35,.35,C.red)}
+function wreck(x,z,seed,progress){const angle=hash(seed+4)*1.2-.6,dy=groundDy(x,progress,-3.3,1);box(x,-2.9+dy,z,4.5,.8,2.4,C.metalDark,C.metal);box(x+Math.sin(angle)*2,-2.4+dy,z+1,3.5,.25,1,C.shadow);box(x+1.2,-2.1+dy,z-1,.55,1.1,.5,C.enemy);jewel(x-1,-2.4+dy,z,1.1,.38,.6,C.metal)}
+function basePlatform(x,z,seed,progress){const dy=groundDy(x,progress,-2.8);box(x,-1.5+dy,z,6,2.6,8,C.metalDark,C.metal);box(x,0.2+dy,z-1.5,4.7,1.1,3,C.shadow,C.metal);for(const side of [-1,1]){box(x+side*2.6,1.6+dy,z, .45,2.5,7,C.metal);jewel(x+side*2.6,3+dy,z, .32,.3,.4,C.red)}if(hash(seed)>.35)antenna(x+3,z-3,seed,progress===undefined?undefined:progress+3)}
 
 let vertexStaging=new Float32Array(0);
 const terrainTiles=new Map();
@@ -319,23 +340,51 @@ function fractalTerrain(x,z){
  +(valueNoise(x*.15+31,z*.13-7)-.5)*.62
  +(valueNoise(x*.34-11,z*.27+19)-.5)*.18;
 }
+function canyonCenter(p){return Math.sin(p*.0035)*4.4+Math.sin(p*.001)*4.4}
+function terrainHeightAt(x,progress){
+ const env=biome(progress),center=canyonCenter(progress);
+ const side=Math.abs(x-center),edge=Math.max(0,side-env.width*.56);
+ const wall=Math.pow(edge/7,1.32)*env.height;
+ const noise=fractalTerrain(x,progress),crest=fractalTerrain(x*.8+17,progress*.73);
+ // Keep the central flight corridor clear of high terrain.
+ const floor=-4.85+noise*.20;
+ const stratification=edge>0?(noise*.55+crest*.48)*Math.min(1,edge/7):0;
+ return floor+wall+stratification;
+}
 function terrainRow(id,localZ){
  const progress=Math.max(0,id*TILE_STEP+6),env=biome(progress),row=[];
- const center=Math.sin(progress*.0035)*4.4+Math.sin(progress*.001)*4.4;
+ const center=canyonCenter(progress);
  for(let j=0;j<TILE_COLUMNS;j++){
-  const x=(j-6)*TILE_WIDTH,side=Math.abs(x-center),edge=Math.max(0,side-env.width*.56);
-  const wall=Math.pow(edge/7,1.32)*env.height;
-  const noise=fractalTerrain(x,progress),crest=fractalTerrain(x*.8+17,progress*.73);
-  // Keep the central flight corridor clear of high terrain.
-  const floor=-4.85+noise*.20;
-  const stratification=edge>0?(noise*.55+crest*.48)*Math.min(1,edge/7):0;
-  row.push([x,floor+wall+stratification,localZ]);
+  const x=(j-6)*TILE_WIDTH;
+  row.push([x,terrainHeightAt(x,progress),localZ]);
  }
  return {row,env,n:zoneFor(progress),center};
 }
+// Arch/bridge anchored to the sampled terrain: pillars are buried below the
+// lowest sampled ground around their footprint and always reach the beam;
+// the beam rises with the walls, and the arch is skipped when the canyon
+// walls are too high for a readable structure. Nothing floats.
+function anchoredArch(progress,minHalf,beamCol,topCol,pillarCol,depth=3){
+ const env=biome(progress),center=canyonCenter(progress);
+ const half=Math.max(minHalf,Math.min(24,env.width*.58));
+ const xl=center-half,xr=center+half;
+ const gl=terrainHeightAt(xl,progress),gr=terrainHeightAt(xr,progress);
+ const beamY=Math.max(10.2,gl+4.8,gr+4.8);
+ if(beamY>16.5)return false;
+ for(const [px,ground] of [[xl,gl],[xr,gr]]){
+  let lo=ground;
+  for(const dx of [-1.6,1.6])for(const dp of [-6,6])lo=Math.min(lo,terrainHeightAt(px+dx,progress+dp));
+  const base=lo-2.6,top=beamY+.6;
+  box(px,(top+base)/2,0,3,top-base,depth,pillarCol,beamCol);
+  box(px,ground-.5,0,4.8,2.4,depth+1.8,C.shadow,pillarCol); // buried footing
+ }
+ box(center,beamY,0,half*2+3,2.2,depth,beamCol,topCol);
+ jewel(center,beamY-1.7,0,.42,.42,.42,C.cyan);
+ return true;
+}
 function buildTerrainTile(id,lod){
- const oldVerts=verts,oldTris=tris,oldPass=terrainPass;
- verts=[];tris=0;terrainPass=true;
+ const oldVerts=verts,oldTris=tris,oldPass=terrainPass,oldOrigin=textureOrigin;
+ verts=[];tris=0;terrainPass=true;textureOrigin=[0,0,id*TILE_STEP+6];
  try{
   const prev=terrainRow(id+1,-TILE_STEP),curr=terrainRow(id,0);
   const stride=lod?2:1;
@@ -348,29 +397,29 @@ function buildTerrainTile(id,lod){
   }
   // All set pieces are tied to the stable world segment ID, not the rendering frame.
   if(((id%2)+2)%2===0){
-   const env=curr.env,n=curr.n,zz=0;
+   const env=curr.env,n=curr.n,zz=0,progress=id*TILE_STEP+6;
    if(level===2||level===6){
     const iceSeed=id*37+881,iceSide=hash(iceSeed)>.5?1:-1;
     const iceX=iceSide*(Math.max(19,env.width*.72)+hash(iceSeed+1)*8);
-    if(n===0||n===1){if(id%3===0)rockNeedle(iceX,zz,iceSeed,true);}
-    else if(n===2){if(id%2===0){rockNeedle(iceX,zz,iceSeed,true);rockNeedle(iceX+iceSide*3,zz-2,iceSeed+7,false)}}
-    else if(n===3){if(id%4===0)basePlatform(iceX,zz,iceSeed);else if(id%3===0)antenna(iceX,zz,iceSeed)}
-    else if(n===4){if(id%3===0)for(let blade=0;blade<3;blade++)jewel(iceX+iceSide*blade*2,-2.4,zz-blade*1.5,1.2+blade*.3,3+hash(iceSeed+blade)*3,1.2,C.sand)}
-    else{if(id%3===0)basePlatform(iceX,zz,iceSeed);if(id%7===0){box(-30,4,zz,3,16,4,C.metal,C.sand);box(30,4,zz,3,16,4,C.metal,C.sand);box(0,12,zz,61,2,3,C.metalDark,C.metal)}}
+    if(n===0||n===1){if(id%3===0)rockNeedle(iceX,zz,iceSeed,true,progress);}
+    else if(n===2){if(id%2===0){rockNeedle(iceX,zz,iceSeed,true,progress);rockNeedle(iceX+iceSide*3,zz-2,iceSeed+7,false,progress+2)}}
+    else if(n===3){if(id%4===0)basePlatform(iceX,zz,iceSeed,progress);else if(id%3===0)antenna(iceX,zz,iceSeed,progress)}
+    else if(n===4){if(id%3===0)for(let blade=0;blade<3;blade++){const bx=iceX+iceSide*blade*2,bp=progress+blade*1.5;jewel(bx,terrainHeightAt(bx,bp)+1.1,zz-blade*1.5,1.2+blade*.3,3+hash(iceSeed+blade)*3,1.2,C.sand)}}
+    else{if(id%3===0)basePlatform(iceX,zz,iceSeed,progress);if(id%7===0)anchoredArch(progress,24,C.metalDark,C.metal,C.metal,4)}
    }else{
     const seed=id*19+412,side=hash(seed)>.5?1:-1;
     const x=side*(Math.max(18,env.width*.7)+hash(seed+1)*9);
-    if(n===0){if(id%5===0)cone(x,-3.4,zz,2.5,4.5+hash(seed+2)*4,C.rock,6)}
-    else if(n===1){if(id%3===0)rockNeedle(x,zz,seed,true);if(id%17===0){box(-14,3,zz,3,14,3,C.rust,C.sand2);box(14,3,zz,3,14,3,C.rust,C.sand2);box(0,11,zz,29,2.4,3,C.rock,C.sand)}}
-    else if(n===2){if(id%3!==0)rockNeedle(x,zz,seed,true);if(id%19===0){box(-15,3,zz,3,14,3,C.sand2,C.rock);box(15,3,zz,3,14,3,C.sand2,C.rock);box(0,10.8,zz,31,2,3,C.rock,C.sand)}}
-    else if(n===3){if(id%5===0)basePlatform(x,zz,seed);else if(id%3===0)antenna(x,zz,seed);if(id%13===0)box(0,9.4,zz,35,1.2,3,C.metalDark,C.metal)}
-    else if(n===4){if(id%5===0)wreck(x,zz,seed);if(id%4===0)cone(x+side*3,-4.1,zz+2,3.8,3+hash(seed)*4,C.sand,7)}
-    else{if(id%4===0)basePlatform(x,zz,seed);if(id%5===0)antenna(-x,zz,seed+2);if(id%11===0){box(-17,3,zz,3,14,4,C.metalDark,C.metal);box(17,3,zz,3,14,4,C.metalDark,C.metal);box(0,10.3,zz,37,2,4,C.metal,C.shadow)}}
+    if(n===0){if(id%5===0)cone(x,terrainHeightAt(x,progress)-2,zz,2.5,6.5+hash(seed+2)*4,C.rock,6)}
+    else if(n===1){if(id%3===0)rockNeedle(x,zz,seed,true,progress);if(id%17===0)anchoredArch(progress,13,C.rock,C.sand,C.rust,3)}
+    else if(n===2){if(id%3!==0)rockNeedle(x,zz,seed,true,progress);if(id%19===0)anchoredArch(progress,14,C.rock,C.sand,C.sand2,3)}
+    else if(n===3){if(id%5===0)basePlatform(x,zz,seed,progress);else if(id%3===0)antenna(x,zz,seed,progress);if(id%13===0)anchoredArch(progress,16,C.metalDark,C.metal,C.metalDark,3)}
+    else if(n===4){if(id%5===0)wreck(x,zz,seed,progress);if(id%4===0)cone(x+side*3,terrainHeightAt(x+side*3,progress-2)-2,zz+2,3.8,5+hash(seed)*4,C.sand,7)}
+    else{if(id%4===0)basePlatform(x,zz,seed,progress);if(id%5===0)antenna(-x,zz,seed+2,progress);if(id%11===0)anchoredArch(progress,17,C.metal,C.shadow,C.metalDark,4)}
    }
   }
   tilesBuilt++;
   return new Float32Array(verts);
- }finally{verts=oldVerts;tris=oldTris;terrainPass=oldPass}
+ }finally{verts=oldVerts;tris=oldTris;terrainPass=oldPass;textureOrigin=oldOrigin}
 }
 function landscape(){
  if(level===7){
@@ -696,7 +745,7 @@ function drawBoss(){
  jewel(weak[0],weak[1],weak[2],2.15*pulse,1.8*pulse,1.25,boss.weakExposed?C.cyan:C.metalDark);
  if(boss.weakExposed)jewel(weak[0],weak[1],weak[2]-1.4,.85*pulse,.85*pulse,.7,C.bright);
 }
-function drawWorld(boosted){$('hyperspace').classList.toggle('active',boosted&&state==='playing');$('lensflare').style.opacity=progress.options.flashes?0:(boosted?.75:boss&&boss.weakExposed?.45:.14);updateCinematic();verts=[];tris=0;terrainPass=true;landscape();terrainPass=false;
+function drawWorld(boosted){$('hyperspace').classList.toggle('active',boosted&&state==='playing');$('lensflare').style.opacity=progress.options.flashes?0:(boosted?.75:boss&&boss.weakExposed?.45:.14);updateCinematic();verts=[];tris=0;terrainPass=false;landscape();terrainPass=false;
  if(state==='victory'){const fade=Math.min(1,victoryTimer/1.6),fog=PLANETS[level]?.fog||PLANETS[1].fog,kept=[];for(let i=0;i<verts.length;i+=36){let cz=0,maxY=-99;for(let v=0;v<3;v++){cz+=verts[i+v*12+2]/3;maxY=Math.max(maxY,verts[i+v*12+1])}if(cz>player.z+1)continue;for(let v=0;v<3;v++){const j=i+v*12;const ground=maxY<-1.8;const f=ground?fade*.45:fade*.85;kept.push(verts[j],verts[j+1],verts[j+2],verts[j+3]+(fog[0]-verts[j+3])*f,verts[j+4]+(fog[1]-verts[j+4])*f,verts[j+5]+(fog[2]-verts[j+5])*f,verts[j+6],verts[j+7],verts[j+8],verts[j+9],verts[j+10],verts[j+11])}}verts=kept;tris=verts.length/36}for(let i=0;i<65;i++){const seed=i*17+3;const zz=-210+(hash(seed)*210+distance*1.15)%210,xx=(hash(seed+1)-.5)*40,yy=(hash(seed+2)-.5)*29+4;if(yy>-3){const s=.028+hash(seed+3)*.045;box(xx,yy,zz,s,s,s,[.95,.76,.67])}}if(boosted){for(let i=0;i<95;i++){const seed=i*31+901,zz=-210+(hash(seed)*210+distance*4.8)%210,xx=(hash(seed+1)-.5)*43,yy=(hash(seed+2)-.5)*31+4,len=7+hash(seed+3)*17;box(xx,yy,zz,.035+hash(seed+4)*.045,.035+hash(seed+5)*.045,len,[.34,.88,1])}}for(const e of enemies)drawEnemy(e);drawBoss();for(const pu of powerups){const col=pu.kind==='repair'?[.35,1,.55]:pu.kind==='triple'?C.cyan:C.engine;jewel(pu.x,pu.y,pu.z,.75,.75,.75,col);box(pu.x,pu.y,pu.z,.22,1.15,.22,[1,1,1]);box(pu.x,pu.y,pu.z,1.15,.22,.22,[1,1,1])}for(const b of bullets){box(b.x,b.y,b.z, .17,.17,4.6,C.laser)}for(const b of foeBullets){if(b.homing){jewel(b.x,b.y,b.z,.55,.55,1.15,C.engine);box(b.x,b.y,b.z,.28,.28,2.6,C.bright)}else box(b.x,b.y,b.z,.23,.23,2,C.red)}for(const p of particles)box(p.x,p.y,p.z,p.size,p.size,p.size,p.col);if(state==='playing'||state==='paused'||state==='victory'||state==='intro'||state==='megaIntro'||state==='menu'){for(const w of wingmen)if(w.active)drawShip(w.x,w.y,w.z,w.roll,0,0,.92,false,false,w.col);drawShip(player.x,player.y,player.z,player.roll,player.pitch,player.yaw,1,boosted);if(invulnerable>0){jewel(player.x,player.y,player.z,2.2,1.7,2,C.glass)}}// 360-degree orbit around the player: rotate the complete scene into a virtual chase camera.
 if(state==='victory'){
  const vp=Math.min(1,victoryTimer/6.6),theta=(vp*vp*(3-2*vp))*Math.PI*2;
@@ -712,23 +761,24 @@ if(state==='victory'){
   verts[i+7]=nx*cs-nz*sn;verts[i+8]=-nx*sn*v+ny*h-nz*cs*v;verts[i+9]=-(nx*(-sn*h)+ny*(-v)+nz*(-cs*h));
  }
 }
-const count=verts.length;if(vertexStaging.length<count){vertexStaging=new Float32Array(Math.ceil(count*1.3));gl.bindBuffer(gl.ARRAY_BUFFER,vbo);gl.bufferData(gl.ARRAY_BUFFER,vertexStaging.byteLength,gl.DYNAMIC_DRAW)}vertexStaging.set(verts);gl.bindBuffer(gl.ARRAY_BUFFER,vbo);gl.bufferSubData(gl.ARRAY_BUFFER,0,vertexStaging.subarray(0,count));bindVertexLayout();gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,textureAtlas);gl.uniform1i(uAtlas,0);gl.uniform1f(uQuality,qualityLevel);gl.uniform2f(uResolution,W,H);gl.uniform1f(uTime,total);gl.uniform1f(uWorld,level);const cameraX=state==='victory'?0:camX+(rumble?Math.sin(total*110)*rumble*.1:0),cameraY=state==='victory'?0:camY;gl.uniform3f(uCam,cameraX,cameraY,11);gl.uniform1f(uAspect,W/H);gl.uniform3f(uFog,...(PLANETS[level]?.fog||PLANETS[1].fog));gl.uniform1f(uScroll,distance);gl.uniform1f(uLight,1);gl.clearColor(...(PLANETS[level]?.bg||PLANETS[1].bg));gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.drawArrays(gl.TRIANGLES,0,tris*3)}
+const count=verts.length;if(vertexStaging.length<count){vertexStaging=new Float32Array(Math.ceil(count*1.3));gl.bindBuffer(gl.ARRAY_BUFFER,vbo);gl.bufferData(gl.ARRAY_BUFFER,vertexStaging.byteLength,gl.DYNAMIC_DRAW)}vertexStaging.set(verts);gl.bindBuffer(gl.ARRAY_BUFFER,vbo);gl.bufferSubData(gl.ARRAY_BUFFER,0,vertexStaging.subarray(0,count));bindVertexLayout();gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,textureAtlas);gl.uniform1i(uAtlas,0);gl.uniform1f(uQuality,qualityLevel);gl.uniform2f(uResolution,W,H);gl.uniform1f(uTime,total);gl.uniform1f(uWorld,level);gl.uniform1f(uTexBlend,state==='victory'?Math.min(1,victoryTimer/1.6):0);const cameraX=state==='victory'?0:camX+(rumble?Math.sin(total*110)*rumble*.1:0),cameraY=state==='victory'?0:camY;gl.uniform3f(uCam,cameraX,cameraY,11);gl.uniform1f(uAspect,W/H);gl.uniform3f(uFog,...(PLANETS[level]?.fog||PLANETS[1].fog));gl.uniform1f(uScroll,distance);gl.uniform1f(uLight,1);gl.clearColor(...(PLANETS[level]?.bg||PLANETS[1].bg));gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.drawArrays(gl.TRIANGLES,0,tris*3)}
 // Web Audio instruments and self-contained arcade soundtrack. All audio starts from a user gesture.
-// V2.8 modernises the production while keeping the heroic squadron identity: sidechain
-// pumping, punchy synth bass, dosed trap/breakbeat drums, synthwave arpeggios, wide
-// 7th/9th pads, expressive vibrato/glide lead, risers and boss drops. No external asset.
-let ac,master,musicBus,duckBus,drumBus,sfxBus,musicFilter,noiseBuffer,echoDelay,musicNextAt=0,beat=0,audioError="";
+// V2.9 assumes current production while keeping the heroic squadron identity:
+// saturated 808s with glides, detuned reese bass, punchy kick/clap, 16th-note
+// hats with trap rolls, deep fast sidechain, supersaw lead, gated arpeggios,
+// pre-drop gaps and drops. No external asset.
+let ac,master,musicBus,duckBus,drumBus,sfxBus,musicFilter,noiseBuffer,echoDelay,bassDrive,musicNextAt=0,beat=0,audioError="";
 let musicIntensity=.32,musicTempo=118,musicBossSeen=false;
 const audioStatus=document.getElementById('audioStatus'),audioButton=document.getElementById('audioButton');
 // root = tonic MIDI note. chords = [root offset, third] for i–VI–III–VII in each world.
 const WORLD_MUSIC=[null,
- {root:50,bpm:122,chords:[[0,3,10,14],[-4,4,11,14],[3,4,11,14],[-2,4,11,14]],lead:'sawtooth',cutoff:2600,arp:.72}, // Mars, D minor
- {root:52,bpm:116,chords:[[0,3,10,14],[-4,4,11,14],[3,4,11,14],[-2,4,11,14]],lead:'triangle',cutoff:3400,arp:.9}, // Europa, E minor, crystalline
- {root:48,bpm:112,chords:[[0,3,10,14],[-4,4,11,14],[3,4,11,14],[-2,4,11,14]],lead:'triangle',cutoff:2100,arp:.48}, // Lune, C minor, sparse
- {root:53,bpm:120,chords:[[0,3,10,14],[-4,4,11,14],[3,4,11,14],[-2,4,11,14]],lead:'sawtooth',cutoff:1900,arp:.62}, // Titan, F minor, warm
- {root:55,bpm:128,chords:[[0,3,10,14],[-4,4,11,14],[3,4,11,14],[-2,4,11,14]],lead:'square',cutoff:3000,arp:.8}, // Io, G minor, volcanic
- {root:57,bpm:118,chords:[[0,3,10,14],[-4,4,11,14],[3,4,11,14],[-2,4,11,14]],lead:'triangle',cutoff:3800,arp:1}, // Encelade, A minor, bright
- {root:45,bpm:126,chords:[[0,3,10,14],[-4,4,11,14],[3,4,11,14],[-2,4,11,14]],lead:'square',cutoff:3600,arp:1} // Orbite, A minor, driving space arp
+ {root:50,bpm:128,chords:[[0,3,10,14],[-4,4,11,14],[3,4,11,14],[-2,4,11,14]],lead:'sawtooth',cutoff:2600,arp:.72}, // Mars, D minor
+ {root:52,bpm:122,chords:[[0,3,10,14],[-4,4,11,14],[3,4,11,14],[-2,4,11,14]],lead:'triangle',cutoff:3400,arp:.9}, // Europa, E minor, crystalline
+ {root:48,bpm:118,chords:[[0,3,10,14],[-4,4,11,14],[3,4,11,14],[-2,4,11,14]],lead:'triangle',cutoff:2100,arp:.48}, // Lune, C minor, sparse
+ {root:53,bpm:126,chords:[[0,3,10,14],[-4,4,11,14],[3,4,11,14],[-2,4,11,14]],lead:'sawtooth',cutoff:1900,arp:.62}, // Titan, F minor, warm
+ {root:55,bpm:134,chords:[[0,3,10,14],[-4,4,11,14],[3,4,11,14],[-2,4,11,14]],lead:'square',cutoff:3000,arp:.8}, // Io, G minor, volcanic
+ {root:57,bpm:124,chords:[[0,3,10,14],[-4,4,11,14],[3,4,11,14],[-2,4,11,14]],lead:'triangle',cutoff:3800,arp:1}, // Encelade, A minor, bright
+ {root:45,bpm:132,chords:[[0,3,10,14],[-4,4,11,14],[3,4,11,14],[-2,4,11,14]],lead:'square',cutoff:3600,arp:1} // Orbite, A minor, driving space arp
 ];
 const midiHz=m=>440*Math.pow(2,(m-69)/12);
 function audioLabel(){if(!audioStatus)return;audioStatus.textContent=audioError?'SON : ERREUR':muted?'SON : OFF':!ac?'SON : PRÊT':ac.state==='running'?'SON : ON':'SON : BLOQUÉ';audioStatus.title=audioError||(!ac?'Démarre la mission ou clique sur TEST / SON':'État audio : '+ac.state)}
@@ -740,14 +790,19 @@ function audioInit(){
    ac=new A();
    // Gentle bus limiting: the score can stack lead, pad, bass and drums without clipping on iPhone.
    const limiter=ac.createDynamicsCompressor();
-   limiter.threshold.value=-11;limiter.knee.value=12;limiter.ratio.value=14;limiter.attack.value=.002;limiter.release.value=.14;
+   limiter.threshold.value=-9.5;limiter.knee.value=10;limiter.ratio.value=16;limiter.attack.value=.0015;limiter.release.value=.11;
    limiter.connect(ac.destination);
-   master=ac.createGain();master.gain.value=muted?0:.68;master.connect(limiter);
+   master=ac.createGain();master.gain.value=muted?0:.72;master.connect(limiter);
    musicFilter=ac.createBiquadFilter();musicFilter.type='lowpass';musicFilter.frequency.value=2800;musicFilter.Q.value=.4;
    musicBus=ac.createGain();musicBus.gain.value=.62;musicBus.connect(musicFilter);musicFilter.connect(master);
    // Sidechain bus: pads, lead and arpeggios duck briefly under each kick (modern pumping,
    // kept light so the heroic melody stays readable on an iPhone speaker).
    duckBus=ac.createGain();duckBus.gain.value=.92;duckBus.connect(musicFilter);
+   // Saturation for 808/reese harmonics: the bass stays audible on an iPhone
+   // speaker even when the fundamental sits below what it can reproduce.
+   bassDrive=ac.createWaveShaper();const curve=new Float32Array(256);
+   for(let i=0;i<256;i++){const v=i/128-1;curve[i]=Math.tanh(v*2.4)*.82}
+   bassDrive.curve=curve;bassDrive.oversample='2x';bassDrive.connect(duckBus);
    drumBus=ac.createGain();drumBus.gain.value=.95;drumBus.connect(musicFilter);
    // Generated impulse reverb: wide modern space for pads/lead, high-passed to avoid mud.
    const verb=ac.createConvolver(),verbLen=Math.ceil(ac.sampleRate*1.7),imp=ac.createBuffer(2,verbLen,ac.sampleRate);
@@ -795,19 +850,33 @@ function noiseAt(t,dur,vol,type='highpass',freq=6000,pan=0,bus=null){
  src.connect(f);f.connect(g);out.connect(bus||musicBus);src.start(t,Math.random()*.3);src.stop(t+dur+.02);
  src.onended=()=>{src.disconnect();f.disconnect();g.disconnect()};
 }
-function sidechain(t,depth=.34){if(!duckBus||!ac)return;const g=duckBus.gain;g.cancelScheduledValues(t);g.setValueAtTime(Math.max(.45,.92-depth),t);g.exponentialRampToValueAtTime(.92,t+.19)}
-function kickAt(t,vol=.2){toneAt(152,t,.2,vol,'sine',drumBus,.28);toneAt(58,t,.24,vol*.55,'sine',drumBus,.82);noiseAt(t,.018,vol*.16,'highpass',2400,0,drumBus);sidechain(t,.16+vol*.9)}
+function sidechain(t,depth=.34){if(!duckBus||!ac)return;const g=duckBus.gain;g.cancelScheduledValues(t);g.setValueAtTime(Math.max(.36,.92-depth),t);g.exponentialRampToValueAtTime(.92,t+.15)}
+function kickAt(t,vol=.2){toneAt(168,t,.22,vol,'sine',drumBus,.24);toneAt(54,t,.26,vol*.6,'sine',drumBus,.8);noiseAt(t,.016,vol*.2,'highpass',3200,0,drumBus);sidechain(t,.2+vol*1.05)}
 function snareAt(t,vol=.11){noiseAt(t,.14,vol,'bandpass',1900,0,drumBus);noiseAt(t+.012,.09,vol*.5,'highpass',4200,-.08,drumBus);noiseAt(t+.026,.07,vol*.34,'highpass',5200,.08,drumBus);toneAt(196,t,.07,vol*.42,'triangle',drumBus,.72)}
 function hatAt(t,vol=.035,open=false,pan=0){noiseAt(t,open?.22:.04,vol,'highpass',7800,pan||(beat%2?.2:-.2),drumBus)}
 function bassAt(midi,t,dur,vol,intensity){
+ // Reese: two detuned saws + sub through an envelope filter and saturation.
  if(!ac||muted||ac.state!=='running')return;
- const f=midiHz(midi),o=ac.createOscillator(),sub=ac.createOscillator(),flt=ac.createBiquadFilter(),g=ac.createGain();
- o.type='sawtooth';o.frequency.value=f;sub.type='sine';sub.frequency.value=f/2;
- flt.type='lowpass';flt.Q.value=6;flt.frequency.setValueAtTime(950+intensity*900,t);flt.frequency.exponentialRampToValueAtTime(170,t+dur);
- g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(vol,t+.008);g.gain.exponentialRampToValueAtTime(Math.max(.0002,vol*.42),t+dur*.55);g.gain.exponentialRampToValueAtTime(.0001,t+dur);
- o.connect(flt);sub.connect(flt);flt.connect(g);g.connect(duckBus);o.start(t);sub.start(t);o.stop(t+dur+.03);sub.stop(t+dur+.03);
- noiseAt(t,.014,vol*.12,'highpass',2600,0,drumBus);
+ const f=midiHz(midi),flt=ac.createBiquadFilter(),g=ac.createGain();
+ flt.type='lowpass';flt.Q.value=7;flt.frequency.setValueAtTime(1200+intensity*1300,t);flt.frequency.exponentialRampToValueAtTime(190,t+dur);
+ g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(vol,t+.007);g.gain.exponentialRampToValueAtTime(Math.max(.0002,vol*.45),t+dur*.55);g.gain.exponentialRampToValueAtTime(.0001,t+dur);
+ for(const cents of [-14,14]){const o=ac.createOscillator();o.type='sawtooth';o.frequency.value=f;o.detune.value=cents;o.connect(flt);o.start(t);o.stop(t+dur+.03)}
+ const sub=ac.createOscillator();sub.type='sine';sub.frequency.value=f/2;sub.connect(flt);sub.start(t);sub.stop(t+dur+.03);
+ flt.connect(g);g.connect(bassDrive||duckBus);
+ noiseAt(t,.012,vol*.14,'highpass',3000,0,drumBus);
 }
+function bass808At(midi,t,dur,vol,glideTo){
+ // Saturated 808: pitch-drop attack, long controlled decay, optional glide.
+ if(!ac||muted||ac.state!=='running')return;
+ const f=midiHz(midi),o=ac.createOscillator(),g=ac.createGain();
+ o.type='sine';o.frequency.setValueAtTime(f*2.1,t);o.frequency.exponentialRampToValueAtTime(f,t+.045);
+ if(glideTo!==undefined&&glideTo!==midi)o.frequency.exponentialRampToValueAtTime(midiHz(glideTo),t+dur*.8);
+ g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(vol,t+.006);
+ g.gain.exponentialRampToValueAtTime(Math.max(.0002,vol*.55),t+dur*.5);g.gain.exponentialRampToValueAtTime(.0001,t+dur);
+ o.connect(g);g.connect(bassDrive||duckBus);o.start(t);o.stop(t+dur+.03);
+ noiseAt(t,.01,vol*.1,'highpass',3600,0,drumBus);
+}
+function clapAt(t,vol=.09){for(const [dt,v] of [[0,1],[.018,.7],[.036,.55],[.07,1.1]])noiseAt(t+dt,.11,vol*v,'bandpass',1500,0,drumBus)}
 function riserAt(t,dur,vol){if(!ac||muted||ac.state!=='running'||!noiseBuffer)return;
  const src=ac.createBufferSource(),f=ac.createBiquadFilter(),g=ac.createGain();src.buffer=noiseBuffer;src.loop=true;
  f.type='bandpass';f.Q.value=7;f.frequency.setValueAtTime(380,t);f.frequency.exponentialRampToValueAtTime(5200,t+dur);
@@ -859,18 +928,26 @@ function scheduleMusicStep(step,t,isBoss){
   toneAt(f*1.004,t,stepDur*16.5,.010+intensity*.007,'sawtooth',duckBus,0,-wide,w.cutoff*.68,.5)});}
  // Bass follows the harmony: root pulse, fifth lift, octave answers as intensity rises.
  if(pos%2===0){const bassNotes=[0,0,7,0,0,0,10,12],n=bassNotes[(pos/2)%8];
-  bassAt(chordRoot-12+n,t,stepDur*1.8,.13+intensity*.07,intensity);}
+  bassAt(chordRoot-12+n,t,stepDur*1.8,.09+intensity*.055,intensity);}
+ // Syncopated saturated 808s, gliding toward the next chord at phrase ends.
+ if(intensity>.38){const hits={0:0,3:0,6:7,10:0,11:10,14:12};
+  if(pos in hits){const nextRoot=w.root+w.chords[(bar+1)%4][0];
+   bass808At(chordRoot-12+hits[pos],t,stepDur*(pos===14?3.4:2.3),.15+intensity*.1,pos===14?nextRoot-12:undefined);}}
  // Lead keeps the original motif's contour in bars 1-2, then answers a fourth higher in bars 3-4.
  const motif=[0,null,3,null,7,null,10,7,3,null,5,null,12,null,10,7];
  const answer=[12,null,10,null,8,null,12,15,12,null,10,null,7,null,5,3];
  const rel=(bar<2?motif:answer)[pos];
  if(rel!==null&&intensity>.22){const f=midiHz(w.root+12+rel),phraseStart=(pos===0||pos===8);
-  toneAt(f,t,stepDur*1.95,.055+intensity*.045,w.lead,duckBus,0,-.08,w.cutoff+500,.014,.006,phraseStart?.94:0);
-  toneAt(f*2.005,t,stepDur*1.35,.016+intensity*.015,'triangle',duckBus,0,.14,w.cutoff+1300,.01,.004,0);}
+  toneAt(f,t,stepDur*1.95,.05+intensity*.04,w.lead,duckBus,0,-.08,w.cutoff+700,.012,.006,phraseStart?.94:0);
+  // Supersaw halo: detuned pair either side of the lead, modern width.
+  toneAt(f*1.0058,t,stepDur*1.8,.02+intensity*.016,'sawtooth',duckBus,0,-.34,w.cutoff+900,.016,.005,phraseStart?.94:0);
+  toneAt(f*.9942,t,stepDur*1.8,.02+intensity*.016,'sawtooth',duckBus,0,.3,w.cutoff+900,.016,.005,phraseStart?.94:0);
+  toneAt(f*2.005,t,stepDur*1.35,.014+intensity*.013,'triangle',duckBus,0,.14,w.cutoff+1500,.01,.004,0);}
  // Chord-tone arpeggio: the main adaptive layer, brighter on ice worlds, restrained on the Moon.
  if(intensity>.42){const arpNotes=[0,third,7,chord[2]??10,12,7,chord[3]??14,12],n=arpNotes[pos%8];
-  if(pos%2===1)toneAt(midiHz(chordRoot+24+n),t,stepDur*.92,.014+intensity*.026*w.arp,'triangle',duckBus,0,pos%4===1?.36:-.36,w.cutoff+1600,.006);
-  if(intensity>.6&&pos%2===0)toneAt(midiHz(chordRoot+24+n),t,stepDur*.7,.007+intensity*.013*w.arp,'square',duckBus,0,pos%4===0?-.42:.42,w.cutoff+1900,.004);}
+  // Gated 16th-note arpeggio once intensity is up, 8ths below that.
+  if(pos%2===1||intensity>.55)toneAt(midiHz(chordRoot+24+n),t,stepDur*.62,.013+intensity*.024*w.arp,'triangle',duckBus,0,pos%2?.36:-.36,w.cutoff+1800,.005);
+  if(intensity>.68)toneAt(midiHz(chordRoot+36+n),t+stepDur*.5,stepDur*.4,.006+intensity*.01*w.arp,'square',duckBus,0,pos%2?-.44:.44,w.cutoff+2200,.004);}
  if(isBoss&&pos%4===2)toneAt(midiHz(chordRoot+19),t,stepDur*1.4,.035,'square',duckBus,.97,.2,2600,.01,.005,0);
  // Plucked chord stabs on the backbeat at high intensity: modern pop punctuation.
  if(intensity>.62&&(pos===4||pos===12)){[0,third,7].forEach((n,i)=>toneAt(midiHz(chordRoot+12+n),t,stepDur*1.1,.02,'triangle',duckBus,0,(i-1)*.3,w.cutoff+900,.004))}
@@ -878,16 +955,18 @@ function scheduleMusicStep(step,t,isBoss){
  if(bar===3&&pos===12)riserAt(t,stepDur*4,isBoss?.075:.045);
  if(isBoss&&bar===0&&pos===0)impactAt(t,.24);
  if(!isBoss&&intensity>.78&&bar===0&&pos===0)impactAt(t,.13);
- // Drums: four-on-the-floor kick, backbeat snare, hats that open up with intensity.
- if(pos%4===0)kickAt(t,.16+intensity*.08);
- if(intensity>.55&&pos===10)kickAt(t,.09+intensity*.04); // syncopated breakbeat kick
- if(isBoss&&(pos===14||pos===15))kickAt(t,.11);
- if(pos===4||pos===12)snareAt(t,.075+intensity*.055);
- if(intensity>.58&&(pos===7||pos===15))snareAt(t,.028); // ghost notes
- if(intensity>.34&&pos%2===0)hatAt(t,.018+intensity*.026,pos===14);
- if(intensity>.62&&pos%2===1)hatAt(t,.011+intensity*.017,false);
- if(intensity>.7&&(pos===14||pos===15)){hatAt(t+stepDur*.5,.02,false,.3);hatAt(t+stepDur*.75,.014,false,-.3)} // dosed trap roll
- if(pos===15&&(bar===3||isBoss)){snareAt(t,.05);snareAt(t+stepDur*.5,.065)} // fill into the next phrase
+ // Drums: punchy four-on-the-floor with syncopation, snare+clap backbeat,
+ // 16th-note hats with offbeat opens and trap rolls, pre-drop gap.
+ const preDrop=bar===3&&intensity>.6;
+ if(pos%4===0&&!(preDrop&&pos===12))kickAt(t,.17+intensity*.09);
+ if(intensity>.5&&(pos===10||pos===14))kickAt(t,.09+intensity*.045); // syncopated kicks
+ if(isBoss&&(pos===14||pos===15))kickAt(t,.12);
+ if(pos===4||pos===12){snareAt(t,.07+intensity*.05);if(intensity>.45)clapAt(t,.045+intensity*.04)}
+ if(intensity>.58&&(pos===7||pos===15))snareAt(t,.026); // ghost notes
+ if(intensity>.3){const accent=pos%4===2;hatAt(t,(accent?.02:.011)+intensity*(accent?.03:.02),accent&&intensity>.5)}
+ if(intensity>.65&&(pos===14||pos===15)){hatAt(t+stepDur*.25,.016,false,.3);hatAt(t+stepDur*.5,.02,false,-.3);hatAt(t+stepDur*.75,.013,false,.3)} // trap roll
+ if(preDrop&&pos>=12){snareAt(t,.04+(pos-12)*.014);snareAt(t+stepDur*.5,.05+(pos-12)*.014)} // snare build into the drop
+ else if(pos===15&&(bar===3||isBoss)){snareAt(t,.05);snareAt(t+stepDur*.5,.065)} // fill into the next phrase
 }
 function audioStep(dt,isBoss,boosted){
  if(!ac||muted||ac.state!=='running'||state!=='playing')return;
@@ -895,7 +974,7 @@ function audioStep(dt,isBoss,boosted){
  const enemyPressure=Math.min(.18,(typeof enemies!=='undefined'?enemies.length:0)*.012);
  const target=isBoss?.94:Math.min(.86,.34+sceneZone*.055+enemyPressure+(boosted?.16:0)+(combo>1?.05:0));
  musicIntensity+=(target-musicIntensity)*Math.min(1,dt*(target>musicIntensity?1.5:.55));
- const targetTempo=w.bpm+musicIntensity*7+(isBoss?13:0)+(boosted?3:0);
+ const targetTempo=w.bpm+musicIntensity*8+(isBoss?12:0)+(boosted?3:0);
  musicTempo+=(targetTempo-musicTempo)*Math.min(1,dt*.8);
  if(musicFilter)musicFilter.frequency.setTargetAtTime(w.cutoff*(0.82+musicIntensity*.38),ac.currentTime,.18);
  if(musicBus)musicBus.gain.setTargetAtTime(.58+musicIntensity*.1,ac.currentTime,.16);if(echoDelay)echoDelay.delayTime.setTargetAtTime(60/musicTempo*.75,ac.currentTime,.2);

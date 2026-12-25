@@ -1,5 +1,12 @@
 # LOWLIGHT — SQUADRON: Mission Mars
 
+## Version 2.9 — ponts ancrés, textures suivant la structure, musique actuelle
+
+- **Ponts et arches ancrés :** piliers enterrés sous le terrain échantillonné autour de leur emprise, semelles enterrées, poutre qui monte avec les parois du canyon et arche supprimée quand les parois sont trop hautes. L'arche sans piliers de l'avant-poste a disparu. Aiguilles rocheuses, antennes, plateformes, épaves et cristaux sont aussi posés sur le terrain échantillonné.
+- **Textures suivant la structure 3D :** projection triplanaire en coordonnées monde réelles (x, hauteur, progression de mission) pour le terrain et les structures, échelle cohérente par matériau, plus aucun glissement lié au défilement ni retournement d'orientation sur les pentes. UV attachées aux objets pour vaisseaux et boss, fondu vers les UV pendant la rotation de victoire. Atlas procédural léger conservé, qualité adaptative conservée.
+- **Musique encore plus moderne :** 808 saturées syncopées avec glissandos, basse reese désaccordée, kick punchy, caisse claire doublée d'un clap, charley en doubles-croches avec ouvertures en contretemps et rolls trap, sidechain plus profond et rapide, lead supersaw, arpèges gatés, silence pré-drop et montée de caisse claire avant le drop, tempos relevés. Identité héroïque conservée, aucun asset externe.
+- Marqueur **V2.9** visible au menu et dans le HUD, validation iPhone avant merge.
+
 ## Version 2.8 — musique modernisée
 
 - Production moderne, identité héroïque escadron conservée : sidechain léger sous le kick, basse synthé punchy avec sub et filtre d'attaque, drums trap et breakbeat dosés (rolls de charley, ghost notes, kick syncopé), arpèges synthwave en doubles-croches à haute intensité.
