@@ -5,20 +5,181 @@
 #galaxyMap{display:none;background:radial-gradient(ellipse at 50% 42%,#182b4b 0%,#10152d 42%,#070914 100%);z-index:6}#galaxyMap .panel{width:min(760px,96vw);padding:clamp(16px,3vw,30px);background:linear-gradient(145deg,#101d39f2,#080d20f5);border-color:#68c9e977}#galaxyMap .eyebrow{color:#8cecff}#galaxyMap .heading{font-size:clamp(25px,5vw,42px);margin:8px 0}#galaxyMap .story{margin:8px auto 12px;font-size:13px}#starChart{position:relative;width:100%;height:clamp(235px,43vh,340px);margin:12px auto 8px;overflow:hidden;border:1px solid #6bb9df55;border-radius:13px;background:radial-gradient(ellipse at 50% 50%,#263d6533,transparent 65%),repeating-radial-gradient(ellipse at 50% 50%,transparent 0 58px,#78b9df12 59px 60px),linear-gradient(135deg,#080e20,#101b35)}#starChart:before{content:'';position:absolute;inset:0;background-image:radial-gradient(1px 1px at 8% 18%,#fff 99%,transparent),radial-gradient(1px 1px at 21% 73%,#9eeaff 99%,transparent),radial-gradient(2px 2px at 77% 22%,#fff 99%,transparent),radial-gradient(1px 1px at 88% 81%,#fff 99%,transparent),radial-gradient(1px 1px at 53% 13%,#fff 99%,transparent),radial-gradient(1px 1px at 41% 86%,#fff 99%,transparent);background-size:100% 100%}#starChart svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.star-route{fill:none;stroke:#5b92c8;stroke-width:.7;stroke-dasharray:2 2;opacity:.8}.star-route.active{stroke:#8cf3ff;stroke-width:1.35;stroke-dasharray:3 1;filter:drop-shadow(0 0 2px #4bdcff)}.planet-node{position:absolute;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:3px;min-width:55px;color:#b9c9e5;font-size:10px;font-weight:800;letter-spacing:1px;text-shadow:0 1px 5px #000}.planet-orb{width:24px;height:24px;border-radius:50%;border:1px solid #a7c8e8;background:radial-gradient(circle at 30% 28%,#fff,#9b8c91 22%,#4c526b 66%,#151c36);box-shadow:0 0 12px #76bce855}.planet-node.done .planet-orb{border-color:#76edc8;box-shadow:0 0 13px #49e8c988}.planet-node.current{color:#fff}.planet-node.current .planet-orb{width:31px;height:31px;background:radial-gradient(circle at 30% 25%,#fff2c8,#f28a55 30%,#8d3c42 70%,#321e39);box-shadow:0 0 20px #ff956c}.planet-node.target{color:#a5f5ff}.planet-node.target .planet-orb{width:34px;height:34px;border:2px solid #9df8ff;background:radial-gradient(circle at 30% 25%,#fff,#8cecff 28%,#2876b5 70%,#102445);box-shadow:0 0 22px #59eaff;animation:targetPulse 1.5s ease-in-out infinite alternate}.planet-node .tag{font-size:8px;color:#8cecff;letter-spacing:1.4px}@keyframes targetPulse{to{box-shadow:0 0 30px #59eaff,0 0 8px #fff}}#mapStatus{display:flex;justify-content:center;gap:clamp(10px,4vw,30px);flex-wrap:wrap;font-size:11px;letter-spacing:1.5px;color:#d7eaff}#mapStatus strong{color:#fff}#mapStatus .arrow{color:#83f0ff;font-size:16px}@media(max-height:520px){#starChart{height:190px}#galaxyMap .panel{padding:12px}#galaxyMap .story{display:none}#galaxyMap .buttons{margin:10px auto}}.screen{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,#09091abb,#150919ed);z-index:4;padding:18px}#pause,#end{display:none}.panel{width:min(650px,94vw);max-height:95vh;overflow:auto;background:linear-gradient(145deg,#2b1924f0,#090c21f4);border:1px solid #ee936a85;border-radius:18px;box-shadow:0 20px 95px #0009,0 0 35px #9d4b3318;padding:clamp(22px,5vw,48px);text-align:center}.eyebrow{font-size:12px;letter-spacing:5px;color:#ffab82}.heading{font-size:clamp(32px,7vw,58px);letter-spacing:3px;line-height:1.06;margin:14px 0 3px;font-weight:900}.accent{color:#ff8b5c}h2{margin:16px 0}p{color:#dbc4c0;line-height:1.55}.story{font-size:15px;max-width:460px;margin:18px auto}.buttons{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px auto}button{font:inherit;cursor:pointer;border:1px solid #f8a67d;border-radius:9px;background:#d65b42;color:white;padding:13px 23px;font-weight:750;letter-spacing:1px}button:hover{filter:brightness(1.15)}button.secondary{background:#251a31;border-color:#835969}.chip{display:inline-block;border:1px solid #a06f66;color:#ffceae;border-radius:6px;padding:5px 10px;font-size:11px;letter-spacing:1px;margin:4px}.controls{margin:15px 0 0;font-size:13px;color:#ceb5b3}.controls strong{color:#fff}.warning{color:#ffdaac;font-size:12px}
 @media(pointer:coarse),(any-pointer:coarse),(max-width:650px){#bottom{display:none}#top{padding:10px 13px}.nums{font-size:18px}#soundbar{bottom:181px;right:6px}}
 #soundbar{position:absolute;bottom:48px;right:14px;pointer-events:auto;display:flex;align-items:center;gap:7px;background:#101626e3;border:1px solid #66b8c466;border-radius:9px;padding:6px 8px;color:#e1faff;font-size:11px;letter-spacing:.3px;z-index:3}#soundbar button{padding:6px 10px;font-size:11px;background:#176779;border:1px solid #8ad9df}#audioStatus{min-width:75px;text-align:center}@media(pointer:coarse),(any-pointer:coarse),(max-width:650px){#soundbar{bottom:190px;right:6px}}@media(max-width:480px) and (orientation:portrait){#soundbar{bottom:245px;right:6px}}#fallback{position:absolute;inset:0;background:#100c1c;display:none;z-index:10;padding:30px;text-align:center;align-content:center}\n#hyperspace{position:fixed;inset:-15%;z-index:2;pointer-events:none;opacity:0;display:none;background:repeating-linear-gradient(90deg,transparent 0 7%,#8ceeff22 7.1% 7.25%,transparent 7.4% 14%),radial-gradient(ellipse at center,transparent 28%,#4bdcff18 70%,#7ceaff35 100%);mix-blend-mode:screen;transform:perspective(500px) scaleX(.85);}\n#hyperspace.active{display:block;opacity:1;animation:hyperWarp .22s linear infinite;}\n@keyframes hyperWarp{0%{transform:perspective(500px) scaleX(.78) translateX(-1.5%);filter:brightness(1.1)}50%{transform:perspective(500px) scaleX(1.12) translateX(1.5%);filter:brightness(1.8)}100%{transform:perspective(500px) scaleX(.78) translateX(-1.5%);filter:brightness(1.1)}}
+
+#menu{background:linear-gradient(180deg,#05081655,#160919aa 58%,#090714e8);overflow:hidden}
+#menu .panel{width:min(920px,97vw);max-height:98vh;padding:clamp(14px,3vw,34px);background:linear-gradient(145deg,#1c1838d9,#090c21e8);backdrop-filter:blur(3px)}
+.title-art{position:relative;height:clamp(118px,24vh,205px);overflow:hidden;border:1px solid #7fd8ff55;border-radius:16px;background:radial-gradient(ellipse at 78% 88%,#ff7a3c88,transparent 34%),radial-gradient(circle at 78% 92%,#ffb27a 0 12%,#c64b32 13% 24%,#5c2438 25% 38%,transparent 39%),linear-gradient(180deg,#050816,#17264d 58%,#3b1d3d)}
+.title-art:before{content:'';position:absolute;inset:0;background-image:radial-gradient(1px 1px at 7% 22%,#fff 99%,transparent),radial-gradient(1px 1px at 19% 68%,#bff3ff 99%,transparent),radial-gradient(2px 2px at 34% 18%,#fff 99%,transparent),radial-gradient(1px 1px at 52% 42%,#ffe2b8 99%,transparent),radial-gradient(1px 1px at 66% 16%,#fff 99%,transparent),radial-gradient(1px 1px at 91% 34%,#bff3ff 99%,transparent);animation:starDrift 9s linear infinite}
+.title-art:after{content:'';position:absolute;left:-10%;right:-10%;bottom:-38%;height:58%;background:linear-gradient(180deg,#8d3c42,#2b1428);clip-path:polygon(0 62%,12% 42%,24% 58%,38% 30%,52% 55%,66% 38%,80% 60%,100% 42%,100% 100%,0 100%)}
+@keyframes starDrift{from{transform:translateX(0)}to{transform:translateX(-28px)}}
+.squadron-art{position:absolute;inset:0;z-index:2;animation:squadronFloat 4.5s ease-in-out infinite alternate}
+@keyframes squadronFloat{from{transform:translateY(3px)}to{transform:translateY(-5px)}}
+.ship-art{position:absolute;width:92px;height:58px;filter:drop-shadow(0 8px 10px #000a)}
+.ship-art:before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,#f4fbff,#7fb8cc 45%,#263d5c);clip-path:polygon(50% 0,62% 48%,100% 88%,72% 78%,58% 100%,42% 100%,28% 78%,0 88%,38% 48%)}
+.ship-art:after{content:'';position:absolute;left:43%;top:24%;width:14%;height:34%;border-radius:50%;background:#8cecff;box-shadow:0 0 14px #59eaff}
+.ship-art.leader{left:50%;top:34%;transform:translateX(-50%) scale(1.18)}
+.ship-art.nova{left:24%;top:48%;transform:scale(.78) rotate(-5deg);filter:drop-shadow(0 0 12px #25e6ff)}
+.ship-art.orion{right:24%;top:48%;transform:scale(.78) rotate(5deg);filter:drop-shadow(0 0 12px #59ff8c)}
+.ship-art.vega{left:50%;top:8%;transform:translateX(-50%) scale(.62);filter:drop-shadow(0 0 12px #ff9e40)}
+.logo-lockup{position:relative;z-index:3;margin-top:-8px;text-shadow:0 4px 18px #000}
+.home-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:14px;text-align:left;margin-top:14px}
+.briefing,.wingmen-card{background:#0b1626b8;border:1px solid #6fd8ff44;border-radius:13px;padding:13px 15px}
+.briefing h3,.wingmen-card h3{margin:0 0 7px;color:#8cecff;letter-spacing:2px;font-size:12px}
+.briefing p{margin:0;font-size:13px}
+.wingman-row{display:flex;gap:9px;align-items:center;margin:8px 0;font-size:12px;color:#dcefff}
+.wingman-dot{width:13px;height:13px;border-radius:50%;flex:0 0 auto;box-shadow:0 0 10px currentColor}
+.menu-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:16px auto 8px;max-width:760px}
+.menu-actions button{min-height:50px;padding:11px 10px}
+.menu-actions .primary{grid-column:span 3;font-size:17px;background:linear-gradient(180deg,#ff7a4d,#c94332)}
+button:focus-visible{outline:3px solid #8cecff;outline-offset:2px}
+#credits{display:none;text-align:left;background:#080d20d9;border:1px solid #ee936a66;border-radius:12px;padding:12px 15px;margin:10px auto;max-width:760px;font-size:13px;color:#e8d8d5}
+#intro,#megaIntro{position:absolute;inset:0;z-index:8;display:none;align-items:flex-end;justify-content:center;padding:clamp(14px,4vw,42px);background:linear-gradient(180deg,#02040d22,#05081688 55%,#02040df2);color:#fff}
+#megaIntro{background:radial-gradient(ellipse at center,transparent 20%,#000c 78%),linear-gradient(180deg,#000d,#160512e8);align-items:center;text-align:center}
+.intro-card{width:min(820px,96vw);background:#071326d9;border:1px solid #6fd8ff88;border-left:5px solid #6fd8ff;border-radius:16px;padding:18px 20px;box-shadow:0 20px 70px #000}
+.intro-kicker{color:#8cecff;letter-spacing:4px;font-size:11px;font-weight:800}
+#introTitle,#megaTitle{font-size:clamp(28px,6vw,58px);font-weight:950;letter-spacing:3px;line-height:1.05;margin:8px 0}
+#introText{font-size:clamp(15px,2.4vw,20px);color:#eaf7ff;min-height:3.2em}
+.intro-progress{height:6px;background:#ffffff22;border-radius:99px;overflow:hidden;margin:14px 0}
+#introFill{height:100%;width:0;background:linear-gradient(90deg,#59eaff,#ffb27a)}
+.intro-actions{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+#megaSilhouette{font-size:clamp(54px,13vw,150px);line-height:1;filter:drop-shadow(0 0 28px #ff3355);animation:megaEmerge 5.5s ease-out both}
+@keyframes megaEmerge{from{transform:translateY(70px) scale(.72);opacity:0}to{transform:translateY(0) scale(1);opacity:1}}
+#bossSegments{position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 calc(33.333% - 2px),#fff calc(33.333% - 2px) 33.333%);opacity:.75;pointer-events:none}
+#bossmeter{position:relative}
+@media(max-width:680px){.home-grid{grid-template-columns:1fr}.menu-actions{grid-template-columns:1fr 1fr}.menu-actions .primary{grid-column:span 2}.title-art{height:132px}.ship-art{width:68px;height:44px}.ship-art.nova{left:13%}.ship-art.orion{right:13%}#menu .panel{padding:12px}.story{font-size:13px;margin:10px auto}.controls{font-size:11px}}
+@media(prefers-reduced-motion:reduce){.title-art:before,.squadron-art,#megaSilhouette,.planet-node.target .planet-orb{animation:none!important}}
 </style></head><body><canvas id="gl"></canvas><div id="hyperspace" aria-hidden="true"></div><div id="fallback">Ce navigateur n'a pas permis d'initialiser WebGL. Essaie Chrome ou Edge avec l'accélération graphique activée.</div>
-<div id="hud"><div id="top"><div id="stat"><div class="small">BOUCLIER</div><div id="shield"><div id="shieldfill"></div></div><div class="small">SCORE</div><div class="nums" id="score">000000</div></div><div id="right"><div class="small">MISSION MARS / <span id="phase">01</span></div><div class="nums" id="kills">00 <span style="font-size:11px;color:#ffb88c">CIBLES</span></div><div class="small" style="margin-top:7px">BOOST</div><div id="boostbar"><div id="boostfill"></div></div></div></div><div id="bossbar"><label>FORTERESSE — COEUR</label><div id="bossmeter"><div id="bossfill"></div></div></div><div id="msg"></div><div id="radio"></div><div id="soundbar"><span id="audioStatus">SON : PRÊT</span><button id="audioButton" type="button">TEST / SON</button></div><div id="bottom">V2.0 · FLÈCHES / WASD · PILOTAGE &nbsp; | &nbsp; ESPACE · LASER &nbsp; | &nbsp; MAJ · BOOST &nbsp; | &nbsp; P · PAUSE &nbsp; | &nbsp; M · SON</div></div>
-<div id="menu" class="screen"><div class="panel"><div class="eyebrow">LOWLIGHT UNIVERSE / EPISODE 01</div><div class="heading">LOWLIGHT<br><span class="accent">SQUADRON</span></div><div style="letter-spacing:5px;color:#ffd9b5;margin-top:12px;font-size:14px">MISSION MARS</div><p class="story">Six missions t’attendent : Mars, Europa, la Lune, Titan, Io et Encelade. Chaque monde possède son terrain, son boss et ses dangers. À chaque victoire, profite d’un tour d’honneur à 360° avant de poursuivre la campagne.</p><div><span class="chip">VAISSEAU 3D</span><span class="chip">3 TYPES D'ENNEMIS</span><span class="chip">6 MONDES</span><span class="chip">VICTOIRE 360°</span><span class="chip">MUSIQUE DYNAMIQUE</span></div><div class="buttons"><button id="start">DÉMARRER LA MISSION</button><button id="easy" class="secondary">MODE ENFANT : NON</button></div><div class="controls"><strong>Flèches / WASD</strong> pilotage · <strong>Espace</strong> tirs · <strong>Maj</strong> boost<br><strong>P</strong> pause · <strong>M</strong> son · <strong>Manette</strong> compatible · joystick tactile Orbital</div><p class="warning">Version V2.0 — lots 0+1 debug et consistance · Fichier autonome · Aucun téléchargement supplémentaire · Audio activé après interaction</p></div></div>
-<div id="galaxyMap" class="screen"><div class="panel"><div class="eyebrow">LOWLIGHT SQUADRON / CARTE DE NAVIGATION</div><div class="heading">CARTE <span class="accent">GALACTIQUE</span></div><p class="story">Cap sur le prochain secteur. Trace de navigation et position de la flotte mises à jour.</p><div id="starChart"><svg viewBox="0 0 100 60" preserveAspectRatio="none" aria-hidden="true"><path class="star-route" d="M12 43 L29 17 L47 39 L67 13 L87 43 L72 52"/><path id="activeRoute" class="star-route active" d="M12 43 L29 17"/></svg><div class="planet-node" data-planet="1" style="left:12%;top:72%"><span class="planet-orb"></span><span>MARS</span></div><div class="planet-node" data-planet="2" style="left:29%;top:28%"><span class="planet-orb"></span><span>EUROPA</span></div><div class="planet-node" data-planet="3" style="left:47%;top:65%"><span class="planet-orb"></span><span>LUNE</span></div><div class="planet-node" data-planet="4" style="left:67%;top:22%"><span class="planet-orb"></span><span>TITAN</span></div><div class="planet-node" data-planet="5" style="left:87%;top:72%"><span class="planet-orb"></span><span>IO</span></div><div class="planet-node" data-planet="6" style="left:72%;top:87%"><span class="planet-orb"></span><span>ENCELADE</span></div></div><div id="mapStatus"><span>DÉPART : <strong id="mapFrom">MARS</strong></span><span class="arrow">➜</span><span>DESTINATION : <strong id="mapTo">EUROPA</strong></span></div><div class="buttons"><button id="continueFlight">LANCER LA MISSION SUIVANTE</button></div><p class="controls">Navigation automatique dans <strong id="mapCountdown">7</strong> s</p></div></div><div id="pause" class="screen"><div class="panel"><div class="eyebrow">MISSION SUSPENDUE</div><h2>PAUSE</h2><p>La partie est arrêtée. Reprends ta mission ou retourne à l’accueil.</p><div class="buttons"><button id="resume">REPRENDRE</button><button id="restartPause" class="secondary">RECOMMENCER LA MISSION</button><button id="menuPause" class="secondary">RETOUR AU MENU GÉNÉRAL</button></div><p class="controls">La progression de la mission en cours sera abandonnée si tu retournes à l’accueil.</p></div></div>
+<div id="hud"><div id="top"><div id="stat"><div class="small">BOUCLIER</div><div id="shield"><div id="shieldfill"></div></div><div class="small">SCORE</div><div class="nums" id="score">000000</div></div><div id="right"><div class="small">MISSION MARS / <span id="phase">01</span></div><div class="nums" id="kills">00 <span style="font-size:11px;color:#ffb88c">CIBLES</span></div><div class="small" style="margin-top:7px">BOOST</div><div id="boostbar"><div id="boostfill"></div></div></div></div><div id="bossbar"><label id="bossLabel">BOSS</label><div id="bossmeter"><div id="bossfill"></div><div id="bossSegments"></div></div></div><div id="msg"></div><div id="radio"></div><div id="soundbar"><span id="audioStatus">SON : PRÊT</span><button id="audioButton" type="button">TEST / SON</button></div><div id="bottom">V2.6 · FLÈCHES / WASD · PILOTAGE &nbsp; | &nbsp; ESPACE · LASER &nbsp; | &nbsp; MAJ · BOOST &nbsp; | &nbsp; P · PAUSE &nbsp; | &nbsp; M · SON</div></div>
+<div id="menu" class="screen"><div class="panel">
+<div class="title-art" aria-hidden="true"><div class="squadron-art"><div class="ship-art vega"></div><div class="ship-art nova"></div><div class="ship-art leader"></div><div class="ship-art orion"></div></div></div>
+<div class="logo-lockup"><div class="eyebrow">LOWLIGHT UNIVERSE / ÉPISODE 01</div><div class="heading">LOWLIGHT<br><span class="accent">SQUADRON</span></div><div style="letter-spacing:5px;color:#ffd9b5;margin-top:8px;font-size:14px">MISSION MARS — CAMPAGNE SYSTÈME SOLAIRE</div></div>
+<p class="story">Six mondes, une ceinture d’astéroïdes, un escadron, une forteresse à faire tomber sur chaque planète. Décolle avec NOVA, ORION et VEGA, traverse les canyons, puis affronte le méga-boss final.</p>
+<div class="home-grid">
+<section class="briefing" aria-label="Briefing mission"><h3>BRIEFING — MISSION 01 · MARS</h3><p><strong>Objectif :</strong> franchir les six zones du canyon, protéger l’escadron et détruire les tourelles puis le cœur de la forteresse. <strong>Durée :</strong> environ 2 min 30 avant le boss. <strong>Contrôles :</strong> joystick tactile ou flèches, tir et boost à deux pouces.</p></section>
+<section class="wingmen-card" aria-label="Ailiers"><h3>TON ESCADRON</h3>
+<div class="wingman-row"><span class="wingman-dot" style="color:#25e6ff;background:#25e6ff"></span><span><strong>NOVA</strong> — éclaireuse cyan, appels radio et formation de victoire.</span></div>
+<div class="wingman-row"><span class="wingman-dot" style="color:#59ff8c;background:#59ff8c"></span><span><strong>ORION</strong> — ailier vert, surveillance des contacts.</span></div>
+<div class="wingman-row"><span class="wingman-dot" style="color:#ff9e40;background:#ff9e40"></span><span><strong>VEGA</strong> — ailier orange, couverture arrière.</span></div></section>
+</div>
+<nav class="menu-actions" aria-label="Menu principal">
+<button id="start" class="primary" type="button">▶ JOUER — INTRODUCTION</button>
+<button id="quickStart" type="button">REPRISE RAPIDE</button>
+<button id="menuMap" class="secondary" type="button">CARTE GALACTIQUE</button>
+<button id="easy" class="secondary" type="button" aria-pressed="false">MODE ENFANT : NON</button>
+<button id="menuSound" class="secondary" type="button">SON : TESTER</button>
+<button id="menuCredits" class="secondary" type="button" aria-expanded="false">CRÉDITS</button>
+<button id="testSpace" class="secondary" type="button">TEST : NIVEAU ESPACE</button><button id="testMega" class="secondary" type="button">TEST : BOSS FINAL</button>
+</nav>
+<div id="credits" tabindex="-1"><strong>LOWLIGHT SQUADRON</strong> — jeu WebGL autonome, aucun asset externe. Musique, textures et vaisseaux générés en code. Inspiration arcade escadron, sans asset copié. Conception et développement : projet FFF3347. Version V2.5, validation iPhone en cours.</div>
+<div><span class="chip">6 MONDES + ESPACE + MÉGA-BOSS</span><span class="chip">ESCADRON RADIO</span><span class="chip">BOSS VARIÉS</span><span class="chip">MUSIQUE DYNAMIQUE</span><span class="chip">TEXTURES 32 BITS</span></div>
+<div class="controls"><strong>Flèches / WASD</strong> pilotage · <strong>Espace</strong> tirs · <strong>Maj</strong> boost · <strong>P</strong> pause · <strong>M</strong> son · <strong>Manette</strong> compatible · joystick tactile Orbital</div>
+<p class="warning">Version V2.6 — accueil, boss variés, niveau spatial et méga-boss · Fichier autonome · Audio activé après interaction</p>
+</div></div>
+<div id="intro" role="dialog" aria-modal="true" aria-labelledby="introTitle"><div class="intro-card">
+<div class="intro-kicker" id="introKicker">TRANSMISSION ESCADRON</div><div id="introTitle">DÉCOLLAGE</div>
+<p id="introText" aria-live="polite"></p><div class="intro-progress" aria-hidden="true"><div id="introFill"></div></div>
+<div class="intro-actions"><span class="controls">Touche l’écran pour passer · environ 12 secondes</span><button id="skipIntro" type="button">PASSER L’INTRO ▸</button></div>
+</div></div>
+<div id="megaIntro" role="alertdialog" aria-modal="true" aria-labelledby="megaTitle"><div>
+<div class="intro-kicker" style="color:#ff8fa3">⚠ ALERTE MAXIMALE — SIGNAL INCONNU</div><div id="megaSilhouette" aria-hidden="true">◆</div>
+<div id="megaTitle">LE DÉVOREUR D’ORBITE</div><p id="megaText" aria-live="polite" style="font-size:clamp(15px,2.5vw,21px);color:#ffe8ec"></p>
+<button id="skipMega" type="button">AFFRONTER LE MÉGA-BOSS ▸</button></div></div>
+<div id="galaxyMap" class="screen"><div class="panel"><div class="eyebrow">LOWLIGHT SQUADRON / CARTE DE NAVIGATION</div><div class="heading">CARTE <span class="accent">GALACTIQUE</span></div><p class="story">Cap sur le prochain secteur. Trace de navigation et position de la flotte mises à jour.</p><div id="starChart"><svg viewBox="0 0 100 60" preserveAspectRatio="none" aria-hidden="true"><path class="star-route" d="M12 43 L29 17 L47 39 L67 13 L87 43 L72 52 L92 18"/><path id="activeRoute" class="star-route active" d="M12 43 L29 17"/></svg><div class="planet-node" data-planet="1" style="left:12%;top:72%"><span class="planet-orb"></span><span>MARS</span></div><div class="planet-node" data-planet="2" style="left:29%;top:28%"><span class="planet-orb"></span><span>EUROPA</span></div><div class="planet-node" data-planet="3" style="left:47%;top:65%"><span class="planet-orb"></span><span>LUNE</span></div><div class="planet-node" data-planet="4" style="left:67%;top:22%"><span class="planet-orb"></span><span>TITAN</span></div><div class="planet-node" data-planet="5" style="left:87%;top:72%"><span class="planet-orb"></span><span>IO</span></div><div class="planet-node" data-planet="6" style="left:72%;top:87%"><span class="planet-orb"></span><span>ENCELADE</span></div><div class="planet-node" data-planet="7" style="left:92%;top:30%"><span class="planet-orb"></span><span>ORBITE</span></div></div><div id="mapStatus"><span>DÉPART : <strong id="mapFrom">MARS</strong></span><span class="arrow">➜</span><span>DESTINATION : <strong id="mapTo">EUROPA</strong></span></div><div class="buttons"><button id="continueFlight">LANCER LA MISSION SUIVANTE</button></div><p class="controls">Navigation automatique dans <strong id="mapCountdown">7</strong> s</p></div></div><div id="pause" class="screen"><div class="panel"><div class="eyebrow">MISSION SUSPENDUE</div><h2>PAUSE</h2><p>La partie est arrêtée. Reprends ta mission ou retourne à l’accueil.</p><div class="buttons"><button id="resume">REPRENDRE</button><button id="restartPause" class="secondary">RECOMMENCER LA MISSION</button><button id="menuPause" class="secondary">RETOUR AU MENU GÉNÉRAL</button></div><p class="controls">La progression de la mission en cours sera abandonnée si tu retournes à l’accueil.</p></div></div>
 <div id="end" class="screen"><div class="panel"><div class="eyebrow" id="endLabel">FIN DE MISSION</div><div class="heading" id="endTitle">MISSION TERMINÉE</div><p id="endDetail"></p><div class="buttons"><button id="again">REJOUER</button><button id="endMenu" class="secondary">MENU</button></div></div></div>
 <script>
 (()=>{'use strict';
 const canvas=document.getElementById('gl'),fallback=document.getElementById('fallback');const gl=canvas.getContext('webgl',{alpha:false,antialias:true,depth:true,powerPreference:'high-performance'})||canvas.getContext('experimental-webgl');if(!gl){fallback.style.display='block';return}
-const vs=`attribute vec3 aPosition;attribute vec3 aColor;attribute float aMaterial;uniform vec3 uCamera;uniform float uAspect;uniform float uLight;varying vec3 vColor;varying vec3 vWorld;varying float vMaterial;varying float vDistance;void main(){float d=uCamera.z-aPosition.z;gl_Position=vec4((aPosition.x-uCamera.x)*1.65,(aPosition.y-uCamera.y)*1.65*uAspect,d*1.00125-3.0019,d);vDistance=d;vColor=aColor*uLight;vWorld=aPosition;vMaterial=aMaterial;}`;
-const fs=`precision highp float;varying vec3 vColor;varying vec3 vWorld;varying float vMaterial;varying float vDistance;uniform vec3 uFog;uniform float uScroll;float noise2(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}float smoothNoise(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.0-2.0*f);return mix(mix(noise2(i),noise2(i+vec2(1.,0.)),f.x),mix(noise2(i+vec2(0.,1.)),noise2(i+vec2(1.,1.)),f.x),f.y);}void main(){vec3 col=vColor;if(vMaterial>0.5){float worldZ=vWorld.z-uScroll;vec2 p=vec2(vWorld.x+vWorld.y*.24,worldZ+vWorld.y*.16);float broad=smoothNoise(p*.22);float medium=smoothNoise(p*.88);float close=clamp((70.0-vDistance)/55.0,0.0,1.0);float flecks=(noise2(floor(p*2.0))-.5)*close;float layer=sin(vWorld.y*5.0+worldZ*.09)*.035;float lit=.85+broad*.16+medium*.075+flecks*.09+layer;col=clamp(col*lit,0.0,1.0);}float fog=clamp((vDistance-24.0)/190.0,0.0,0.76);gl_FragColor=vec4(mix(col,uFog,fog),1.0);}`;
+const vs=`attribute vec3 aPosition;attribute vec3 aColor;attribute float aMaterial;attribute vec3 aNormal;attribute vec2 aUv;uniform vec3 uCamera;uniform float uAspect;uniform float uLight;varying vec3 vColor;varying vec3 vWorld;varying float vMaterial;varying float vDistance;varying vec3 vNormal;varying vec2 vUv;void main(){float d=uCamera.z-aPosition.z;gl_Position=vec4((aPosition.x-uCamera.x)*1.65,(aPosition.y-uCamera.y)*1.65*uAspect,d*1.00125-3.0019,d);vDistance=d;vColor=aColor*uLight;vWorld=aPosition;vMaterial=aMaterial;vNormal=aNormal;vUv=aUv;}`;
+const fs=`precision highp float;
+varying vec3 vColor;varying vec3 vWorld;varying float vMaterial;varying float vDistance;varying vec3 vNormal;varying vec2 vUv;
+uniform vec3 uFog;uniform float uScroll;uniform sampler2D uAtlas;uniform float uQuality;uniform vec2 uResolution;uniform float uTime;uniform float uWorld;
+float hash12(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
+vec2 atlasUv(float mat,vec2 uv){
+ float tile=max(mat-1.0,0.0);vec2 cell=vec2(mod(tile,4.0),floor(tile/4.0));
+ vec2 local=fract(uv);local=local*(120.0/128.0)+(4.0/128.0);
+ return (cell+local)/vec2(4.0,2.0);
+}
+void main(){
+ vec3 base=vColor;float mat=floor(vMaterial+.5);
+ vec3 N=normalize(vNormal);vec3 V=vec3(0.0,0.0,1.0);if(dot(N,V)<0.0)N=-N;
+ float detail=1.0;float height=.5;float rough=.82;float emissive=0.0;
+ if(mat>0.5&&mat<7.5){
+  float scale=(mat<3.5)?0.16:0.42;
+  vec2 uv=vUv*scale;
+  if(mat<3.5)uv.y+=(uScroll*scale);
+  vec4 tex=texture2D(uAtlas,atlasUv(mat,uv));
+  float fade=clamp((150.0-vDistance)/120.0,0.25,1.0);
+  detail=mix(1.0,tex.r,fade);height=tex.a;
+  base*=mix(vec3(1.0),tex.rgb,fade*.72);
+  if(uQuality>1.5&&vDistance<95.0){
+   float hx=texture2D(uAtlas,atlasUv(mat,uv+vec2(.012,0.0))).a;
+   float hy=texture2D(uAtlas,atlasUv(mat,uv+vec2(0.0,.012))).a;
+   N=normalize(N+vec3((height-hx)*1.15,(height-hy)*1.15,0.0));
+  }
+  rough=(mat>4.5&&mat<6.5)?0.34:((uWorld>1.5&&(uWorld<2.5||uWorld>5.5)&&mat<3.5)?0.42:0.84);
+ }
+ if(mat>7.5)emissive=.72+.16*sin(uTime*7.0+vWorld.x*.35);
+ vec3 L=normalize(vec3(-.42,.72,.55));
+ float diffuse=max(dot(N,L),0.0);
+ float hemi=.5+.5*N.y;
+ vec3 ambient=mix(uFog*.42,vec3(.42,.52,.68),hemi)*.52;
+ vec3 sun=mix(vec3(1.0,.72,.5),vec3(.72,.88,1.0),step(1.5,uWorld)*step(uWorld,2.5)+step(5.5,uWorld));
+ vec3 col=base*(ambient+sun*(.34+.78*diffuse));
+ vec3 H=normalize(L+V);
+ float spec=pow(max(dot(N,H),0.0),mix(72.0,14.0,rough))*(1.0-rough);
+ if(uQuality>.5)col+=sun*spec*(mat>4.5?.5:.22);
+ float rim=pow(1.0-max(dot(N,V),0.0),3.0);
+ col+=mix(uFog,vec3(.35,.75,1.0),.45)*rim*(mat>4.5?.2:.07);
+ col*=detail;
+ col+=base*emissive;
+ float lum=dot(col,vec3(.299,.587,.114));
+ col=mix(vec3(lum),col,1.12);
+ col=(col-.5)*1.045+.5;
+ float fog=1.0-exp(-pow(vDistance/178.0,1.55));
+ fog=clamp(fog,0.0,.82);
+ col=mix(col,uFog,fog);
+ if(uQuality>.5){vec2 q=gl_FragCoord.xy/uResolution-.5;col*=1.0-dot(q,q)*.28;}
+ gl_FragColor=vec4(clamp(col,0.0,1.0),1.0);
+}`;
 function shader(type,src){const s=gl.createShader(type);gl.shaderSource(s,src);gl.compileShader(s);if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(s));return s}
-let prog;try{prog=gl.createProgram();gl.attachShader(prog,shader(gl.VERTEX_SHADER,vs));gl.attachShader(prog,shader(gl.FRAGMENT_SHADER,fs));gl.linkProgram(prog);if(!gl.getProgramParameter(prog,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(prog))}catch(err){fallback.style.display='block';fallback.textContent='Erreur de compilation WebGL : '+err.message;return}gl.useProgram(prog);const aPos=gl.getAttribLocation(prog,'aPosition'),aColor=gl.getAttribLocation(prog,'aColor'),aMat=gl.getAttribLocation(prog,'aMaterial'),uCam=gl.getUniformLocation(prog,'uCamera'),uAspect=gl.getUniformLocation(prog,'uAspect'),uFog=gl.getUniformLocation(prog,'uFog'),uScroll=gl.getUniformLocation(prog,'uScroll'),uLight=gl.getUniformLocation(prog,'uLight'),vbo=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,vbo);gl.enableVertexAttribArray(aPos);gl.enableVertexAttribArray(aColor);gl.vertexAttribPointer(aPos,3,gl.FLOAT,false,28,0);gl.vertexAttribPointer(aColor,3,gl.FLOAT,false,28,12);gl.enableVertexAttribArray(aMat);gl.vertexAttribPointer(aMat,1,gl.FLOAT,false,28,24);gl.enable(gl.DEPTH_TEST);gl.depthFunc(gl.LEQUAL);gl.disable(gl.CULL_FACE);
-const $=id=>document.getElementById(id),menu=$('menu'),hud=$('hud'),pause=$('pause'),end=$('end'),msg=$('msg');let W=1,H=1;function resize(){const d=Math.min(devicePixelRatio||1,1.75);W=canvas.width=Math.round(innerWidth*d);H=canvas.height=Math.round(innerHeight*d);gl.viewport(0,0,W,H)}addEventListener('resize',resize);resize();
-const key={};addEventListener('keydown',e=>{if(['Space','ArrowUp','ArrowDown','ArrowLeft','ArrowRight'].includes(e.code))e.preventDefault();if(!key[e.code]){if(e.code==='KeyP')togglePause();if(e.code==='KeyM')toggleMute();if(e.code==='Escape'){if(state==='playing'||state==='paused')showMenu()}}key[e.code]=true});addEventListener('keyup',e=>{key[e.code]=false});addEventListener('blur',()=>{for(const k in key)key[k]=false});/* Orbital touch controller — adapted from ASTEROID BELT.
+let prog;try{prog=gl.createProgram();gl.attachShader(prog,shader(gl.VERTEX_SHADER,vs));gl.attachShader(prog,shader(gl.FRAGMENT_SHADER,fs));gl.linkProgram(prog);if(!gl.getProgramParameter(prog,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(prog))}catch(err){fallback.style.display='block';fallback.textContent='Erreur de compilation WebGL : '+err.message;return}gl.useProgram(prog);
+const aPos=gl.getAttribLocation(prog,'aPosition'),aColor=gl.getAttribLocation(prog,'aColor'),aMat=gl.getAttribLocation(prog,'aMaterial'),aNormal=gl.getAttribLocation(prog,'aNormal'),aUv=gl.getAttribLocation(prog,'aUv');
+const uCam=gl.getUniformLocation(prog,'uCamera'),uAspect=gl.getUniformLocation(prog,'uAspect'),uFog=gl.getUniformLocation(prog,'uFog'),uScroll=gl.getUniformLocation(prog,'uScroll'),uLight=gl.getUniformLocation(prog,'uLight'),uAtlas=gl.getUniformLocation(prog,'uAtlas'),uQuality=gl.getUniformLocation(prog,'uQuality'),uResolution=gl.getUniformLocation(prog,'uResolution'),uTime=gl.getUniformLocation(prog,'uTime'),uWorld=gl.getUniformLocation(prog,'uWorld');
+const vbo=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,vbo);
+for(const a of [aPos,aColor,aMat,aNormal,aUv])gl.enableVertexAttribArray(a);
+function bindVertexLayout(){const stride=48;gl.vertexAttribPointer(aPos,3,gl.FLOAT,false,stride,0);gl.vertexAttribPointer(aColor,3,gl.FLOAT,false,stride,12);gl.vertexAttribPointer(aMat,1,gl.FLOAT,false,stride,24);gl.vertexAttribPointer(aNormal,3,gl.FLOAT,false,stride,28);gl.vertexAttribPointer(aUv,2,gl.FLOAT,false,stride,40)}
+bindVertexLayout();gl.enable(gl.DEPTH_TEST);gl.depthFunc(gl.LEQUAL);gl.disable(gl.CULL_FACE);
+// One 512x256 procedural atlas (8 tiles of 128px, about 0.7 MB with mipmaps), generated at
+// startup in canvas: rock, sand, ice, metal, hull panels, dark tech, crystal. RGB is detail,
+// alpha is a cheap height/roughness hint used to perturb lighting. No external asset.
+function makeTextureAtlas(){
+ const c=document.createElement('canvas');c.width=512;c.height=256;const x=c.getContext('2d');
+ let seed=1234567;const rnd=()=>{seed=(seed*1664525+1013904223)>>>0;return seed/4294967296};
+ const tile=(i,fn)=>{x.save();x.beginPath();x.rect((i%4)*128,Math.floor(i/4)*128,128,128);x.clip();x.translate((i%4)*128,Math.floor(i/4)*128);fn();x.restore()};
+ const grain=(n,alpha,light)=>{for(let i=0;i<n;i++){const v=light?225+rnd()*30:35+rnd()*70;x.fillStyle=`rgba(${v},${v},${v},${alpha})`;x.fillRect(rnd()*128,rnd()*128,1+rnd()*2,1+rnd()*2)}};
+ tile(0,()=>{x.fillStyle='rgb(205,190,178)';x.fillRect(0,0,128,128);for(let y=0;y<128;y+=7+rnd()*8){x.fillStyle=`rgba(${120+rnd()*70},${95+rnd()*55},${80+rnd()*45},.34)`;x.fillRect(0,y,128,2+rnd()*4)}for(let i=0;i<34;i++){x.strokeStyle=`rgba(70,52,44,${.22+rnd()*.3})`;x.lineWidth=1+rnd()*1.6;x.beginPath();let px=rnd()*128,py=rnd()*128;x.moveTo(px,py);for(let j=0;j<4;j++){px+=(rnd()-.5)*34;py+=(rnd()-.5)*24;x.lineTo(px,py)}x.stroke()}grain(850,.16,false);grain(420,.12,true)});
+ tile(1,()=>{x.fillStyle='rgb(232,214,188)';x.fillRect(0,0,128,128);for(let y=-12;y<140;y+=9){x.strokeStyle=`rgba(166,126,82,${.18+rnd()*.18})`;x.lineWidth=2.2;x.beginPath();for(let px=0;px<=128;px+=8)x.lineTo(px,y+Math.sin(px*.09+y)*3);x.stroke()}grain(1300,.13,false);grain(700,.1,true)});
+ tile(2,()=>{const g=x.createLinearGradient(0,0,128,128);g.addColorStop(0,'rgb(238,250,255)');g.addColorStop(.55,'rgb(190,226,244)');g.addColorStop(1,'rgb(226,246,255)');x.fillStyle=g;x.fillRect(0,0,128,128);for(let i=0;i<26;i++){x.strokeStyle=`rgba(255,255,255,${.35+rnd()*.45})`;x.lineWidth=1+rnd()*1.8;x.beginPath();let px=rnd()*128,py=rnd()*128;x.moveTo(px,py);for(let j=0;j<5;j++){px+=(rnd()-.35)*42;py+=(rnd()-.5)*30;x.lineTo(px,py)}x.stroke()}for(let i=0;i<18;i++){x.strokeStyle='rgba(82,150,190,.28)';x.beginPath();x.moveTo(rnd()*128,rnd()*128);x.lineTo(rnd()*128,rnd()*128);x.stroke()}grain(260,.1,true)});
+ const panels=(base,line,accent)=>()=>{x.fillStyle=base;x.fillRect(0,0,128,128);grain(520,.09,false);grain(260,.07,true);x.strokeStyle=line;x.lineWidth=2;for(let i=0;i<=128;i+=32){x.beginPath();x.moveTo(i,0);x.lineTo(i,128);x.stroke();x.beginPath();x.moveTo(0,i);x.lineTo(128,i);x.stroke()}x.strokeStyle=accent;x.lineWidth=3;x.strokeRect(9,9,46,26);x.strokeRect(72,76,44,34);x.fillStyle=accent;for(const [px,py] of [[5,5],[123,5],[5,123],[123,123],[64,5],[64,123],[5,64],[123,64]]){x.beginPath();x.arc(px,py,2.4,0,7);x.fill()}for(let i=0;i<12;i++){x.fillStyle=`rgba(30,38,48,${.12+rnd()*.16})`;x.fillRect(rnd()*120,rnd()*120,8+rnd()*24,2+rnd()*5)}};
+ tile(3,panels('rgb(196,211,220)','rgba(62,82,98,.72)','rgba(92,122,142,.8)'));
+ tile(4,panels('rgb(218,224,228)','rgba(74,88,104,.78)','rgba(255,150,82,.72)'));
+ tile(5,panels('rgb(112,128,144)','rgba(28,38,52,.85)','rgba(84,220,255,.62)'));
+ tile(6,()=>{x.fillStyle='rgb(205,238,248)';x.fillRect(0,0,128,128);for(let i=0;i<30;i++){const px=rnd()*128,py=rnd()*128,r=8+rnd()*24;x.fillStyle=`rgba(${150+rnd()*90},${220+rnd()*35},255,${.18+rnd()*.25})`;x.beginPath();x.moveTo(px,py-r);x.lineTo(px+r*.55,py+r*.4);x.lineTo(px-r*.55,py+r*.4);x.closePath();x.fill();x.strokeStyle='rgba(255,255,255,.5)';x.stroke()}grain(300,.12,true)});
+ tile(7,()=>{x.fillStyle='rgb(235,245,250)';x.fillRect(0,0,128,128);grain(500,.08,false)});
+ // Alpha channel: derive a simple height hint from luminance for relief lighting.
+ const img=x.getImageData(0,0,512,256),d=img.data;for(let i=0;i<d.length;i+=4)d[i+3]=Math.max(70,Math.min(255,(d[i]*.35+d[i+1]*.45+d[i+2]*.2)|0));x.putImageData(img,0,0);
+ const tex=gl.createTexture();gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,tex);
+ gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+ gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);
+ gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,c);gl.generateMipmap(gl.TEXTURE_2D);
+ const aniso=gl.getExtension('EXT_texture_filter_anisotropic');if(aniso)gl.texParameterf(gl.TEXTURE_2D,aniso.TEXTURE_MAX_ANISOTROPY_EXT,Math.min(4,gl.getParameter(aniso.MAX_TEXTURE_MAX_ANISOTROPY_EXT)));
+ gl.uniform1i(uAtlas,0);return tex;
+}
+const textureAtlas=makeTextureAtlas();
+let qualityLevel=(navigator.hardwareConcurrency&&navigator.hardwareConcurrency<=4)?1:2,qualityTimer=0,frameEma=16.7;
+const QUALITY_DPR=[1.05,1.35,1.75];
+const $=id=>document.getElementById(id),menu=$('menu'),hud=$('hud'),pause=$('pause'),end=$('end'),msg=$('msg');let W=1,H=1;function resize(){const d=Math.min(devicePixelRatio||1,QUALITY_DPR[qualityLevel]);W=canvas.width=Math.round(innerWidth*d);H=canvas.height=Math.round(innerHeight*d);gl.viewport(0,0,W,H)}function adaptQuality(dt){if(dt<=0||dt>.1)return;frameEma=frameEma*.94+(dt*1000)*.06;qualityTimer+=dt;if(qualityTimer<2.5)return;qualityTimer=0;if(frameEma>23&&qualityLevel>0){qualityLevel--;resize()}else if(frameEma<16.8&&qualityLevel<2){qualityLevel++;resize()}}addEventListener('resize',resize);resize();
+const key={};addEventListener('keydown',e=>{if(['Space','ArrowUp','ArrowDown','ArrowLeft','ArrowRight'].includes(e.code))e.preventDefault();if(!key[e.code]){if(e.code==='KeyP')togglePause();if(e.code==='KeyM')toggleMute();if(e.code==='Escape'){if(state==='playing'||state==='paused'||state==='intro'||state==='megaIntro')showMenu()}if((e.code==='Enter'||e.code==='Space')&&state==='intro')begin();if((e.code==='Enter'||e.code==='Space')&&state==='megaIntro')startMegaBossFight()}key[e.code]=true});addEventListener('keyup',e=>{key[e.code]=false});addEventListener('blur',()=>{for(const k in key)key[k]=false});/* Orbital touch controller — adapted from ASTEROID BELT.
    Self-contained: analog axes, independent pointer capture, action buttons. */
 function createOrbitalTouch({fire=false,onEngage=()=>{},onPause=()=>{}}={}){
  const pad={x:0,y:0,active:false,boost:false,fire:false}, root=document.createElement('div');
@@ -63,13 +224,45 @@ function createOrbitalTouch({fire=false,onEngage=()=>{},onPause=()=>{}}={}){
 
 const orbitalTouch=createOrbitalTouch({fire:true,onPause:togglePause});
 
-const C={rust:[.54,.22,.13],sand:[.81,.43,.23],sand2:[.64,.29,.16],shadow:[.29,.13,.13],metal:[.32,.50,.61],metalDark:[.13,.20,.31],cyan:[.30,.95,1],engine:[1,.44,.18],enemy:[.83,.29,.28],bright:[1,.79,.48],rock:[.53,.25,.16],ground:[.37,.17,.14],glass:[.18,.71,.86],laser:[.36,1,.98],red:[1,.24,.28]};let verts=[],tris=0,terrainPass=false;function tri(a,b,c,col){const material=(terrainPass&&(col===C.rust||col===C.sand||col===C.sand2||col===C.rock||col===C.ground))?1:0;for(const p of [a,b,c])verts.push(p[0],p[1],p[2],col[0],col[1],col[2],material);tris++}function quad(a,b,c,d,col){tri(a,b,c,col);tri(a,c,d,col)}function box(x,y,z,w,h,l,col,top=col){const x0=x-w/2,x1=x+w/2,y0=y-h/2,y1=y+h/2,z0=z-l/2,z1=z+l/2;quad([x0,y0,z0],[x1,y0,z0],[x1,y1,z0],[x0,y1,z0],col);quad([x1,y0,z1],[x0,y0,z1],[x0,y1,z1],[x1,y1,z1],col);quad([x0,y1,z0],[x1,y1,z0],[x1,y1,z1],[x0,y1,z1],top);quad([x0,y0,z1],[x1,y0,z1],[x1,y0,z0],[x0,y0,z0],C.shadow);quad([x0,y0,z1],[x0,y0,z0],[x0,y1,z0],[x0,y1,z1],col);quad([x1,y0,z0],[x1,y0,z1],[x1,y1,z1],[x1,y1,z0],col)}function cone(x,y,z,r,h,col,segments=5){const tip=[x,y+h,z];for(let i=0;i<segments;i++){const t=i*2*Math.PI/segments,u=(i+1)*2*Math.PI/segments;tri([x+Math.cos(t)*r,y,z+Math.sin(t)*r],[x+Math.cos(u)*r,y,z+Math.sin(u)*r],tip,i%2?col:C.sand2)}}function jewel(x,y,z,rx,ry,rz,col){let a=[x-rx,y,z],b=[x+rx,y,z],t=[x,y+ry,z],d=[x,y-ry,z],f=[x,y,z-rz],k=[x,y,z+rz];tri(a,t,f,col);tri(t,b,f,col);tri(b,d,f,C.shadow);tri(d,a,f,col);tri(t,a,k,col);tri(b,t,k,col);tri(d,b,k,C.shadow);tri(a,d,k,C.metalDark)}function beam(a,b,r,col){const dx=b[0]-a[0],dy=b[1]-a[1],dz=b[2]-a[2];if(Math.abs(dz)>Math.abs(dx)+Math.abs(dy)){box((a[0]+b[0])/2,(a[1]+b[1])/2,(a[2]+b[2])/2,r,r,Math.abs(dz),col)}else if(Math.abs(dx)>Math.abs(dy)){box((a[0]+b[0])/2,(a[1]+b[1])/2,(a[2]+b[2])/2,Math.abs(dx),r,r,col)}else box((a[0]+b[0])/2,(a[1]+b[1])/2,(a[2]+b[2])/2,r,Math.abs(dy),r,col)}
+const C={rust:[.54,.22,.13],sand:[.81,.43,.23],sand2:[.64,.29,.16],shadow:[.29,.13,.13],metal:[.32,.50,.61],metalDark:[.13,.20,.31],cyan:[.30,.95,1],engine:[1,.44,.18],enemy:[.83,.29,.28],bright:[1,.79,.48],rock:[.53,.25,.16],ground:[.37,.17,.14],glass:[.18,.71,.86],laser:[.36,1,.98],red:[1,.24,.28]};
+let verts=[],tris=0,terrainPass=false,textureOrigin=[0,0,0];
+// Materials: 0 flat, 1 rock, 2 sand, 3 ice, 4 metal, 5 hull, 6 dark tech, 7 crystal, 8 emissive.
+function materialFor(col){
+ const iceWorld=(typeof level!=='undefined'&&(level===2||level===6));
+ if(col===C.cyan||col===C.laser||col===C.engine||col===C.red)return 8;
+ if(col===C.glass)return 6;
+ if(col===C.metal)return terrainPass?4:5;
+ if(col===C.metalDark||col===C.enemy)return 6;
+ if(col===C.bright)return iceWorld?7:4;
+ if(col===C.sand||col===C.ground)return iceWorld?3:2;
+ if(col===C.sand2)return iceWorld?3:1;
+ if(col===C.rust||col===C.rock||col===C.shadow)return iceWorld&&terrainPass?3:1;
+ return terrainPass?1:5;
+}
+function tri(a,b,c,col,matOverride){
+ const material=matOverride!==undefined?matOverride:materialFor(col);
+ const ux=b[0]-a[0],uy=b[1]-a[1],uz=b[2]-a[2],vx=c[0]-a[0],vy=c[1]-a[1],vz=c[2]-a[2];
+ let nx=uy*vz-uz*vy,ny=uz*vx-ux*vz,nz=ux*vy-uy*vx;const nl=Math.hypot(nx,ny,nz)||1;nx/=nl;ny/=nl;nz/=nl;
+ const ax=Math.abs(nx),ay=Math.abs(ny),az=Math.abs(nz);
+ for(const q of [a,b,c]){
+  const lx=q[0]-textureOrigin[0],ly=q[1]-textureOrigin[1],lz=q[2]-textureOrigin[2];
+  let u,v;
+  if(ay>=ax&&ay>=az){u=lx;v=lz}else if(ax>=az){u=lz;v=ly}else{u=lx;v=ly}
+  verts.push(q[0],q[1],q[2],col[0],col[1],col[2],material,nx,ny,nz,u,v);
+ }
+ tris++;
+}
+function quad(a,b,c,d,col){tri(a,b,c,col);tri(a,c,d,col)}
+function box(x,y,z,w,h,l,col,top=col){const oldOrigin=textureOrigin;if(!terrainPass)textureOrigin=[x,y,z];const x0=x-w/2,x1=x+w/2,y0=y-h/2,y1=y+h/2,z0=z-l/2,z1=z+l/2;quad([x0,y0,z0],[x1,y0,z0],[x1,y1,z0],[x0,y1,z0],col);quad([x1,y0,z1],[x0,y0,z1],[x0,y1,z1],[x1,y1,z1],col);quad([x0,y1,z0],[x1,y1,z0],[x1,y1,z1],[x0,y1,z1],top);quad([x0,y0,z1],[x1,y0,z1],[x1,y0,z0],[x0,y0,z0],C.shadow);quad([x0,y0,z1],[x0,y0,z0],[x0,y1,z0],[x0,y1,z1],col);quad([x1,y0,z0],[x1,y0,z1],[x1,y1,z1],[x1,y1,z0],col);textureOrigin=oldOrigin}
+function cone(x,y,z,r,h,col,segments=5){const tip=[x,y+h,z];for(let i=0;i<segments;i++){const t=i*2*Math.PI/segments,u=(i+1)*2*Math.PI/segments;tri([x+Math.cos(t)*r,y,z+Math.sin(t)*r],[x+Math.cos(u)*r,y,z+Math.sin(u)*r],tip,i%2?col:C.sand2)}}
+function jewel(x,y,z,rx,ry,rz,col){let a=[x-rx,y,z],b=[x+rx,y,z],t=[x,y+ry,z],d=[x,y-ry,z],f=[x,y,z-rz],k=[x,y,z+rz];const m=(col===C.cyan||col===C.red||col===C.engine)?8:7;tri(a,t,f,col,m);tri(t,b,f,col,m);tri(b,d,f,C.shadow,6);tri(d,a,f,col,m);tri(t,a,k,col,m);tri(b,t,k,col,m);tri(d,b,k,C.shadow,6);tri(a,d,k,C.metalDark,6)}
+function beam(a,b,r,col){const dx=b[0]-a[0],dy=b[1]-a[1],dz=b[2]-a[2];if(Math.abs(dz)>Math.abs(dx)+Math.abs(dy)){box((a[0]+b[0])/2,(a[1]+b[1])/2,(a[2]+b[2])/2,r,r,Math.abs(dz),col)}else if(Math.abs(dx)>Math.abs(dy)){box((a[0]+b[0])/2,(a[1]+b[1])/2,(a[2]+b[2])/2,Math.abs(dx),r,r,col)}else box((a[0]+b[0])/2,(a[1]+b[1])/2,(a[2]+b[2])/2,r,Math.abs(dy),r,col)}
 function transform(p,x,y,z,roll=0,pitch=0,yaw=0,scale=1){let X=p[0]*scale,Y=p[1]*scale,Z=p[2]*scale;let c=Math.cos(roll),s=Math.sin(roll);[X,Y]=[X*c-Y*s,X*s+Y*c];c=Math.cos(pitch);s=Math.sin(pitch);[Y,Z]=[Y*c-Z*s,Y*s+Z*c];c=Math.cos(yaw);s=Math.sin(yaw);[X,Z]=[X*c+Z*s,-X*s+Z*c];return [X+x,Y+y,Z+z]}
 const shipMesh=[[[0,.12,-2.15],[-.55,-.18,1],[.55,-.18,1],C.metal],[[0,.62,.5],[0,.12,-2.15],[-.55,-.18,1],C.metalDark],[[0,.62,.5],[.55,-.18,1],[0,.12,-2.15],C.metal],[[0,.62,.5],[-.55,-.18,1],[.55,-.18,1],C.glass],[[-.43,-.1,.65],[-2.65,-.26,1.2],[-1.45,-.05,-.9],C.metal],[[.43,-.1,.65],[1.45,-.05,-.9],[2.65,-.26,1.2],C.metal],[[-2.65,-.26,1.2],[-1.45,-.05,-.9],[-1.5,.22,.7],C.metalDark],[[2.65,-.26,1.2],[1.5,.22,.7],[1.45,-.05,-.9],C.metalDark],[[-1.7,-.19,1.08],[-2.25,.55,1.35],[-1.8,-.16,.58],C.sand],[[1.7,-.19,1.08],[1.8,-.16,.58],[2.25,.55,1.35],C.sand],[[0,.62,.5],[.55,-.18,1],[0,-.42,1.35],C.metalDark],[[0,.62,.5],[0,-.42,1.35],[-.55,-.18,1],C.metalDark]];
-function drawShip(x,y,z,roll,pitch,yaw,scale=1,boost=false,hostile=false,tint=null){for(const [a,b,c,col] of shipMesh)tri(transform(a,x,y,z,roll,pitch,yaw,scale),transform(b,x,y,z,roll,pitch,yaw,scale),transform(c,x,y,z,roll,pitch,yaw,scale),hostile?(col===C.glass?C.red:C.enemy):tint?(col===C.glass?[1,1,1]:col===C.metal?tint:col===C.metalDark?[tint[0]*.45,tint[1]*.45,tint[2]*.55]:col):col);const len=(boost?1.9:.7)*(0.72+Math.sin(total*24)*.16)*scale;for(const side of [-1,1]){const p=transform([side*.65,-.17,1.06],x,y,z,roll,pitch,yaw,scale);const q=transform([side*.65,-.17,1.06+len],x,y,z,roll,pitch,yaw,scale);const l=transform([side*.85,-.17,1.06],x,y,z,roll,pitch,yaw,scale);tri(p,q,l,hostile?C.red:C.cyan);tri(l,q,transform([side*.65,.08,1.06],x,y,z,roll,pitch,yaw,scale),C.engine)}}
+function drawShip(x,y,z,roll,pitch,yaw,scale=1,boost=false,hostile=false,tint=null){const oldOrigin=textureOrigin;textureOrigin=[x,y,z];for(const [a,b,c,col] of shipMesh)tri(transform(a,x,y,z,roll,pitch,yaw,scale),transform(b,x,y,z,roll,pitch,yaw,scale),transform(c,x,y,z,roll,pitch,yaw,scale),hostile?(col===C.glass?C.red:C.enemy):tint?(col===C.glass?[1,1,1]:col===C.metal?tint:col===C.metalDark?[tint[0]*.45,tint[1]*.45,tint[2]*.55]:col):col,col===C.glass?6:5);textureOrigin=oldOrigin;const len=(boost?1.9:.7)*(0.72+Math.sin(total*24)*.16)*scale;for(const side of [-1,1]){const p=transform([side*.65,-.17,1.06],x,y,z,roll,pitch,yaw,scale);const q=transform([side*.65,-.17,1.06+len],x,y,z,roll,pitch,yaw,scale);const l=transform([side*.85,-.17,1.06],x,y,z,roll,pitch,yaw,scale);tri(p,q,l,hostile?C.red:C.cyan);tri(l,q,transform([side*.65,.08,1.06],x,y,z,roll,pitch,yaw,scale),C.engine)}}
 function hash(n){const s=Math.sin(n*127.1+23.7)*43758.5453;return s-Math.floor(s)}function smooth(n){return n*n*(3-2*n)}function ridge(x,z){return .65*Math.sin(z*.018+x*.2)+1.8*Math.sin(z*.007+x*.34)}
 const ZONE_NAMES=['ENTRÉE DU CANYON','GORGES ÉTROITES','AIGUILLES ROCHEUSES','AVANT-POSTE ENNEMI','BASSIN DES TEMPÊTES','FORTERESSE MARTIENNE'];
-const ZONE_LENGTH=850;const MISSION_TIME=150;const VERSION="V2.0";
+const ZONE_LENGTH=850;const MISSION_TIME=150;const VERSION="V2.6";
 const ZONE_WIDTH=[38,22.6,32,44,54,48];
 const ZONE_HEIGHT=[5,11,8,6,3,8];
 const ZONE_COLORS=[C.rust,C.sand2,C.rock,C.ground,C.sand,C.shadow];
@@ -77,7 +270,7 @@ function zoneFor(p){return Math.max(0,Math.min(5,Math.floor(Math.max(0,p)/ZONE_L
 const EUROPA_ZONE_NAMES=['PLAINE GLACIAIRE','FAILLES BLEUES','CRÊTES DE GLACE','STATION POLAIRE','CHAMP DE CRISTAUX','CITADELLE EUROPA'];
 const MARS_TONES={rust:[.54,.22,.13],sand:[.81,.43,.23],sand2:[.64,.29,.16],rock:[.53,.25,.16],ground:[.37,.17,.14],shadow:[.29,.13,.13],bright:[1,.79,.48]};
 const EUROPA_TONES={rust:[.22,.42,.57],sand:[.61,.86,.91],sand2:[.39,.66,.77],rock:[.29,.57,.72],ground:[.18,.35,.52],shadow:[.10,.22,.38],bright:[.80,.94,1]};
-const PLANETS=[null,{name:'MARS',title:'MARS — CANYONS ROUGES',fog:[.36,.19,.16],bg:[.27,.14,.17,1],tones:MARS_TONES},{name:'EUROPA',title:'EUROPA — GLACIERS',fog:[.16,.31,.43],bg:[.065,.12,.22,1],tones:EUROPA_TONES},{name:'LUNE',title:'LUNE — MER DES CRISES',fog:[.24,.25,.31],bg:[.12,.13,.18,1],tones:{rust:[.34,.36,.42],sand:[.65,.67,.72],sand2:[.46,.49,.56],rock:[.36,.39,.46],ground:[.24,.26,.32],shadow:[.12,.14,.19],bright:[.88,.9,.96]}},{name:'TITAN',title:'TITAN — DUNES ORANGE',fog:[.36,.24,.12],bg:[.22,.13,.07,1],tones:{rust:[.55,.29,.12],sand:[.91,.57,.22],sand2:[.72,.39,.14],rock:[.58,.31,.12],ground:[.34,.19,.09],shadow:[.18,.11,.07],bright:[1,.75,.36]}},{name:'IO',title:'IO — VOLCANS DE SOUFRE',fog:[.42,.22,.10],bg:[.24,.10,.06,1],tones:{rust:[.65,.25,.08],sand:[.96,.68,.18],sand2:[.83,.38,.08],rock:[.53,.20,.09],ground:[.34,.12,.08],shadow:[.16,.07,.07],bright:[1,.88,.36]}},{name:'ENCELADE',title:'ENCELADE — GEYSERS DE GLACE',fog:[.20,.34,.48],bg:[.07,.13,.22,1],tones:{rust:[.25,.48,.62],sand:[.78,.91,.98],sand2:[.48,.72,.84],rock:[.34,.59,.72],ground:[.20,.38,.51],shadow:[.09,.20,.32],bright:[.9,.98,1]}}];
+const PLANETS=[null,{name:'MARS',title:'MARS — CANYONS ROUGES',fog:[.36,.19,.16],bg:[.27,.14,.17,1],tones:MARS_TONES},{name:'EUROPA',title:'EUROPA — GLACIERS',fog:[.16,.31,.43],bg:[.065,.12,.22,1],tones:EUROPA_TONES},{name:'LUNE',title:'LUNE — MER DES CRISES',fog:[.24,.25,.31],bg:[.12,.13,.18,1],tones:{rust:[.34,.36,.42],sand:[.65,.67,.72],sand2:[.46,.49,.56],rock:[.36,.39,.46],ground:[.24,.26,.32],shadow:[.12,.14,.19],bright:[.88,.9,.96]}},{name:'TITAN',title:'TITAN — DUNES ORANGE',fog:[.36,.24,.12],bg:[.22,.13,.07,1],tones:{rust:[.55,.29,.12],sand:[.91,.57,.22],sand2:[.72,.39,.14],rock:[.58,.31,.12],ground:[.34,.19,.09],shadow:[.18,.11,.07],bright:[1,.75,.36]}},{name:'IO',title:'IO — VOLCANS DE SOUFRE',fog:[.42,.22,.10],bg:[.24,.10,.06,1],tones:{rust:[.65,.25,.08],sand:[.96,.68,.18],sand2:[.83,.38,.08],rock:[.53,.20,.09],ground:[.34,.12,.08],shadow:[.16,.07,.07],bright:[1,.88,.36]}},{name:'ENCELADE',title:'ENCELADE — GEYSERS DE GLACE',fog:[.20,.34,.48],bg:[.07,.13,.22,1],tones:{rust:[.25,.48,.62],sand:[.78,.91,.98],sand2:[.48,.72,.84],rock:[.34,.59,.72],ground:[.20,.38,.51],shadow:[.09,.20,.32],bright:[.9,.98,1]}},{name:'ORBITE',title:'ORBITE — CEINTURE D’ASTÉROÏDES',fog:[.10,.14,.28],bg:[.015,.025,.07,1],tones:{rust:[.32,.36,.46],sand:[.62,.68,.78],sand2:[.42,.48,.60],rock:[.36,.40,.50],ground:[.16,.20,.30],shadow:[.08,.10,.18],bright:[.85,.95,1]}}];
 function setPlanetPalette(stage){const palette=PLANETS[stage]?.tones||MARS_TONES;for(const [key,val] of Object.entries(palette))C[key]=val;}
 
 function biome(p){const n=zoneFor(p),t=Math.max(0,Math.min(1,(p-n*ZONE_LENGTH)/ZONE_LENGTH)),blend=smooth(Math.max(0,Math.min(1,(t-.75)/.25))),next=Math.min(5,n+1);return {n,width:ZONE_WIDTH[n]+(ZONE_WIDTH[next]-ZONE_WIDTH[n])*blend,height:ZONE_HEIGHT[n]+(ZONE_HEIGHT[next]-ZONE_HEIGHT[n])*blend}}
@@ -157,6 +350,14 @@ function buildTerrainTile(id,lod){
  }finally{verts=oldVerts;tris=oldTris;terrainPass=oldPass}
 }
 function landscape(){
+ if(level===7){
+  // Original orbital level: asteroid belt, planet backdrop, then station trench structures.
+  const pz=-214;for(let i=0;i<36;i++){const a=i*Math.PI/18,b=(i+1)*Math.PI/18;tri([-31,17,pz],[-31+19*Math.cos(a),17+19*Math.sin(a),pz],[-31+19*Math.cos(b),17+19*Math.sin(b),pz],i%3?C.metal:C.glass)}
+  for(let i=0;i<42;i++){const seed=i*41+7,zz=-215+((hash(seed)*215+distance*(0.72+hash(seed+1)*.5))%215),xx=(hash(seed+2)-.5)*58,yy=(hash(seed+3)-.5)*25+2;if(Math.abs(xx)>7||yy>7||yy<-5)jewel(xx,yy,zz,.7+hash(seed+4)*1.8,.6+hash(seed+5)*1.4,.8,C.rock)}
+  const trench=Math.max(0,Math.min(1,(distance-2600)/900));
+  if(trench>0){for(let i=0;i<12;i++){const zz=-205+i*19+(distance%19);for(const side of [-1,1]){box(side*19,-4.5,zz,10,3,17,C.metalDark,C.metal);box(side*19,8.5,zz,10,3,17,C.metalDark,C.metal);box(side*14.5,2,zz,1.2,10,2,C.metal,C.bright);if(i%3===0)jewel(side*14,5.8,zz,.55,.55,.55,C.red)}}box(0,-7.2,-105,34,1.4,215,C.shadow,C.metalDark)}
+  return;
+ }
  const base=Math.floor(distance/TILE_STEP),remainder=distance%TILE_STEP;
  const visibleKeys=new Set();
  for(let i=1;i<32;i++){
@@ -166,10 +367,10 @@ function landscape(){
   visibleKeys.add(key);
   let tile=terrainTiles.get(key);
   if(!tile){tile=buildTerrainTile(id,lod);terrainTiles.set(key,tile)}
-  for(let k=0;k<tile.length;k+=7){
-   verts.push(tile[k],tile[k+1],tile[k+2]+zz,tile[k+3],tile[k+4],tile[k+5],tile[k+6]);
+  for(let k=0;k<tile.length;k+=12){
+   verts.push(tile[k],tile[k+1],tile[k+2]+zz,tile[k+3],tile[k+4],tile[k+5],tile[k+6],tile[k+7],tile[k+8],tile[k+9],tile[k+10],tile[k+11]);
   }
-  tris+=tile.length/21;
+  tris+=tile.length/36;
  }
  // Bound cache memory: never retain tiles that are no longer in the camera window.
  if(terrainTiles.size>90){for(const key of terrainTiles.keys())if(!visibleKeys.has(key))terrainTiles.delete(key)}
@@ -178,10 +379,35 @@ function landscape(){
  if(level===2){const z=-211;for(let i=0;i<32;i++){const a=i*Math.PI/16,b=(i+1)*Math.PI/16;const col=i%4===0?[.82,.63,.47]:i%4===1?[.92,.79,.60]:i%4===2?[.65,.54,.48]:[.83,.75,.62];tri([-25,23,z],[-25+17*Math.cos(a),23+17*Math.sin(a),z],[-25+17*Math.cos(b),23+17*Math.sin(b),z],col)}}
  const z=-215;for(let i=0;i<14;i++){const a=i*Math.PI/7,b=(i+1)*Math.PI/7;tri([23,22,z],[23+9*Math.cos(a),22+9*Math.sin(a),z],[23+9*Math.cos(b),22+9*Math.sin(b),z],C.bright)}
 }
-let level=1,victoryTimer=0,mapTimer=0,sceneZone=0;let state='menu',easy=false,muted=false,player,bullets,foeBullets,enemies,particles,boss,spawnTimer,elapsed,distance,total=0,score=0,kills=0,boostEnergy=100,camX=0,camY=2,messageUntil=0,fireTimer=0,invulnerable=0,rumble=0,high=0,powerups=[],wingmen=[],radioUntil=0,radioFlags={},combo=1,comboTimer=0,tripleTimer=0,spawnScript=[],scriptIndex=0,eventFlags={};try{high=Number(localStorage.getItem('lowlight_squadron_mars_high')||0)}catch{}
+let level=1,victoryTimer=0,mapTimer=0,sceneZone=0,introTimer=0,introStep=-1,megaIntroTimer=0,megaIntroStep=-1,mapFromMenu=false,megaDefeated=false,megaTest=false;let state='menu',easy=false,muted=false,player,bullets,foeBullets,enemies,particles,boss,spawnTimer,elapsed,distance,total=0,score=0,kills=0,boostEnergy=100,camX=0,camY=2,messageUntil=0,fireTimer=0,invulnerable=0,rumble=0,high=0,powerups=[],wingmen=[],radioUntil=0,radioFlags={},combo=1,comboTimer=0,tripleTimer=0,spawnScript=[],scriptIndex=0,eventFlags={};try{high=Number(localStorage.getItem('lowlight_squadron_mars_high')||0)}catch{}
 function reset(nextLevel=1,keepProgress=false){const previousScore=score,previousKills=kills;level=nextLevel;setPlanetPalette(level);terrainTiles.clear();victoryTimer=0;player={x:0,y:1.1,z:2,vx:0,vy:0,hp:100,roll:0,pitch:0,yaw:0};bullets=[];foeBullets=[];enemies=[];particles=[];powerups=[];wingmen=makeWingmen();radioUntil=0;radioFlags={};combo=1;comboTimer=0;tripleTimer=0;eventFlags={};boss=null;spawnTimer=1.5;elapsed=0;distance=0;sceneZone=0;spawnScript=buildSpawnScript(level);scriptIndex=0;score=keepProgress?previousScore:0;kills=keepProgress?previousKills:0;boostEnergy=100;camX=0;camY=2;fireTimer=0;invulnerable=0;rumble=0;messageUntil=0;msg.classList.remove('show');$('bossbar').style.display='none';$('score').textContent='000000';$('phase').textContent='01';$('kills').innerHTML='00 <span style="font-size:11px;color:#ffb88c">CIBLES</span>';updateHUD();}
-function showMenu(){state='menu';for(const k in key)key[k]=false;orbitalTouch.setVisible(false);menu.style.display='flex';pause.style.display='none';end.style.display='none';hud.style.display='none';$('bossbar').style.display='none';audioStop();last=performance.now()}function begin(){reset(1);$('right').querySelector('.small').innerHTML='MISSION MARS / <span id="phase">01</span>';state='playing';menu.style.display='none';pause.style.display='none';end.style.display='none';hud.style.display='block';banner('MISSION 01 — MARS CANYON',3.5);audioInit();beat=0;}function togglePause(){if(state==='playing'){state='paused';pause.style.display='flex'}else if(state==='paused'){state='playing';pause.style.display='none';last=performance.now()}}function launchNextLevel(){const next=level+1;if(next>6)return;for(const k in key)key[k]=false;orbitalTouch.x=0;orbitalTouch.y=0;orbitalTouch.active=false;orbitalTouch.fire=false;orbitalTouch.boost=false;reset(next,true);state='playing';$('galaxyMap').style.display='none';menu.style.display='none';pause.style.display='none';end.style.display='none';hud.style.display='block';$('right').querySelector('.small').innerHTML='MISSION '+PLANETS[next].name+' / <span id="phase">01</span>';last=performance.now();banner('MISSION 0'+next+' — '+PLANETS[next].title,4);musicClock=0;beat=0}function showGalaxyMap(){mapTimer=0;state='map';$('galaxyMap').style.display='flex';$('mapFrom').textContent=PLANETS[level].name;$('mapTo').textContent=PLANETS[level+1].name;$('mapCountdown').textContent='7';document.querySelectorAll('.planet-node').forEach(node=>{const n=Number(node.dataset.planet);node.classList.toggle('done',n<level);node.classList.toggle('current',n===level);node.classList.toggle('target',n===level+1);const tag=node.querySelector('.tag');if(tag)tag.remove();if(n===level)node.insertAdjacentHTML('beforeend','<span class="tag">POSITION</span>');if(n===level+1)node.insertAdjacentHTML('beforeend','<span class="tag">PROCHAINE CIBLE</span>')});const points=[[12,43],[29,17],[47,39],[67,13],[87,43],[72,52]];$('activeRoute').setAttribute('d','M'+points[level-1].join(' ')+' L'+points[level].join(' '))} function finish(success){if(success){state='victory';victoryTimer=0;wingmen.forEach((w,i)=>{w.x=player.x+(i-1)*34;w.y=player.y+6;w.z=player.z-38;w.active=true});enemies.length=0;foeBullets.length=0;bullets.length=0;particles.length=0;banner(level<6?'VICTOIRE — CAP SUR '+PLANETS[level+1].name:'VICTOIRE — SYSTÈME SOLAIRE LIBÉRÉ',7);audioWin(true);$('bossbar').style.display='none';return;}state='ended';end.style.display='flex';hud.style.display='none';$('endLabel').textContent=success?'MISSION ACCOMPLIE':'MISSION ÉCHOUÉE';$('endTitle').textContent=success?'VICTOIRE !':'VAISSEAU PERDU';$('endDetail').textContent='Score : '+score.toLocaleString('fr-FR')+' · Cibles détruites : '+kills+' · Record : '+Math.max(score,high).toLocaleString('fr-FR');if(score>high){high=score;try{localStorage.setItem('lowlight_squadron_mars_high',String(high))}catch{}}audioWin(success)}function banner(txt,dur=2.3){msg.textContent=txt;msg.classList.add('show');messageUntil=total+dur}function updateHUD(){$('shieldfill').style.width=player.hp+'%';$('boostfill').style.width=boostEnergy+'%';$('score').textContent=String(score).padStart(6,'0');$('kills').innerHTML=String(kills).padStart(2,'0')+' <span style="font-size:11px;color:#ffb88c">CIBLES ×'+combo+(tripleTimer>0?' · TRIPLE':'')+'</span>';if(boss){$('bossbar').style.display='block';$('bossfill').style.width=Math.max(0,boss.hp/boss.max*100)+'%'}else $('bossbar').style.display='none'}
-$('continueFlight').onclick=()=>{if(state==='map')launchNextLevel()};$('start').onclick=begin;$('easy').onclick=()=>{easy=!easy;$('easy').textContent='MODE ENFANT : '+(easy?'OUI':'NON');$('easy').style.borderColor=easy?'#a7ffe0':'#835969'};$('resume').onclick=togglePause;$('restartPause').onclick=begin;$('menuPause').onclick=showMenu;$('again').onclick=begin;$('endMenu').onclick=showMenu;
+function showMenu(){state='menu';for(const k in key)key[k]=false;orbitalTouch.setVisible(false);menu.style.display='flex';pause.style.display='none';end.style.display='none';hud.style.display='none';$('bossbar').style.display='none';$('intro').style.display='none';$('megaIntro').style.display='none';$('galaxyMap').style.display='none';audioStop();last=performance.now()}function begin(){reset(1);$('right').querySelector('.small').innerHTML='MISSION MARS / <span id="phase">01</span>';state='playing';menu.style.display='none';$('intro').style.display='none';pause.style.display='none';end.style.display='none';hud.style.display='block';banner('MISSION 01 — MARS CANYON',3.5);audioInit();audioResetMusic();}function togglePause(){if(state==='playing'){state='paused';pause.style.display='flex'}else if(state==='paused'){state='playing';pause.style.display='none';last=performance.now()}}function launchNextLevel(){const next=level+1;if(next>7)return;for(const k in key)key[k]=false;orbitalTouch.x=0;orbitalTouch.y=0;orbitalTouch.active=false;orbitalTouch.fire=false;orbitalTouch.boost=false;reset(next,true);state='playing';$('galaxyMap').style.display='none';menu.style.display='none';pause.style.display='none';end.style.display='none';hud.style.display='block';$('right').querySelector('.small').innerHTML='MISSION '+PLANETS[next].name+' / <span id="phase">01</span>';last=performance.now();banner('MISSION 0'+next+' — '+PLANETS[next].title,4);audioResetMusic()}function showGalaxyMap(fromMenu=false){mapFromMenu=fromMenu;mapTimer=0;state='map';menu.style.display='none';$('galaxyMap').style.display='flex';$('continueFlight').textContent=fromMenu?'RETOUR À L’ACCUEIL':'LANCER LA MISSION SUIVANTE';$('mapCountdown').parentElement.style.display=fromMenu?'none':'block';$('mapFrom').textContent=PLANETS[level].name;$('mapTo').textContent=PLANETS[level+1].name;$('mapCountdown').textContent='7';document.querySelectorAll('.planet-node').forEach(node=>{const n=Number(node.dataset.planet);node.classList.toggle('done',n<level);node.classList.toggle('current',n===level);node.classList.toggle('target',n===level+1);const tag=node.querySelector('.tag');if(tag)tag.remove();if(n===level)node.insertAdjacentHTML('beforeend','<span class="tag">POSITION</span>');if(n===level+1)node.insertAdjacentHTML('beforeend','<span class="tag">PROCHAINE CIBLE</span>')});const points=[[12,43],[29,17],[47,39],[67,13],[87,43],[72,52],[92,18]];$('activeRoute').setAttribute('d','M'+points[level-1].join(' ')+' L'+points[level].join(' '))} function finish(success){if(success){state='victory';victoryTimer=0;wingmen.forEach((w,i)=>{w.x=player.x+(i-1)*34;w.y=player.y+6;w.z=player.z-38;w.active=true});enemies.length=0;foeBullets.length=0;bullets.length=0;particles.length=0;banner(level<7?'VICTOIRE — CAP SUR '+PLANETS[level+1].name:'VICTOIRE — SYSTÈME SOLAIRE LIBÉRÉ',7);audioWin(true);$('bossbar').style.display='none';return;}state='ended';end.style.display='flex';hud.style.display='none';$('endLabel').textContent=success?'MISSION ACCOMPLIE':'MISSION ÉCHOUÉE';$('endTitle').textContent=success?'VICTOIRE !':'VAISSEAU PERDU';$('endDetail').textContent='Score : '+score.toLocaleString('fr-FR')+' · Cibles détruites : '+kills+' · Record : '+Math.max(score,high).toLocaleString('fr-FR');if(score>high){high=score;try{localStorage.setItem('lowlight_squadron_mars_high',String(high))}catch{}}audioWin(success)}function banner(txt,dur=2.3){msg.textContent=txt;msg.classList.add('show');messageUntil=total+dur}function updateHUD(){$('shieldfill').style.width=player.hp+'%';$('boostfill').style.width=boostEnergy+'%';$('score').textContent=String(score).padStart(6,'0');$('kills').innerHTML=String(kills).padStart(2,'0')+' <span style="font-size:11px;color:#ffb88c">CIBLES ×'+combo+(tripleTimer>0?' · TRIPLE':'')+'</span>';if(boss){$('bossbar').style.display='block';$('bossfill').style.width=Math.max(0,boss.hp/boss.max*100)+'%';const alive=boss.parts?boss.parts.filter(q=>q.hp>0).length:0;$('bossLabel').textContent=boss.name+' — PHASE '+boss.phase+'/3'+(boss.parts&&boss.parts.length?' · MODULES '+alive+'/'+boss.parts.length:'')+(boss.weakExposed?' · POINT FAIBLE EXPOSÉ':'')}else $('bossbar').style.display='none'}
+
+const INTRO_STEPS=[
+ {t:0,k:'TRANSMISSION ESCADRON',title:'DÉCOLLAGE',text:'NOVA — Escadron en formation. Mars est devant nous, chef. On te couvre jusqu’au canyon.'},
+ {t:3,k:'BRIEFING MISSION 01',title:'LE CANYON ROUGE',text:'ORION — Six zones, des formations ennemies et des convois. Reste dans le couloir, utilise le boost pour traverser les champs de rochers.'},
+ {t:6,k:'OBJECTIF',title:'LA FORTERESSE',text:'VEGA — Au bout du canyon, détruis d’abord les deux tourelles. Le cœur ne s’exposera qu’ensuite.'},
+ {t:9,k:'PRÊT AU COMBAT',title:'À TOI DE PILOTER',text:'NOVA — Joystick et tir à deux pouces. On se disperse après le décollage… Bonne chasse, SQUADRON !'}
+];
+function startIntro(){audioInit();state='intro';introTimer=0;introStep=-1;menu.style.display='none';hud.style.display='none';$('intro').style.display='flex';reset(1);updateIntro(0);last=performance.now()}
+function updateIntro(dt){
+ introTimer+=dt;total+=dt;distance+=dt*13;
+ let step=0;for(let i=0;i<INTRO_STEPS.length;i++)if(introTimer>=INTRO_STEPS[i].t)step=i;
+ if(step!==introStep){introStep=step;const q=INTRO_STEPS[step];$('introKicker').textContent=q.k;$('introTitle').textContent=q.title;$('introText').textContent=q.text;
+  if(ac&&!muted&&ac.state==='running'){const w=WORLD_MUSIC[1];[0,7,12].forEach((n,i)=>tone(midiHz(w.root+12+n),.32,.055,'triangle',i*.13,musicBus))}}
+ $('introFill').style.width=Math.min(100,introTimer/12*100)+'%';
+ updateWingmen(dt);
+ if(introTimer>=12)begin();
+}
+$('continueFlight').onclick=()=>{if(state!=='map')return;if(mapFromMenu)showMenu();else launchNextLevel()};
+$('start').onclick=startIntro;$('quickStart').onclick=begin;$('skipIntro').onclick=e=>{e.stopPropagation();begin()};$('intro').onclick=()=>{if(state==='intro')begin()};
+$('menuMap').onclick=()=>{reset(1);showGalaxyMap(true)};
+$('easy').onclick=()=>{easy=!easy;$('easy').textContent='MODE ENFANT : '+(easy?'OUI':'NON');$('easy').setAttribute('aria-pressed',String(easy));$('easy').style.borderColor=easy?'#a7ffe0':'#835969'};
+$('menuSound').onclick=()=>{audioInit();const b=document.getElementById('audioButton');if(b)b.click();$('menuSound').textContent=muted?'SON : OFF':'SON : ON'};
+$('menuCredits').onclick=()=>{const c=$('credits'),open=c.style.display!=='block';c.style.display=open?'block':'none';$('menuCredits').setAttribute('aria-expanded',String(open));if(open)c.focus()};
+$('testSpace').onclick=()=>beginSpaceTest();$('testMega').onclick=()=>beginMegaTest();
+$('skipMega').onclick=()=>{if(state==='megaIntro')startMegaBossFight()};
+$('resume').onclick=togglePause;$('restartPause').onclick=begin;$('menuPause').onclick=showMenu;$('again').onclick=begin;$('endMenu').onclick=showMenu;
 function gamepad(){const p=navigator.getGamepads?.()[0];if(!p)return {x:0,y:0,fire:false,boost:false};let x=p.axes[0]||0,y=p.axes[1]||0;return{x:Math.abs(x)>.14?x:0,y:Math.abs(y)>.14?-y:0,fire:p.buttons[0]?.pressed||p.buttons[7]?.pressed,boost:p.buttons[1]?.pressed||p.buttons[6]?.pressed}}
 
 
@@ -214,7 +440,7 @@ function updateWingmen(dt){
  if(radioUntil<total)$('radio').classList.remove('show');
 }
 function buildSpawnScript(lv){
- const ev=[];let t=4;const kinds=['line','v','column','turrets','cross','wave','line','v','field','turrets','cross','column','wave','convoy','v','field','line','turrets','cross','wave'];
+ const ev=[];let t=4;const kinds=lv===7?['field','line','field','turrets','v','field','convoy','turrets','cross','field','wave','turrets','field','column','convoy','field','turrets','cross','field','wave']:['line','v','column','turrets','cross','wave','line','v','field','turrets','cross','column','wave','convoy','v','field','line','turrets','cross','wave'];
  for(let i=0;i<kinds.length;i++){ev.push({t,kind:kinds[i],seed:i*13+lv*7});t+=7.2-((lv-1)*.35)-(i>12?.6:0)}
  return ev.filter(e=>e.t<MISSION_TIME-6);
 }
@@ -234,95 +460,371 @@ function dropPowerup(x,y,z){
  const kind=player.hp<55?'repair':(tripleTimer>0?'boost':'triple');
  powerups.push({kind,x,y,z,t:0});
 }
-function spawn(type,x,y,z){const size=type==='turret'?1.25:type==='fighter'?1.35:type==='rock'?1.15:.85;const hpBase=type==='fighter'?5:type==='turret'?7:type==='rock'?3:2;enemies.push({type,x,y:type==='turret'?-3.15:y,z,homeX:x,hp:Math.round(hpBase*(easy?.8:1+(level-1)*.15)),size,t:Math.random()*6,cool:(1+Math.random()*2)/(1+(level-1)*.12),phase:Math.random()*7})}
+function spawn(type,x,y,z){const size=type==='turret'?1.25:type==='fighter'?1.35:type==='rock'?1.15:.85;const hpBase=type==='fighter'?5:type==='turret'?7:type==='rock'?3:2;enemies.push({type,x,y:type==='turret'?(level===7?y:-3.15):y,z,homeX:x,hp:Math.round(hpBase*(easy?.8:1+(level-1)*.15)),size,t:Math.random()*6,cool:(1+Math.random()*2)/(1+(level-1)*.12),phase:Math.random()*7})}
 function explode(x,y,z,col=C.engine,n=15){for(let i=0;i<n;i++){const ang=Math.random()*Math.PI*2,vel=4+Math.random()*11;particles.push({x,y,z,vx:Math.cos(ang)*vel,vy:Math.sin(ang)*vel,vz:(Math.random()-.5)*vel*2,life:.3+Math.random()*.75,col,size:.16+Math.random()*.3})}sfx('boom')}
 function damage(n){if(invulnerable>0||easy)return;player.hp=Math.max(0,player.hp-n);invulnerable=.7;rumble=.35;sfx('hit');if(player.hp<=0)finish(false)}
 function fire(){if(fireTimer>0)return;fireTimer=.13;for(const side of [-1,1])bullets.push({x:player.x+side*.85,y:player.y-.12,z:player.z-.9,vx:0,vz:-115,side,life:1.85});if(tripleTimer>0){bullets.push({x:player.x,y:player.y+.15,z:player.z-.9,vx:0,vz:-122,side:0,life:1.85});bullets.push({x:player.x-1.4,y:player.y-.12,z:player.z-.9,vx:-7,vz:-112,side:-2,life:1.85});bullets.push({x:player.x+1.4,y:player.y-.12,z:player.z-.9,vx:7,vz:-112,side:2,life:1.85})}sfx('laser')}
-function startBoss(){if(boss)return;enemies.length=0;foeBullets.length=0;const hp=(easy?85:125)+(level-1)*12;boss={x:0,y:1.4,z:-110,hp,max:hp,t:0,cool:.9,phase:0,type:level};banner('ALERTE — BOSS '+PLANETS[level].name,4);$('phase').textContent='BOSS';sfx('alarm')}
-function update(dt){const realDt=dt;const gp=gamepad();const boostHeld=key.ShiftLeft||key.ShiftRight||gp.boost||orbitalTouch.boost;const boosted=boostHeld&&boostEnergy>1;const boostFactor=boosted?2.25:1;total+=dt;elapsed+=dt;distance+=dt*34*boostFactor;comboTimer=Math.max(0,comboTimer-dt);if(comboTimer<=0)combo=1;tripleTimer=Math.max(0,tripleTimer-dt);const nextZone=zoneFor(distance);if(nextZone!==sceneZone){sceneZone=nextZone;banner((level===2?EUROPA_ZONE_NAMES:ZONE_NAMES)[sceneZone],3.2);$('phase').textContent='0'+(sceneZone+1)}const ix=orbitalTouch.active?orbitalTouch.x:(key.ArrowRight||key.KeyD?1:0)-(key.ArrowLeft||key.KeyA?1:0)+gp.x,iy=orbitalTouch.active?orbitalTouch.y:(key.ArrowUp||key.KeyW?1:0)-(key.ArrowDown||key.KeyS?1:0)+gp.y;player.vx+=(ix*16-player.vx*5.2)*dt;player.vy+=(iy*13-player.vy*5.2)*dt;player.x=Math.max(-14.8,Math.min(14.8,player.x+player.vx*dt));player.y=Math.max(-1.35,Math.min(6.25,player.y+player.vy*dt));player.roll+=(Math.max(-.42,Math.min(.42,-player.vx*.057))-player.roll)*dt*6;player.pitch+=(Math.max(-.23,Math.min(.23,player.vy*.04))-player.pitch)*dt*5;player.yaw+=(Math.max(-.3,Math.min(.3,-player.vx*.03))-player.yaw)*dt*4;boostEnergy=Math.max(0,Math.min(100,boostEnergy+(boosted?-35:16)*realDt));updateWingmen(dt);const envNow=biome(distance),centerNow=Math.sin(distance*.0035)*4.4+Math.sin(distance*.001)*4.4,camLimit=Math.max(3.5,envNow.width*.30),camTargetX=Math.max(centerNow-camLimit,Math.min(centerNow+camLimit,player.x*.82));camX+=(camTargetX-camX)*Math.min(1,dt*2.8);camY+=(Math.max(.4,player.y+.95)-camY)*Math.min(1,dt*2);fireTimer=Math.max(0,fireTimer-dt);if(key.Space||gp.fire||orbitalTouch.fire)fire();invulnerable=Math.max(0,invulnerable-dt);rumble=Math.max(0,rumble-dt);
+
+const BOSS_DEFS={1:{name:'FORTERESSE DE MARS',hp:125,parts:[[-7,-.7,-2,24],[7,-.7,-2,24]],weak:[0,.3,-5]},2:{name:'NOYAU DE GLACE D’EUROPA',hp:145,parts:[],weak:[0,0,-5]},3:{name:'ANNEAU DE LA LUNE',hp:155,parts:[],weak:[0,1,-5]},4:{name:'PLATEFORME DE TITAN',hp:170,parts:[[-5,-1,-2,26],[5,-1,-2,26]],weak:[0,1,-5]},5:{name:'TRIADE D’IO',hp:185,parts:[[0,0,0,30],[0,0,0,30],[0,0,0,30]],weak:[0,0,-5]},6:{name:'CŒUR GEYSER D’ENCELADE',hp:200,parts:[],weak:[0,0,-5]},8:{name:'CŒUR DE LA STATION ORBITALE',hp:215,parts:[[-9,4,-2,28],[9,4,-2,28],[-9,-3,-2,28],[9,-3,-2,28]],weak:[0,0,-6]},7:{name:'LE DÉVOREUR D’ORBITE',hp:540,parts:[[-15,5,-3,58],[15,5,-3,58],[-11,-6,-3,58],[11,-6,-3,58]],weak:[0,0,-8]}};
+function makeBoss(type){
+ const def=BOSS_DEFS[type],scale=easy?.68:1;
+ return {x:0,y:type===7?2.2:1.4,z:type===7?-165:-110,hp:Math.round(def.hp*scale),max:Math.round(def.hp*scale),t:0,cool:1.1,cool2:2.2,summon:5,phase:1,type,name:def.name,weak:def.weak,weakExposed:false,geysers:[],parts:def.parts.map((q,i)=>({dx:q[0],dy:q[1],dz:q[2],hp:Math.round(q[3]*(easy?.7:1)),max:Math.round(q[3]*(easy?.7:1)),i}))};
+}
+function startBoss(){if(boss)return;enemies.length=0;foeBullets.length=0;boss=makeBoss(level===7?8:level);banner('ALERTE — '+boss.name,4);$('phase').textContent='BOSS';sfx('alarm');audioBossCue();radio('NOVA',level===7?'Station en vue. Tourelles d’abord, puis le cœur !':'Boss en vue. Vise les modules et le point faible !',4)}
+function partPos(part){
+ if(!boss)return [0,0,0];
+ if(boss.type===5){const a=boss.t*1.25+part.i*Math.PI*2/3;return [boss.x+Math.cos(a)*6.4,boss.y+Math.sin(a)*2.5,boss.z-1]}
+ if(boss.type===7){const bob=Math.sin(boss.t*.8+part.i*1.7)*.7;return [boss.x+part.dx,boss.y+part.dy+bob,boss.z+part.dz]}
+ return [boss.x+part.dx,boss.y+part.dy,boss.z+part.dz];
+}
+function weakPos(){return [boss.x+boss.weak[0],boss.y+boss.weak[1],boss.z+boss.weak[2]]}
+function bossBullet(x,y,z,vx,vy,vz,homing=false){if(foeBullets.length<92)foeBullets.push({x,y,z,vx,vy,vz,life:6,homing})}
+function aimedSpread(n=3,speed=42,spread=2.2,from=null){
+ const o=from||[boss.x,boss.y-1,boss.z+4];
+ for(let i=0;i<n;i++){const k=n===1?0:(i/(n-1)-.5)*2;bossBullet(o[0],o[1],o[2],(player.x-o[0])*.27+k*spread,(player.y-o[1])*.27+k*spread*.35,speed)}
+ sfx('enemy');
+}
+function radialBurst(n=14,speed=34,gapAngle=null){
+ for(let i=0;i<n;i++){const a=i/n*Math.PI*2+boss.t*.35;if(gapAngle!==null&&Math.abs(Math.atan2(Math.sin(a-gapAngle),Math.cos(a-gapAngle)))<.42)continue;
+  bossBullet(boss.x,boss.y,boss.z+4,Math.cos(a)*13,Math.sin(a)*8,speed)}
+ sfx('enemy');
+}
+function summonDrones(n=3){if(enemies.length>7)return;for(let i=0;i<n;i++)spawn('drone',boss.x+(i-(n-1)/2)*6,boss.y+2.5,boss.z-8);radio('ORION','Renforts ennemis, je les marque !',3)}
+function bossPhaseCheck(){
+ const ratio=boss.hp/boss.max,next=ratio>.66?1:ratio>.33?2:3;
+ if(next>boss.phase){boss.phase=next;explode(boss.x,boss.y,boss.z,C.engine,34);banner(boss.name+' — PHASE '+next+'/3',2.8);sfx('boom');
+  radio(next===2?'VEGA':'NOVA',next===2?'Il change de rythme, reste mobile !':'Point faible exposé, concentre le feu !',3.6);
+  if(boss.type===2||boss.type===7)summonDrones(boss.type===7?4:3);}
+}
+function updateBoss(dt){
+ boss.t+=dt;
+ const targetZ=boss.type===7?-58:boss.type===8?-44:-36;
+ boss.z=Math.min(targetZ,boss.z+dt*(boss.type===7?11:15));
+ const amp=boss.type===7?2.2:boss.type===3?2.8:4.5;
+ boss.x=Math.sin(boss.t*(boss.type===3?.85:.55))*amp;
+ boss.y=(boss.type===7?2.2:1.4)+Math.sin(boss.t*.8)*(boss.type===7?.55:1.2);
+ bossPhaseCheck();
+ const gated=[1,5,7,8].includes(boss.type)&&boss.parts.some(q=>q.hp>0);
+ boss.weakExposed=!gated&&(boss.phase===3||(boss.t%5.2)>2.7);
+ boss.cool-=dt;boss.cool2-=dt;boss.summon-=dt;
+ const rate=(easy?1.35:1)*(boss.phase===3?.72:boss.phase===2?.86:1);
+ if(boss.z>targetZ-18&&boss.cool<=0){
+  const t=boss.type;
+  if(t===1){const alive=boss.parts.filter(q=>q.hp>0);if(alive.length)alive.forEach(q=>aimedSpread(1,44,0,partPos(q)));else aimedSpread(boss.phase+2,45,2.4);boss.cool=1.05*rate}
+  else if(t===2){aimedSpread(3+boss.phase,43,3);boss.cool=.95*rate}
+  else if(t===3){radialBurst(10+boss.phase*3,34,Math.atan2(player.y-boss.y,player.x-boss.x));boss.cool=1.55*rate}
+  else if(t===4){aimedSpread(3,42,2);boss.cool=1.1*rate}
+  else if(t===5){boss.parts.filter(q=>q.hp>0).forEach(q=>aimedSpread(1,44,0,partPos(q)));if(!boss.parts.some(q=>q.hp>0))aimedSpread(5,46,2.6);boss.cool=1.15*rate}
+  else if(t===6){aimedSpread(3+boss.phase,44,2.8);boss.cool=1.0*rate}
+  else if(t===8){const alive=boss.parts.filter(q=>q.hp>0);if(alive.length)alive.slice(0,2+boss.phase).forEach(q=>aimedSpread(1,45,0,partPos(q)));else radialBurst(14,36,Math.atan2(player.y-boss.y,player.x-boss.x));boss.cool=1.05*rate}
+  else if(t===7){
+   const pattern=Math.floor(boss.t/3.2)%3;
+   if(pattern===0)radialBurst(16+boss.phase*2,35,Math.atan2(player.y-boss.y,player.x-boss.x));
+   else if(pattern===1)aimedSpread(5+boss.phase,46,2.5);
+   else{for(let i=-3;i<=3;i++)if(Math.abs(i-(Math.floor(boss.t)%3-1))>0)bossBullet(boss.x+i*4.5,boss.y+3.5,boss.z+5,0,-1.2,39)}
+   boss.cool=1.25*rate;
+  }
+ }
+ if(boss.z>targetZ-18&&boss.cool2<=0){
+  if(boss.type===4||boss.type===7){const alive=boss.parts.filter(q=>q.hp>0);const src=alive.length?partPos(alive[Math.floor(boss.t)%alive.length]):[boss.x,boss.y,boss.z];bossBullet(src[0],src[1],src[2],0,0,27,true);sfx('alarm');boss.cool2=(boss.type===7?2.6:2.9)*rate}
+  else if(boss.type===6){boss.geysers.push({x:Math.max(-12,Math.min(12,player.x+(Math.random()-.5)*7)),t:0});sfx('alarm');boss.cool2=2.7*rate}
+  else if(boss.type===2||boss.type===7){summonDrones(3);boss.cool2=7*rate}
+  else boss.cool2=2.5;
+ }
+ if(boss.type===6){
+  for(const g of boss.geysers){g.t+=dt;if(g.t>.75&&g.t<1.9&&Math.abs(player.x-g.x)<2.1){player.vx+=(player.x<g.x?-1:1)*dt*24;player.vy+=dt*13;damage(9)}}
+  boss.geysers=boss.geysers.filter(g=>g.t<2);
+ }
+}
+function damageBoss(amount,x,y,z){
+ boss.hp-=amount;bossPhaseCheck();
+ if(boss.hp<=0){
+  const mega=boss.type===7;score+=mega?25000:5000;kills++;explode(boss.x,boss.y,boss.z,C.engine,mega?180:90);boss=null;
+  if(mega){megaDefeated=true;finish(true)}
+  else if(level>=6)startMegaIntro();
+  else finish(true);
+ }
+}
+function hitBoss(b){
+ if(!boss||b.life<=0)return false;
+ for(const part of boss.parts){
+  if(part.hp<=0)continue;const q=partPos(part);
+  if(Math.abs(b.z-q[2])<4.5&&Math.abs(b.x-q[0])<3.1&&Math.abs(b.y-q[1])<2.7){
+   b.life=0;part.hp--;score+=35*combo;explode(q[0],q[1],q[2],C.bright,7);
+   if(part.hp<=0){score+=650;kills++;explode(q[0],q[1],q[2],C.engine,38);banner('MODULE DÉTRUIT',2);radio('VEGA','Module détruit ! Continue sur le cœur.',3);damageBoss(6,q[0],q[1],q[2])}
+   else if(Math.random()<.18)sfx('hit');
+   return true;
+  }
+ }
+ const w=weakPos(),weakHit=Math.hypot(b.x-w[0],b.y-w[1])<2.5&&Math.abs(b.z-w[2])<6;
+ const rx=boss.type===7?19:boss.type===8?13:8.8,ry=boss.type===7?8.5:4.2;
+ if(Math.abs(b.z-boss.z)<9&&Math.abs(b.x-boss.x)<rx&&Math.abs(b.y-boss.y)<ry){
+  b.life=0;
+  const gated=[1,5,7,8].includes(boss.type)&&boss.parts.some(q=>q.hp>0);
+  const dmg=weakHit&&boss.weakExposed?3:gated?.22:1;
+  if(weakHit&&boss.weakExposed)score+=90*combo;
+  explode(b.x,b.y,b.z,weakHit&&boss.weakExposed?C.cyan:C.bright,weakHit?10:4);
+  damageBoss(dmg,b.x,b.y,b.z);return true;
+ }
+ return false;
+}
+function beginSpaceTest(){audioInit();reset(7);megaTest=false;state='playing';menu.style.display='none';$('intro').style.display='none';hud.style.display='block';$('right').querySelector('.small').innerHTML='MISSION ORBITE / <span id="phase">01</span>';banner('ORBITE — CEINTURE D’ASTÉROÏDES',4);audioResetMusic();radio('NOVA','Gravité nulle, pilote en douceur. Station au bout de la tranchée !',4.5)}
+function beginMegaTest(){audioInit();reset(7);megaTest=true;megaDefeated=false;score=0;kills=0;startMegaIntro()}
+function startMegaIntro(){
+ state='megaIntro';megaIntroTimer=0;megaIntroStep=-1;enemies.length=0;foeBullets.length=0;bullets.length=0;
+ boss=makeBoss(7);player.x=0;player.y=1.4;player.vx=0;player.vy=0;camX=0;camY=2.4;
+ wingmen.forEach((w,i)=>{w.active=true;w.x=(i-1)*6;w.y=2.4+(i===1?1.4:0);w.z=-4});
+ menu.style.display='none';hud.style.display='block';$('megaIntro').style.display='flex';$('bossbar').style.display='none';
+ if(ac&&musicBus)musicBus.gain.setTargetAtTime(.02,ac.currentTime,.08);audioStop();sfx('alarm');
+}
+function updateMegaIntro(dt){
+ megaIntroTimer+=dt;total+=dt;distance+=dt*4;
+ if(boss)boss.z=Math.min(-62,boss.z+dt*15);
+ const steps=[
+  'NOVA — Contact immense… Ce n’est pas une station. C’est lui.',
+  'ORION — Modules latéraux armés. On détruit les quatre, puis le cœur.',
+  'VEGA — Il arrive. Escadron, formation serrée… et feu à volonté !'];
+ let step=megaIntroTimer<2.4?0:megaIntroTimer<4.8?1:2;
+ if(step!==megaIntroStep){megaIntroStep=step;$('megaText').textContent=steps[step];if(step===2)audioBossCue()}
+ updateWingmen(dt);
+ if(megaIntroTimer>=7.2)startMegaBossFight();
+}
+function startMegaBossFight(){
+ if(state!=='megaIntro')return;state='playing';$('megaIntro').style.display='none';hud.style.display='block';
+ $('right').querySelector('.small').innerHTML='FINALE / <span id="phase">MÉGA-BOSS</span>';
+ banner('LE DÉVOREUR D’ORBITE',4);audioInit();audioResetMusic();musicIntensity=.95;radio('NOVA','Modules d’abord, cœur ensuite. On te couvre !',4);
+}
+function update(dt){const realDt=dt;const gp=gamepad();const boostHeld=key.ShiftLeft||key.ShiftRight||gp.boost||orbitalTouch.boost;const boosted=boostHeld&&boostEnergy>1;const boostFactor=boosted?2.25:1;total+=dt;elapsed+=dt;distance+=dt*34*boostFactor;comboTimer=Math.max(0,comboTimer-dt);if(comboTimer<=0)combo=1;tripleTimer=Math.max(0,tripleTimer-dt);const nextZone=zoneFor(distance);if(nextZone!==sceneZone){sceneZone=nextZone;banner((level===2?EUROPA_ZONE_NAMES:ZONE_NAMES)[sceneZone],3.2);$('phase').textContent='0'+(sceneZone+1)}const ix=orbitalTouch.active?orbitalTouch.x:(key.ArrowRight||key.KeyD?1:0)-(key.ArrowLeft||key.KeyA?1:0)+gp.x,iy=orbitalTouch.active?orbitalTouch.y:(key.ArrowUp||key.KeyW?1:0)-(key.ArrowDown||key.KeyS?1:0)+gp.y;const damp=level===7?2.1:5.2;player.vx+=(ix*(level===7?13:16)-player.vx*damp)*dt;player.vy+=(iy*(level===7?11:13)-player.vy*damp)*dt;player.x=Math.max(-14.8,Math.min(14.8,player.x+player.vx*dt));player.y=Math.max(level===7?-3.2:-1.35,Math.min(level===7?7.2:6.25,player.y+player.vy*dt));player.roll+=(Math.max(-.42,Math.min(.42,-player.vx*.057))-player.roll)*dt*6;player.pitch+=(Math.max(-.23,Math.min(.23,player.vy*.04))-player.pitch)*dt*5;player.yaw+=(Math.max(-.3,Math.min(.3,-player.vx*.03))-player.yaw)*dt*4;boostEnergy=Math.max(0,Math.min(100,boostEnergy+(boosted?-35:16)*realDt));updateWingmen(dt);const envNow=biome(distance),centerNow=Math.sin(distance*.0035)*4.4+Math.sin(distance*.001)*4.4,camLimit=Math.max(3.5,envNow.width*.30),camTargetX=Math.max(centerNow-camLimit,Math.min(centerNow+camLimit,player.x*.82));camX+=(camTargetX-camX)*Math.min(1,dt*2.8);camY+=(Math.max(.4,player.y+.95)-camY)*Math.min(1,dt*2);fireTimer=Math.max(0,fireTimer-dt);if(key.Space||gp.fire||orbitalTouch.fire)fire();invulnerable=Math.max(0,invulnerable-dt);rumble=Math.max(0,rumble-dt);
 if(!boss&&elapsed<MISSION_TIME){while(scriptIndex<spawnScript.length&&elapsed>=spawnScript[scriptIndex].t){spawnFormation(spawnScript[scriptIndex].kind,spawnScript[scriptIndex].seed);scriptIndex++}const zoneEvent=Math.floor(elapsed/(MISSION_TIME/6));if(zoneEvent>0&&zoneEvent<6&&!eventFlags[zoneEvent]){eventFlags[zoneEvent]=true;if(zoneEvent===2)spawnFormation('field',zoneEvent*31+level);if(zoneEvent===4)spawnFormation('convoy',zoneEvent*47+level)}}else if(!boss&&elapsed>=MISSION_TIME){startBoss()}
 for(const e of enemies){e.t+=dt;e.z+=dt*(35*boostFactor);if(e.type==='rock'){e.x=e.homeX+Math.sin(e.t*.7+e.phase)*.4}if(e.type==='fighter'){e.x=e.homeX+Math.sin(e.t*2+e.phase)*1.8;e.y+=Math.sin(e.t*2+e.phase)*dt*.7}if(e.type==='drone')e.x=e.homeX+Math.sin(e.t*1.6+e.phase)*.65;e.cool-=dt;if(e.type!=='rock'&&e.cool<=0&&e.z<-12&&e.z>-105){e.cool=(easy?3.6:2.4+Math.random())/(1+(level-1)*.15);foeBullets.push({x:e.x,y:e.y,z:e.z+2,vx:(player.x-e.x)*.27,vy:(player.y-e.y)*.27,vz:45,life:5});sfx('enemy')}if(e.z>5&&Math.abs(e.x-player.x)<1.25&&Math.abs(e.y-player.y)<1){damage(e.type==='fighter'?24:15);explode(e.x,e.y,e.z,C.enemy,8);e.hp=0}}
 enemies=enemies.filter(e=>e.hp>0&&e.z<8);
-if(boss){boss.t+=dt;boss.z=Math.min(-36,boss.z+dt*15);boss.x=Math.sin(boss.t*.55)*4.5;boss.y=1.4+Math.sin(boss.t*.8)*1.2;boss.phase=boss.hp<boss.max*.5?2:1;boss.cool-=dt;if(boss.cool<=0&&boss.z>-52){boss.cool=boss.phase===2?.45:.9;for(let i=-1;i<=1;i++){foeBullets.push({x:boss.x+i*4,y:boss.y-1,z:boss.z+4,vx:(player.x-boss.x)*.27+i*2,vy:(player.y-boss.y)*.27,vz:42,life:5})}sfx('enemy')}}
-for(const b of bullets){b.z+=b.vz*dt;b.x+=(b.vx||0)*dt;b.life-=dt;for(const e of enemies){if(e.hp<=0)continue;if(Math.abs(b.z-e.z)<3.2&&Math.abs(b.x-e.x)<e.size*1.3&&Math.abs(b.y-e.y)<e.size*.9){e.hp-=1;b.life=0;if(e.hp<=0){combo=comboTimer>0?Math.min(5,combo+1):1;comboTimer=4;score+=(e.type==='fighter'?220:e.type==='turret'?160:e.type==='rock'?80:100)*combo;kills++;explode(e.x,e.y,e.z,C.enemy,17);if(Math.random()<.16||(player.hp<40&&Math.random()<.3))dropPowerup(e.x,e.y,e.z)}else sfx('hit');break}}if(boss&&b.life>0&&Math.abs(b.z-boss.z)<8&&Math.abs(b.x-boss.x)<8.6&&Math.abs(b.y-boss.y)<3.9){boss.hp-=1;b.life=0;if(boss.hp<=0){score+=5000;kills++;explode(boss.x,boss.y,boss.z,C.engine,90);boss=null;finish(true)}else if(Math.random()<.15)sfx('hit')}}bullets=bullets.filter(b=>b.life>0&&b.z>-230);
-for(const b of foeBullets){b.z+=b.vz*dt;b.x+=b.vx*dt;b.y+=b.vy*dt;b.life-=dt;if(Math.abs(b.z-player.z)<1.7&&Math.abs(b.x-player.x)<.95&&Math.abs(b.y-player.y)<.7){b.life=0;damage(13)}}foeBullets=foeBullets.filter(b=>b.life>0&&b.z<8);
-for(const pu of powerups){pu.t+=dt;pu.z+=dt*34*boostFactor;pu.y+=Math.sin(pu.t*3)*dt*.8;if(Math.abs(pu.z-player.z)<2.2&&Math.abs(pu.x-player.x)<1.7&&Math.abs(pu.y-player.y)<1.5){pu.taken=true;if(pu.kind==='repair'){player.hp=Math.min(100,player.hp+30);banner('RÉPARATION +30',1.8)}else if(pu.kind==='triple'){tripleTimer=12;banner('TIR TRIPLE — 12 s',1.8)}else{boostEnergy=100;banner('BOOST RECHARGÉ',1.8)}sfx('alarm')}}powerups=powerups.filter(pu=>!pu.taken&&pu.z<8);for(const p of particles){p.x+=p.vx*dt;p.y+=p.vy*dt;p.z+=p.vz*dt;p.vy-=2*dt;p.life-=dt}particles=particles.filter(p=>p.life>0);if(messageUntil<total)msg.classList.remove('show');updateHUD();audioStep(realDt,boss!==null,false);return boosted}
-function drawEnemy(e){if(e.type==='rock'){jewel(e.x,e.y,e.z,1.15,.95,1.1,level===2||level===6?C.sand:C.rock);jewel(e.x+.6,e.y+.5,e.z-.4,.55,.5,.6,C.sand2)}else if(e.type==='turret'){box(e.x,e.y-.45,e.z,2.6,1.6,3.3,C.metalDark,C.metal);box(e.x,e.y+.55,e.z-.3,1.9,.55,2,C.enemy);box(e.x,e.y+.75,e.z-2.2,.35,.4,3.4,C.shadow);box(e.x,e.y+.75,e.z-3.6,.46,.46,.5,C.red)}else{drawShip(e.x,e.y,e.z,Math.sin(e.t)*.12,0,Math.PI,e.size*.6,false,true);jewel(e.x,e.y+.1,e.z,.42,.35,.5,C.red)}}
-function drawBoss(){if(!boss)return;const x=boss.x,y=boss.y,z=boss.z,t=boss.type;if(t===1){box(x,y,z,12,4,7,C.metalDark,C.metal);box(x,y+1.3,z+1.1,7,2.3,7,C.enemy,C.sand2);for(let i of [-1,1]){box(x+i*7,y-.7,z,5.5,1.4,11,C.metalDark,C.metal);jewel(x+i*5,y,z-6,1,.6,.7,C.red)}jewel(x,y+.3,z-4.8,1.9,1.55,1.2,C.cyan)}else if(t===2||t===6){for(let i=-2;i<=2;i++){box(x+i*3,y+Math.sin(i)*1.5,z,2.4,5,8,C.metalDark,C.metal);jewel(x+i*3,y+2,z-3,1,.8,.8,C.cyan)}box(x,y,z+2,14,1.2,4,C.enemy,C.sand2);jewel(x,y,z-5,2.3,2,1.3,C.bright)}else if(t===3){box(x,y,z,10,2.5,10,C.metalDark,C.metal);for(let i=0;i<8;i++){const a=i*Math.PI/4;box(x+Math.cos(a)*7,y,z+Math.sin(a)*5,3,1.4,4,C.metalDark,C.bright)}jewel(x,y+1,z-5,2,1.5,1.2,C.cyan)}else if(t===4){box(x,y,z,13,3,6,C.sand2,C.bright);for(let i of [-1,1]){cone(x+i*5,y-1,z,2.8,8,C.rust,7);box(x+i*7,y+1,z+2,3,4,3,C.metalDark,C.sand)}jewel(x,y+1,z-4,2,1.7,1,C.engine)}else{for(let i=0;i<3;i++){const a=boss.t*1.3+i*Math.PI*2/3,bx=x+Math.cos(a)*6,by=y+Math.sin(a)*2;box(bx,by,z,4,3,5,C.metalDark,C.sand);jewel(bx,by,z-3,1.2,1.2,1,C.engine)}jewel(x,y,z-5,2.5,2,1.5,C.bright)}}
+if(boss)updateBoss(dt);
+for(const b of bullets){b.z+=b.vz*dt;b.x+=(b.vx||0)*dt;b.life-=dt;for(const e of enemies){if(e.hp<=0)continue;if(Math.abs(b.z-e.z)<3.2&&Math.abs(b.x-e.x)<e.size*1.3&&Math.abs(b.y-e.y)<e.size*.9){e.hp-=1;b.life=0;if(e.hp<=0){combo=comboTimer>0?Math.min(5,combo+1):1;comboTimer=4;score+=(e.type==='fighter'?220:e.type==='turret'?160:e.type==='rock'?80:100)*combo;kills++;explode(e.x,e.y,e.z,C.enemy,17);if(Math.random()<.16||(player.hp<40&&Math.random()<.3))dropPowerup(e.x,e.y,e.z)}else sfx('hit');break}}hitBoss(b);}bullets=bullets.filter(b=>b.life>0&&b.z>-230);
+for(const b of foeBullets){if(b.homing){const dx=player.x-b.x,dy=player.y-b.y,d=Math.hypot(dx,dy)||1;b.vx+=dx/d*dt*13;b.vy+=dy/d*dt*13;const sp=Math.hypot(b.vx,b.vy);if(sp>15){b.vx*=15/sp;b.vy*=15/sp}if(Math.random()<.35)particles.push({x:b.x,y:b.y,z:b.z,vx:0,vy:0,vz:4,life:.35,col:C.engine,size:.22})}b.z+=b.vz*dt;b.x+=b.vx*dt;b.y+=b.vy*dt;b.life-=dt;if(Math.abs(b.z-player.z)<1.7&&Math.abs(b.x-player.x)<.95&&Math.abs(b.y-player.y)<.7){b.life=0;damage(13)}}foeBullets=foeBullets.filter(b=>b.life>0&&b.z<8);
+for(const pu of powerups){pu.t+=dt;pu.z+=dt*34*boostFactor;pu.y+=Math.sin(pu.t*3)*dt*.8;if(Math.abs(pu.z-player.z)<2.2&&Math.abs(pu.x-player.x)<1.7&&Math.abs(pu.y-player.y)<1.5){pu.taken=true;if(pu.kind==='repair'){player.hp=Math.min(100,player.hp+30);banner('RÉPARATION +30',1.8)}else if(pu.kind==='triple'){tripleTimer=12;banner('TIR TRIPLE — 12 s',1.8)}else{boostEnergy=100;banner('BOOST RECHARGÉ',1.8)}sfx('alarm')}}powerups=powerups.filter(pu=>!pu.taken&&pu.z<8);for(const p of particles){p.x+=p.vx*dt;p.y+=p.vy*dt;p.z+=p.vz*dt;p.vy-=2*dt;p.life-=dt}particles=particles.filter(p=>p.life>0);if(messageUntil<total)msg.classList.remove('show');updateHUD();audioStep(realDt,boss!==null,boosted);return boosted}
+function drawEnemy(e){if(e.type==='rock'){jewel(e.x,e.y,e.z,level===7?1.55:1.15,level===7?1.25:.95,1.1,level===2||level===6?C.sand:C.rock);jewel(e.x+.6,e.y+.5,e.z-.4,.55,.5,.6,C.sand2)}else if(e.type==='turret'){box(e.x,e.y-.45,e.z,2.6,1.6,3.3,C.metalDark,C.metal);box(e.x,e.y+.55,e.z-.3,1.9,.55,2,C.enemy);box(e.x,e.y+.75,e.z-2.2,.35,.4,3.4,C.shadow);box(e.x,e.y+.75,e.z-3.6,.46,.46,.5,C.red)}else{drawShip(e.x,e.y,e.z,Math.sin(e.t)*.12,0,Math.PI,e.size*.6,false,true);jewel(e.x,e.y+.1,e.z,.42,.35,.5,C.red)}}
+function drawBoss(){
+ if(!boss)return;const x=boss.x,y=boss.y,z=boss.z,t=boss.type;
+ const weak=weakPos(),pulse=boss.weakExposed?1+Math.sin(total*10)*.22:.72;
+ if(t===1){
+  box(x,y,z,13,4.5,7,C.metalDark,C.metal);box(x,y+1.5,z+1,7.5,2.4,7,C.enemy,C.sand2);
+  for(const part of boss.parts){if(part.hp<=0)continue;const q=partPos(part);box(q[0],q[1],q[2],4.6,3.2,8,C.metalDark,C.metal);box(q[0],q[1]+.8,q[2]-3.8,.55,.55,4.5,C.shadow);jewel(q[0],q[1]+1.2,q[2]-3,.8,.7,.8,C.red)}
+ }else if(t===2){
+  for(let i=-2;i<=2;i++){box(x+i*3,y+Math.sin(i+boss.t)*1.2,z,2.5,6.5-Math.abs(i)*.7,8,C.sand2,C.sand);jewel(x+i*3,y+2.6,z-3,.85,.8,.8,C.cyan)}
+  box(x,y,z+2,15,1.4,4,C.metalDark,C.metal);
+  // Cracks widen by phase.
+  for(let i=0;i<boss.phase*3;i++)box(x-4+i*1.5,y+2.2-i*.7,z-4.4,.22,2.6,.25,C.shadow);
+ }else if(t===3){
+  box(x,y,z,9,3,9,C.metalDark,C.metal);
+  for(let i=0;i<10;i++){const a=boss.t*.9+i*Math.PI/5;box(x+Math.cos(a)*7.6,y+Math.sin(a)*3.4,z+Math.sin(a)*2,3.1,1.5,4,C.metal,C.bright);jewel(x+Math.cos(a)*7.6,y+Math.sin(a)*3.4,z-2.2,.55,.5,.55,C.cyan)}
+ }else if(t===4){
+  box(x,y,z,14,3.4,7,C.sand2,C.bright);box(x,y+1.8,z+1,8,2,6,C.metalDark,C.metal);
+  for(const part of boss.parts){if(part.hp<=0)continue;const q=partPos(part);cone(q[0],q[1]-2,q[2],2.8,8.5,C.rust,7);jewel(q[0],q[1]+2.4,q[2]-2,.8,.8,.8,C.engine)}
+ }else if(t===5){
+  box(x,y,z,7,4,7,C.metalDark,C.sand);
+  for(const part of boss.parts){if(part.hp<=0)continue;const q=partPos(part);box(q[0],q[1],q[2],4.2,3.2,5,C.sand2,C.bright);jewel(q[0],q[1],q[2]-3,1.05,1.05,.9,C.engine)}
+ }else if(t===6){
+  for(let i=-2;i<=2;i++)box(x+i*3,y+Math.sin(i*1.3+boss.t)*1.1,z,2.6,6.8,8,C.sand,C.bright);
+  box(x,y-2.2,z+2,15,1.6,5,C.metalDark,C.metal);
+  for(const g of boss.geysers||[]){const active=g.t>.75;box(g.x,active?2.5:-2.8,player.z-9,active?3.4:1.1,active?11:1.2,1.2,active?C.bright:C.cyan,active?C.sand:C.cyan)}
+ }else if(t===8){
+  box(x,y,z,20,10,9,C.metalDark,C.metal);box(x,y,z+3,24,2.2,5,C.metal,C.bright);box(x,y+5.8,z,13,2,7,C.metal,C.sand);
+  for(const part of boss.parts){if(part.hp<=0)continue;const q=partPos(part);box(q[0],q[1],q[2],4.4,3.4,6,C.metal,C.bright);box(q[0],q[1],q[2]-4,.6,.6,4,C.shadow);jewel(q[0],q[1]+1,q[2]-3,.75,.7,.75,C.red)}
+ }else if(t===7){
+  // Immense original capital silhouette: central maw, side wings, four destructible modules.
+  box(x,y,z,24,13,14,C.metalDark,C.metal);box(x,y+7.5,z+2,15,4,11,C.metal,C.enemy);
+  for(const side of [-1,1]){box(x+side*19,y+2,z+3,17,3.2,12,C.metalDark,C.enemy);box(x+side*25,y-3,z+4,10,7,9,C.metalDark,C.metal);jewel(x+side*25,y-3,z-2,1.3,1.3,1,C.red)}
+  box(x,y-7.8,z+1,17,3.4,10,C.shadow,C.metalDark);
+  for(let i=-3;i<=3;i++)cone(x+i*3,y-6.2,z-6,1.15,4.6,C.bright,5);
+  for(const part of boss.parts){if(part.hp<=0)continue;const q=partPos(part);box(q[0],q[1],q[2],6.2,4.8,8,C.metal,C.enemy);jewel(q[0],q[1],q[2]-4.6,1.25,1.25,1,C.engine)}
+ }
+ jewel(weak[0],weak[1],weak[2],2.15*pulse,1.8*pulse,1.25,boss.weakExposed?C.cyan:C.metalDark);
+ if(boss.weakExposed)jewel(weak[0],weak[1],weak[2]-1.4,.85*pulse,.85*pulse,.7,C.bright);
+}
 function drawWorld(boosted){$('hyperspace').classList.toggle('active',boosted&&state==='playing');verts=[];tris=0;terrainPass=true;landscape();terrainPass=false;
- if(state==='victory'){const fade=Math.min(1,victoryTimer/1.6),fog=PLANETS[level]?.fog||PLANETS[1].fog,kept=[];for(let i=0;i<verts.length;i+=21){let cz=0,maxY=-99;for(let v=0;v<3;v++){cz+=verts[i+v*7+2]/3;maxY=Math.max(maxY,verts[i+v*7+1])}if(cz>player.z+1)continue;for(let v=0;v<3;v++){const j=i+v*7;const ground=maxY<-1.8;const f=ground?fade*.45:fade*.85;kept.push(verts[j],verts[j+1],verts[j+2],verts[j+3]+(fog[0]-verts[j+3])*f,verts[j+4]+(fog[1]-verts[j+4])*f,verts[j+5]+(fog[2]-verts[j+5])*f,verts[j+6])}}verts=kept;tris=verts.length/21}for(let i=0;i<65;i++){const seed=i*17+3;const zz=-210+(hash(seed)*210+distance*1.15)%210,xx=(hash(seed+1)-.5)*40,yy=(hash(seed+2)-.5)*29+4;if(yy>-3){const s=.028+hash(seed+3)*.045;box(xx,yy,zz,s,s,s,[.95,.76,.67])}}if(boosted){for(let i=0;i<95;i++){const seed=i*31+901,zz=-210+(hash(seed)*210+distance*4.8)%210,xx=(hash(seed+1)-.5)*43,yy=(hash(seed+2)-.5)*31+4,len=7+hash(seed+3)*17;box(xx,yy,zz,.035+hash(seed+4)*.045,.035+hash(seed+5)*.045,len,[.34,.88,1])}}for(const e of enemies)drawEnemy(e);drawBoss();for(const pu of powerups){const col=pu.kind==='repair'?[.35,1,.55]:pu.kind==='triple'?C.cyan:C.engine;jewel(pu.x,pu.y,pu.z,.75,.75,.75,col);box(pu.x,pu.y,pu.z,.22,1.15,.22,[1,1,1]);box(pu.x,pu.y,pu.z,1.15,.22,.22,[1,1,1])}for(const b of bullets){box(b.x,b.y,b.z, .17,.17,4.6,C.laser)}for(const b of foeBullets){box(b.x,b.y,b.z,.23,.23,2,C.red)}for(const p of particles)box(p.x,p.y,p.z,p.size,p.size,p.size,p.col);if(state==='playing'||state==='paused'||state==='victory'){for(const w of wingmen)if(w.active)drawShip(w.x,w.y,w.z,w.roll,0,0,.92,false,false,w.col);drawShip(player.x,player.y,player.z,player.roll,player.pitch,player.yaw,1,boosted);if(invulnerable>0){jewel(player.x,player.y,player.z,2.2,1.7,2,C.glass)}}// 360-degree orbit around the player: rotate the complete scene into a virtual chase camera.
+ if(state==='victory'){const fade=Math.min(1,victoryTimer/1.6),fog=PLANETS[level]?.fog||PLANETS[1].fog,kept=[];for(let i=0;i<verts.length;i+=36){let cz=0,maxY=-99;for(let v=0;v<3;v++){cz+=verts[i+v*12+2]/3;maxY=Math.max(maxY,verts[i+v*12+1])}if(cz>player.z+1)continue;for(let v=0;v<3;v++){const j=i+v*12;const ground=maxY<-1.8;const f=ground?fade*.45:fade*.85;kept.push(verts[j],verts[j+1],verts[j+2],verts[j+3]+(fog[0]-verts[j+3])*f,verts[j+4]+(fog[1]-verts[j+4])*f,verts[j+5]+(fog[2]-verts[j+5])*f,verts[j+6],verts[j+7],verts[j+8],verts[j+9],verts[j+10],verts[j+11])}}verts=kept;tris=verts.length/36}for(let i=0;i<65;i++){const seed=i*17+3;const zz=-210+(hash(seed)*210+distance*1.15)%210,xx=(hash(seed+1)-.5)*40,yy=(hash(seed+2)-.5)*29+4;if(yy>-3){const s=.028+hash(seed+3)*.045;box(xx,yy,zz,s,s,s,[.95,.76,.67])}}if(boosted){for(let i=0;i<95;i++){const seed=i*31+901,zz=-210+(hash(seed)*210+distance*4.8)%210,xx=(hash(seed+1)-.5)*43,yy=(hash(seed+2)-.5)*31+4,len=7+hash(seed+3)*17;box(xx,yy,zz,.035+hash(seed+4)*.045,.035+hash(seed+5)*.045,len,[.34,.88,1])}}for(const e of enemies)drawEnemy(e);drawBoss();for(const pu of powerups){const col=pu.kind==='repair'?[.35,1,.55]:pu.kind==='triple'?C.cyan:C.engine;jewel(pu.x,pu.y,pu.z,.75,.75,.75,col);box(pu.x,pu.y,pu.z,.22,1.15,.22,[1,1,1]);box(pu.x,pu.y,pu.z,1.15,.22,.22,[1,1,1])}for(const b of bullets){box(b.x,b.y,b.z, .17,.17,4.6,C.laser)}for(const b of foeBullets){if(b.homing){jewel(b.x,b.y,b.z,.55,.55,1.15,C.engine);box(b.x,b.y,b.z,.28,.28,2.6,C.bright)}else box(b.x,b.y,b.z,.23,.23,2,C.red)}for(const p of particles)box(p.x,p.y,p.z,p.size,p.size,p.size,p.col);if(state==='playing'||state==='paused'||state==='victory'||state==='intro'||state==='megaIntro'||state==='menu'){for(const w of wingmen)if(w.active)drawShip(w.x,w.y,w.z,w.roll,0,0,.92,false,false,w.col);drawShip(player.x,player.y,player.z,player.roll,player.pitch,player.yaw,1,boosted);if(invulnerable>0){jewel(player.x,player.y,player.z,2.2,1.7,2,C.glass)}}// 360-degree orbit around the player: rotate the complete scene into a virtual chase camera.
 if(state==='victory'){
  const vp=Math.min(1,victoryTimer/6.6),theta=(vp*vp*(3-2*vp))*Math.PI*2;
  const sn=Math.sin(theta),cs=Math.cos(theta),radius=11,elevation=3.4;
  const dist=Math.hypot(radius,elevation),h=radius/dist,v=elevation/dist;
  const cx=player.x+sn*radius,cy=player.y+elevation,cz=player.z+cs*radius;
- for(let i=0;i<verts.length;i+=7){
+ for(let i=0;i<verts.length;i+=12){
   const dx=verts[i]-cx,dy=verts[i+1]-cy,dz=verts[i+2]-cz;
   verts[i]=dx*cs-dz*sn;
   verts[i+1]=-dx*sn*v+dy*h-dz*cs*v;
   verts[i+2]=11-(dx*(-sn*h)+dy*(-v)+dz*(-cs*h));
+  const nx=verts[i+7],ny=verts[i+8],nz=verts[i+9];
+  verts[i+7]=nx*cs-nz*sn;verts[i+8]=-nx*sn*v+ny*h-nz*cs*v;verts[i+9]=-(nx*(-sn*h)+ny*(-v)+nz*(-cs*h));
  }
 }
-const count=verts.length;if(vertexStaging.length<count){vertexStaging=new Float32Array(Math.ceil(count*1.3));gl.bindBuffer(gl.ARRAY_BUFFER,vbo);gl.bufferData(gl.ARRAY_BUFFER,vertexStaging.byteLength,gl.DYNAMIC_DRAW)}vertexStaging.set(verts);gl.bindBuffer(gl.ARRAY_BUFFER,vbo);gl.bufferSubData(gl.ARRAY_BUFFER,0,vertexStaging.subarray(0,count));gl.vertexAttribPointer(aPos,3,gl.FLOAT,false,28,0);gl.vertexAttribPointer(aColor,3,gl.FLOAT,false,28,12);gl.vertexAttribPointer(aMat,1,gl.FLOAT,false,28,24);const cameraX=state==='victory'?0:camX+(rumble?Math.sin(total*110)*rumble*.1:0),cameraY=state==='victory'?0:camY;gl.uniform3f(uCam,cameraX,cameraY,11);gl.uniform1f(uAspect,W/H);gl.uniform3f(uFog,...(PLANETS[level]?.fog||PLANETS[1].fog));gl.uniform1f(uScroll,distance);gl.uniform1f(uLight,1);gl.clearColor(...(PLANETS[level]?.bg||PLANETS[1].bg));gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.drawArrays(gl.TRIANGLES,0,tris*3)}
+const count=verts.length;if(vertexStaging.length<count){vertexStaging=new Float32Array(Math.ceil(count*1.3));gl.bindBuffer(gl.ARRAY_BUFFER,vbo);gl.bufferData(gl.ARRAY_BUFFER,vertexStaging.byteLength,gl.DYNAMIC_DRAW)}vertexStaging.set(verts);gl.bindBuffer(gl.ARRAY_BUFFER,vbo);gl.bufferSubData(gl.ARRAY_BUFFER,0,vertexStaging.subarray(0,count));bindVertexLayout();gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,textureAtlas);gl.uniform1i(uAtlas,0);gl.uniform1f(uQuality,qualityLevel);gl.uniform2f(uResolution,W,H);gl.uniform1f(uTime,total);gl.uniform1f(uWorld,level);const cameraX=state==='victory'?0:camX+(rumble?Math.sin(total*110)*rumble*.1:0),cameraY=state==='victory'?0:camY;gl.uniform3f(uCam,cameraX,cameraY,11);gl.uniform1f(uAspect,W/H);gl.uniform3f(uFog,...(PLANETS[level]?.fog||PLANETS[1].fog));gl.uniform1f(uScroll,distance);gl.uniform1f(uLight,1);gl.clearColor(...(PLANETS[level]?.bg||PLANETS[1].bg));gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.drawArrays(gl.TRIANGLES,0,tris*3)}
 // Web Audio instruments and self-contained arcade soundtrack. All audio starts from a user gesture.
-let ac,master,musicBus,musicNextAt=0,beat=0,audioError="";
+// V2.1 keeps the original heroic D-minor synth identity, but turns the 16-note loop into a
+// four-bar adaptive score: world-specific harmony/tempo/timbre, bass, pads, arpeggios and drums.
+let ac,master,musicBus,sfxBus,musicFilter,noiseBuffer,musicNextAt=0,beat=0,audioError="";
+let musicIntensity=.32,musicTempo=118,musicBossSeen=false;
 const audioStatus=document.getElementById('audioStatus'),audioButton=document.getElementById('audioButton');
+// root = tonic MIDI note. chords = [root offset, third] for i–VI–III–VII in each world.
+const WORLD_MUSIC=[null,
+ {root:50,bpm:118,chords:[[0,3],[-4,4],[3,4],[-2,4]],lead:'sawtooth',cutoff:2600,arp:.72}, // Mars, D minor
+ {root:52,bpm:112,chords:[[0,3],[-4,4],[3,4],[-2,4]],lead:'triangle',cutoff:3400,arp:.9}, // Europa, E minor, crystalline
+ {root:48,bpm:108,chords:[[0,3],[-4,4],[3,4],[-2,4]],lead:'triangle',cutoff:2100,arp:.48}, // Lune, C minor, sparse
+ {root:53,bpm:116,chords:[[0,3],[-4,4],[3,4],[-2,4]],lead:'sawtooth',cutoff:1900,arp:.62}, // Titan, F minor, warm
+ {root:55,bpm:124,chords:[[0,3],[-4,4],[3,4],[-2,4]],lead:'square',cutoff:3000,arp:.8}, // Io, G minor, volcanic
+ {root:57,bpm:114,chords:[[0,3],[-4,4],[3,4],[-2,4]],lead:'triangle',cutoff:3800,arp:1}, // Encelade, A minor, bright
+ {root:45,bpm:122,chords:[[0,3],[-4,4],[3,4],[-2,4]],lead:'square',cutoff:3600,arp:1} // Orbite, A minor, driving space arp
+];
+const midiHz=m=>440*Math.pow(2,(m-69)/12);
 function audioLabel(){if(!audioStatus)return;audioStatus.textContent=audioError?'SON : ERREUR':muted?'SON : OFF':!ac?'SON : PRÊT':ac.state==='running'?'SON : ON':'SON : BLOQUÉ';audioStatus.title=audioError||(!ac?'Démarre la mission ou clique sur TEST / SON':'État audio : '+ac.state)}
 function audioInit(){
  try{
   if(!ac){
    const A=window.AudioContext||window.webkitAudioContext;
    if(!A){audioError='Web Audio API indisponible';audioLabel();return}
-   ac=new A();master=ac.createGain();master.gain.value=muted?0:.66;master.connect(ac.destination);
-   musicBus=ac.createGain();musicBus.gain.value=.78;musicBus.connect(master);
+   ac=new A();
+   // Gentle bus limiting: the score can stack lead, pad, bass and drums without clipping on iPhone.
+   const limiter=ac.createDynamicsCompressor();
+   limiter.threshold.value=-15;limiter.knee.value=18;limiter.ratio.value=8;limiter.attack.value=.003;limiter.release.value=.18;
+   limiter.connect(ac.destination);
+   master=ac.createGain();master.gain.value=muted?0:.72;master.connect(limiter);
+   musicFilter=ac.createBiquadFilter();musicFilter.type='lowpass';musicFilter.frequency.value=2800;musicFilter.Q.value=.4;
+   musicBus=ac.createGain();musicBus.gain.value=.62;musicBus.connect(musicFilter);musicFilter.connect(master);
+   sfxBus=ac.createGain();sfxBus.gain.value=.82;sfxBus.connect(master);
+   // Short dotted-feel echo, generated in code: depth for the lead without any external asset.
+   const delay=ac.createDelay(.6),feedback=ac.createGain(),echoGain=ac.createGain(),echoFilter=ac.createBiquadFilter();
+   delay.delayTime.value=.29;feedback.gain.value=.23;echoGain.gain.value=.11;echoFilter.type='lowpass';echoFilter.frequency.value=1900;
+   musicBus.connect(delay);delay.connect(echoFilter);echoFilter.connect(feedback);feedback.connect(delay);echoFilter.connect(echoGain);echoGain.connect(master);
+   noiseBuffer=ac.createBuffer(1,Math.ceil(ac.sampleRate*.7),ac.sampleRate);
+   const data=noiseBuffer.getChannelData(0);for(let i=0;i<data.length;i++)data[i]=Math.random()*2-1;
    ac.onstatechange=audioLabel;
   }
   const p=ac.resume();if(p&&p.catch)p.catch(e=>{audioError=String(e);audioLabel()});
   audioError="";audioLabel();
  }catch(e){audioError=String(e);audioLabel()}
 }
-function toggleMute(){muted=!muted;if(!muted)audioInit();if(master&&ac)master.gain.setTargetAtTime(muted?0:.66,ac.currentTime,.025);audioLabel()}
-function tone(freq,dur,vol,kind='sine',when=0,bus=null,slide=0){
+function toggleMute(){muted=!muted;if(!muted)audioInit();if(master&&ac)master.gain.setTargetAtTime(muted?0:.72,ac.currentTime,.025);if(!muted)musicNextAt=0;audioLabel()}
+function toneAt(freq,t,dur,vol,kind='sine',bus=null,slide=0,pan=0,cutoff=0,attack=.012){
  if(!ac||muted||ac.state!=='running')return;
- const t=ac.currentTime+when,o=ac.createOscillator(),g=ac.createGain();
+ const o=ac.createOscillator(),g=ac.createGain();let out=g;
  o.type=kind;o.frequency.setValueAtTime(Math.max(30,freq),t);
  if(slide)o.frequency.exponentialRampToValueAtTime(Math.max(30,freq*slide),t+dur);
- g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(Math.max(.0002,vol),t+.012);
+ g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(Math.max(.0002,vol),t+attack);
+ g.gain.setValueAtTime(Math.max(.0002,vol),Math.max(t+attack,t+dur-.035));
  g.gain.exponentialRampToValueAtTime(.0001,t+dur);
- o.connect(g);g.connect(bus||master);o.start(t);o.stop(t+dur+.025);
+ if(cutoff){const f=ac.createBiquadFilter();f.type='lowpass';f.frequency.value=cutoff;f.Q.value=.6;g.connect(f);out=f}
+ if(pan&&ac.createStereoPanner){const p=ac.createStereoPanner();p.pan.value=Math.max(-1,Math.min(1,pan));out.connect(p);out=p}
+ o.connect(g);out.connect(bus||sfxBus||master);o.start(t);o.stop(t+dur+.03);
  o.onended=()=>{o.disconnect();g.disconnect()};
 }
+function tone(freq,dur,vol,kind='sine',when=0,bus=null,slide=0){if(ac)toneAt(freq,ac.currentTime+when,dur,vol,kind,bus,slide)}
+function noiseAt(t,dur,vol,type='highpass',freq=6000,pan=0){
+ if(!ac||muted||ac.state!=='running'||!noiseBuffer)return;
+ const src=ac.createBufferSource(),f=ac.createBiquadFilter(),g=ac.createGain();let out=g;
+ src.buffer=noiseBuffer;src.loop=true;f.type=type;f.frequency.value=freq;f.Q.value=.7;
+ g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(Math.max(.0002,vol),t+.006);
+ g.gain.exponentialRampToValueAtTime(.0001,t+dur);
+ if(pan&&ac.createStereoPanner){const p=ac.createStereoPanner();p.pan.value=pan;g.connect(p);out=p}
+ src.connect(f);f.connect(g);out.connect(musicBus);src.start(t,Math.random()*.3);src.stop(t+dur+.02);
+ src.onended=()=>{src.disconnect();f.disconnect();g.disconnect()};
+}
+function kickAt(t,vol=.2){toneAt(118,t,.16,vol,'sine',musicBus,.42);noiseAt(t,.025,vol*.12,'lowpass',900)}
+function snareAt(t,vol=.11){noiseAt(t,.13,vol,'bandpass',1900);toneAt(196,t,.07,vol*.45,'triangle',musicBus,.72)}
+function hatAt(t,vol=.035,open=false){noiseAt(t,open?.16:.045,vol,'highpass',7200,(beat%2?.18:-.18))}
 function sfx(k){if(!ac||muted)return;switch(k){
- case'laser':tone(780,.13,.12,'sawtooth',0,master,.24);break;
- case'enemy':tone(300,.19,.075,'triangle',0,master,.52);break;
- case'hit':tone(140,.22,.12,'square',0,master,.4);break;
- case'boom':tone(95,.42,.17,'sawtooth',0,master,.30);tone(60,.3,.13,'triangle',.04);break;
- case'alarm':for(let i=0;i<4;i++)tone(i%2?420:660,.19,.1,'square',i*.23);break;
+ case'laser':tone(780,.13,.075,'sawtooth',0,sfxBus,.24);break;
+ case'enemy':tone(300,.19,.05,'triangle',0,sfxBus,.52);break;
+ case'hit':tone(140,.22,.085,'square',0,sfxBus,.4);break;
+ case'boom':tone(95,.42,.13,'sawtooth',0,sfxBus,.30);tone(60,.3,.1,'triangle',.04,sfxBus);if(ac)noiseAt(ac.currentTime,.28,.07,'lowpass',1100);break;
+ case'alarm':for(let i=0;i<4;i++)tone(i%2?420:660,.19,.075,'square',i*.23,sfxBus);break;
  }}
-function audioWin(ok){if(!ac)return;for(let i=0;i<7;i++)tone((ok?[220,277,330,440,554,660,880]:[440,370,311,220,185,146,110])[i],.38,.13,'triangle',i*.15)}
-function audioStop(){musicNextAt=0}
+function audioResetMusic(){beat=0;musicNextAt=0;musicIntensity=.3;musicBossSeen=false;const w=WORLD_MUSIC[level]||WORLD_MUSIC[1];musicTempo=w.bpm;if(ac&&musicBus)musicBus.gain.setTargetAtTime(.62,ac.currentTime,.08)}
+function audioStop(){musicNextAt=0;musicBossSeen=false;if(ac&&musicBus)musicBus.gain.setTargetAtTime(.18,ac.currentTime,.12)}
+function audioBossCue(){
+ if(!ac||muted||ac.state!=='running')return;
+ const w=WORLD_MUSIC[level]||WORLD_MUSIC[1],t=ac.currentTime+.03;
+ // Brass-like warning hits announce the tempo/intensity lift instead of switching abruptly.
+ [0,0,7,12].forEach((n,i)=>{const f=midiHz(w.root+12+n);toneAt(f,t+i*.19,.24,.09,'sawtooth',musicBus,0,-.15,2200,.02);toneAt(f*1.5,t+i*.19,.2,.045,'triangle',musicBus,0,.15,2600,.02);kickAt(t+i*.19,.16)});
+}
+function audioWin(ok){
+ if(!ac||muted||ac.state!=='running')return;
+ const w=WORLD_MUSIC[level]||WORLD_MUSIC[1],t=ac.currentTime+.04;
+ if(musicBus)musicBus.gain.cancelScheduledValues(t),musicBus.gain.setTargetAtTime(.1,t,.06);
+ if(ok){
+  // Squadron fanfare: tonic-major resolution, wingman harmonies, timpani and a soft arpeggio tail
+  // under the 360-degree victory formation.
+  const motif=[0,7,12,16,19,24],starts=[0,.28,.56,.84,1.18,1.58];
+  motif.forEach((n,i)=>{const f=midiHz(w.root+12+n),dur=i===motif.length-1?1.15:.42;
+   toneAt(f,t+starts[i],dur,.105,'sawtooth',musicBus,0,-.12,2800,.025);
+   toneAt(f*1.5,t+starts[i],dur,.05,'triangle',musicBus,0,.14,3200,.025);
+   toneAt(f/2,t+starts[i],dur,.055,'triangle',musicBus,0,0,1400,.02);
+   if(i<4)kickAt(t+starts[i],.15);});
+  [0,4,7,12,16].forEach(n=>toneAt(midiHz(w.root+12+n),t+1.58,1.7,.045,'triangle',musicBus,0,(n-7)/28,3000,.08));
+  noiseAt(t+1.58,.9,.035,'highpass',6500);
+  [12,16,19,24,19,24].forEach((n,i)=>toneAt(midiHz(w.root+12+n),t+2.55+i*.24,.34,.04,'triangle',musicBus,0,i%2?.25:-.25,3600,.015));
+ }else{
+  [12,10,7,3,0,-5].forEach((n,i)=>{const f=midiHz(w.root+12+n);toneAt(f,t+i*.3,.55,.075,'triangle',musicBus,.985,0,1800,.03);toneAt(f/2,t+i*.3,.6,.05,'sine',musicBus,0,0,900,.03)});
+ }
+}
+function scheduleMusicStep(step,t,isBoss){
+ const w=WORLD_MUSIC[level]||WORLD_MUSIC[1],bar=Math.floor(step/16)%4,pos=step%16,chord=w.chords[bar];
+ const chordRoot=w.root+chord[0],third=chord[1],intensity=musicIntensity;
+ const stepDur=60/musicTempo/4;
+ // Pad: one warm chord per bar, quiet enough to leave room for radio, lasers and explosions.
+ if(pos===0){[0,third,7,14].forEach((n,i)=>{const f=midiHz(chordRoot+12+n);
+  toneAt(f,t,stepDur*16.5,.026+intensity*.014,'triangle',musicBus,0,(i-1.5)*.18,w.cutoff,.35);
+  toneAt(f*1.003,t,stepDur*16.5,.012+intensity*.008,'sawtooth',musicBus,0,(1.5-i)*.14,w.cutoff*.72,.45)});}
+ // Bass follows the harmony: root pulse, fifth lift, octave answers as intensity rises.
+ if(pos%2===0){const bassNotes=[0,0,7,0,0,0,10,12],n=bassNotes[(pos/2)%8];
+  toneAt(midiHz(chordRoot-12+n),t,stepDur*1.75,.105+intensity*.055,'sawtooth',musicBus,.94,0,720+intensity*650,.008);
+  toneAt(midiHz(chordRoot-24+n),t,stepDur*1.9,.07+intensity*.035,'sine',musicBus,0,0,520,.008);}
+ // Lead keeps the original motif's contour in bars 1-2, then answers a fourth higher in bars 3-4.
+ const motif=[0,null,3,null,7,null,10,7,3,null,5,null,12,null,10,7];
+ const answer=[12,null,10,null,8,null,12,15,12,null,10,null,7,null,5,3];
+ const rel=(bar<2?motif:answer)[pos];
+ if(rel!==null&&intensity>.22){const f=midiHz(w.root+12+rel+(bar===3?0:0));
+  toneAt(f,t,stepDur*1.85,.055+intensity*.045,w.lead,musicBus,0,-.08,w.cutoff,.014);
+  toneAt(f*2.005,t,stepDur*1.35,.018+intensity*.016,'triangle',musicBus,0,.12,w.cutoff+900,.01);}
+ // Chord-tone arpeggio: the main adaptive layer, brighter on ice worlds, restrained on the Moon.
+ if(intensity>.42&&pos%2===1){const arpNotes=[0,third,7,12,7,third,14,12],n=arpNotes[Math.floor(pos/2)%8];
+  toneAt(midiHz(chordRoot+24+n),t,stepDur*.92,.014+intensity*.026*w.arp,'triangle',musicBus,0,pos%4===1?.32:-.32,w.cutoff+1400,.006);}
+ if(isBoss&&pos%4===2)toneAt(midiHz(chordRoot+19),t,stepDur*1.4,.035,'square',musicBus,.97,.2,2400,.01);
+ // Drums: four-on-the-floor kick, backbeat snare, hats that open up with intensity.
+ if(pos%4===0)kickAt(t,.15+intensity*.075);
+ if(isBoss&&(pos===14||pos===15))kickAt(t,.11);
+ if(pos===4||pos===12)snareAt(t,.07+intensity*.055);
+ if(intensity>.34&&pos%2===0)hatAt(t,.018+intensity*.026,pos===14);
+ if(intensity>.68&&pos%2===1)hatAt(t,.012+intensity*.018,false);
+ if(pos===15&&(bar===3||isBoss))snareAt(t,.055); // small fill into the next phrase
+}
 function audioStep(dt,isBoss,boosted){
  if(!ac||muted||ac.state!=='running'||state!=='playing')return;
- const now=ac.currentTime;if(now<musicNextAt)return;
- musicNextAt=now+(isBoss?.18:.255);
- const sequence=[0,3,7,10,7,3,5,12,0,5,8,12,15,12,8,5],n=sequence[beat%sequence.length];
- const root=isBoss?(level===2?123.47:110):(level===2?164.81:146.83),lead=root*Math.pow(2,n/12);
- tone(lead*2,.23,isBoss?.13:.11,'sawtooth',0,musicBus);
- tone(lead*1.005,.32,.07,'triangle',0,musicBus);
- if(beat%4===0){tone(root*.5,.52,.18,'sawtooth',0,musicBus,.72);tone(root*1.5,.8,.095,'sine',0,musicBus)}
- if(beat%2===0)tone(isBoss?97:115,.11,.105,'triangle',0,musicBus,.57);
- if(isBoss&&beat%3===0)tone(220,.12,.11,'square',0,musicBus,.63);
- beat++;
+ const w=WORLD_MUSIC[level]||WORLD_MUSIC[1];
+ const enemyPressure=Math.min(.18,(typeof enemies!=='undefined'?enemies.length:0)*.012);
+ const target=isBoss?.94:Math.min(.86,.34+sceneZone*.055+enemyPressure+(boosted?.16:0)+(combo>1?.05:0));
+ musicIntensity+=(target-musicIntensity)*Math.min(1,dt*(target>musicIntensity?1.5:.55));
+ const targetTempo=w.bpm+musicIntensity*7+(isBoss?13:0)+(boosted?3:0);
+ musicTempo+=(targetTempo-musicTempo)*Math.min(1,dt*.8);
+ if(musicFilter)musicFilter.frequency.setTargetAtTime(w.cutoff*(0.82+musicIntensity*.38),ac.currentTime,.18);
+ if(musicBus)musicBus.gain.setTargetAtTime(.58+musicIntensity*.1,ac.currentTime,.16);
+ if(isBoss&&!musicBossSeen)musicBossSeen=true;
+ // Lookahead scheduling on the audio clock: no frame-rate jitter, no catch-up burst after pause.
+ const now=ac.currentTime;
+ if(!musicNextAt||musicNextAt<now-.25)musicNextAt=now+.045;
+ while(musicNextAt<now+.18){
+  scheduleMusicStep(beat,musicNextAt,isBoss);
+  musicNextAt+=60/musicTempo/4;
+  beat=(beat+1)%64;
+ }
 }
 audioButton.addEventListener('click',()=>{
  if(muted)muted=false;
  audioInit();
- if(master&&ac)master.gain.setTargetAtTime(.66,ac.currentTime,.02);
+ if(master&&ac)master.gain.setTargetAtTime(.72,ac.currentTime,.02);
  // audible test cue played directly after a deliberate user action
- const play=()=>{if(ac&&ac.state==='running'){tone(440,.18,.22,'sine',0,master);tone(660,.22,.19,'triangle',.18,master);musicNextAt=0;audioLabel()}else audioLabel()};
+ const play=()=>{if(ac&&ac.state==='running'){const w=WORLD_MUSIC[level]||WORLD_MUSIC[1];[0,7,12,16].forEach((n,i)=>tone(midiHz(w.root+12+n),.34,.09,'triangle',i*.16,musicBus));musicNextAt=0;audioLabel()}else audioLabel()};
  if(ac&&ac.state==='running')play();else if(ac){ac.resume().then(play).catch(e=>{audioError=String(e);audioLabel()})}
 });
 audioLabel();
-let last=performance.now();function loop(t){const dt=Math.min(.05,Math.max(0,(t-last)/1000));last=t;let boosted=false;if(state==='playing')boosted=update(dt);else if(state==='victory'){victoryTimer+=dt;total+=dt;const easeK=Math.min(1,dt*1.4);player.x+=(0-player.x)*easeK;player.y+=(1.4-player.y)*easeK;player.roll+=(0-player.roll)*easeK;player.pitch+=(0-player.pitch)*easeK;player.yaw+=(0-player.yaw)*easeK;updateWingmen(dt); if(victoryTimer>=6.6){if(level<6){showGalaxyMap();}else{state='ended';end.style.display='flex';hud.style.display='none';$('endLabel').textContent='CAMPAGNE TERMINÉE';$('endTitle').textContent='VICTOIRE !';$('endDetail').textContent='Six mondes libérés · Score : '+score.toLocaleString('fr-FR')+' · Cibles : '+kills;if(score>high){high=score;try{localStorage.setItem('lowlight_squadron_mars_high',String(high))}catch{}}}}}else if(state==='map'){mapTimer+=dt;$('mapCountdown').textContent=String(Math.max(0,Math.ceil(7-mapTimer)));if(mapTimer>=7)launchNextLevel();}else total+=dt*.23;orbitalTouch.setVisible(state==='playing');drawWorld(boosted);requestAnimationFrame(loop)}reset();requestAnimationFrame(loop);document.addEventListener('visibilitychange',()=>{if(document.hidden&&state==='playing')togglePause()});
+let last=performance.now();function loop(t){const dt=Math.min(.05,Math.max(0,(t-last)/1000));last=t;adaptQuality(dt);let boosted=false;if(state==='playing')boosted=update(dt);else if(state==='intro')updateIntro(dt);else if(state==='megaIntro')updateMegaIntro(dt);else if(state==='victory'){victoryTimer+=dt;total+=dt;const easeK=Math.min(1,dt*1.4);player.x+=(0-player.x)*easeK;player.y+=(1.4-player.y)*easeK;player.roll+=(0-player.roll)*easeK;player.pitch+=(0-player.pitch)*easeK;player.yaw+=(0-player.yaw)*easeK;updateWingmen(dt); if(victoryTimer>=6.6){if(level<7){showGalaxyMap();}else{state='ended';end.style.display='flex';hud.style.display='none';$('endLabel').textContent='CAMPAGNE TERMINÉE';$('endTitle').textContent='VICTOIRE !';$('endDetail').textContent='Six mondes libérés · Score : '+score.toLocaleString('fr-FR')+' · Cibles : '+kills;if(score>high){high=score;try{localStorage.setItem('lowlight_squadron_mars_high',String(high))}catch{}}}}}else if(state==='map'){total+=dt*.23;if(!mapFromMenu){mapTimer+=dt;$('mapCountdown').textContent=String(Math.max(0,Math.ceil(7-mapTimer)));if(mapTimer>=7)launchNextLevel()}}else{total+=dt*.23;if(state==='menu')distance+=dt*7}orbitalTouch.setVisible(state==='playing');drawWorld(boosted);requestAnimationFrame(loop)}reset();requestAnimationFrame(loop);document.addEventListener('visibilitychange',()=>{if(document.hidden&&state==='playing')togglePause()});
 })();
 </script></body></html>

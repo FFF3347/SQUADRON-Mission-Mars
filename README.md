@@ -1,5 +1,27 @@
 # LOWLIGHT — SQUADRON: Mission Mars
 
+## Version 2.6 — accueil, boss variés, niveau spatial et méga-boss
+
+- **Accueil élaboré :** titre animé, planète, étoiles, escadron en formation, briefing Mars, présentation de NOVA, ORION et VEGA, menu Jouer / Reprise rapide / Carte galactique / Mode enfant / Son / Crédits. Introduction scénarisée d'environ 12 secondes, appels radio, passage en un tap, animations réduites si le système le demande.
+- **Boss distincts, phases 66 % et 33 %, point faible exposé, barre segmentée :** Mars tourelles destructibles puis cœur ; Europa noyau de glace qui se fissure et invoque des drones ; Lune anneau rotatif et tirs radiaux avec brèche ; Titan cônes lance-missiles à tête chercheuse lente ; Io trois modules orbitaux destructibles ; Encelade geysers télégraphiés qui masquent et repoussent.
+- **Niveau spatial original :** après Encelade, ceinture d'astéroïdes destructibles en gravité nulle, planète en fond, puis tranchée d'une station orbitale géante, tourelles et cœur de station. Aucun asset ni design copié d'une franchise existante. Accès rapide depuis l'accueil : **TEST : NIVEAU ESPACE**.
+- **Méga-boss final :** introduction théâtrale, alerte, obscurcissement, musique coupée puis montée, escadron radio, silhouette immense, nom affiché, quatre modules destructibles, attaques radiales, murs de tirs avec brèche, missiles lents, renforts, point faible et fanfare de victoire. Accès rapide : **TEST : BOSS FINAL**.
+- Marqueur **V2.6** visible au menu et dans le HUD. Mode enfant conservé, validation iPhone avant merge.
+
+## Version 2.2 — textures 32 bits légères
+
+- Atlas procédural unique 512×256 généré en canvas au démarrage, environ 0,7 Mo avec mipmaps : roche stratifiée, sable, glace fissurée, métal, panneaux de coque, technologie sombre et cristal. Aucun asset externe.
+- Normales par face, éclairage directionnel et hémisphérique, spéculaire Phong léger, relief simulé par le canal alpha de l'atlas, rim light cartoon, brouillard exponentiel, étalonnage et vignettage.
+- Qualité adaptative selon le FPS mesuré : DPR 1,75 / 1,35 / 1,05 et détail shader réduit si nécessaire, pour garder la légèreté sur iPhone.
+
+## Version 2.1 — musique dynamique enrichie
+
+- Le style synthétique héroïque d'origine est conservé, mais la boucle de 16 notes devient une partition adaptative de 4 mesures : progression i–VI–III–VII, pad harmonique, basse suivant les accords, arpèges et batterie synthétisée (kick, caisse claire, charley).
+- Chaque monde a sa tonalité, son tempo et son timbre : Mars ré mineur, Europa mi mineur cristallin, Lune do mineur dépouillé, Titan fa mineur chaud, Io sol mineur plus agressif, Encelade la mineur lumineux.
+- L'intensité monte progressivement avec les zones, la pression ennemie, le combo, le boost et le boss, sans changement brutal de tempo. Signal d'alerte boss, fanfare d'escadron pendant la victoire 360°, écho généré en code et limiteur de bus pour éviter la saturation sur iPhone.
+- Aucun asset audio externe, aucune licence tierce : tout est synthétisé en WebAudio après interaction, bouton TEST / SON et touche M conservés.
+- Marqueur **V2.1** visible au menu et dans le HUD.
+
 ## Version 2.0 — lots 0+1 : debug visuel et consistance
 
 - **Lot 0, debug visuel :** caméra clampée au couloir du canyon, plus aucune géométrie dessinée derrière le joueur (z > 8), plan proche relevé, LOD sans saut, tourelles posées au sol, victoire 360° recentrée avec fondu du terrain et easing.
