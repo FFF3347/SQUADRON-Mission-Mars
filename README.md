@@ -1,5 +1,22 @@
 # LOWLIGHT — SQUADRON: Mission Mars
 
+Shoot'em up spatial 3D arcade autonome, en un seul `index.html` WebGL, sans asset externe : six mondes, une ceinture d'astéroïdes, une station orbitale, un méga-boss final et un escadron ami, **NOVA, ORION et VEGA**.
+
+- **Version stable : V2.9**, mergée dans `main` après validation iPhone de Fred.
+- **En cours : V3.2 — ailiers qui tirent, transition espace adoucie, bandeau son retiré, sol prolongé jusqu'à la caméra, intro cinématique modernisée**, sur branche dédiée et PR brouillon, validation iPhone avant merge. Ne pas confondre la version de test V3.2 avec la version stable V2.9.
+- **Jouer / tester :** ouvrir `index.html` dans un navigateur récent avec WebGL. Le lien de test iPhone de la branche en cours est épinglé sur le SHA exact dans la PR ; fermer l'ancien onglet avant de tester pour éviter le cache.
+- **GitHub Pages :** activé côté réglages, mais l'adresse `https://fff3347.github.io/SQUADRON-Mission-Mars/` répondait encore **404** au dernier contrôle du 25 décembre 2026, build coincé côté GitHub malgré un `index.html` racine correct. Tant que Pages ne répond pas, le lien épinglé de la PR reste la voie de test, et le lien SQUADRON du portail GAME-DOCK reste mort. C'est un réglage / état GitHub, pas un défaut du dépôt.
+
+## Version 3.0 — ailiers qui tirent, escadron pendant les boss (en cours, PR brouillon)
+
+- **NOVA, ORION et VEGA combattent vraiment :** ils restent en couverture rapprochée pendant toute la mission au lieu de se disperser, choisissent des cibles scriptées et proches, tourelles et chasseurs d'abord, et tirent des traçantes distinctes, cyan, vertes et orange.
+- **Équilibrage anti-vol de partie :** un tir d'ailier toutes les ~0,7 s par vaisseau, dégâts réduits, score réduit à 35 % sur leurs destructions, aucun multiplicateur de combo gagné par eux et aucun power-up généré par leurs kills. Le joueur reste l'arme principale.
+- **Escadron pendant les boss et le méga-boss :** formation de tir élargie, modules destructibles répartis entre les ailiers, puis point faible, appels radio dédiés, esquives latérales face aux tirs entrants, aucune collision avec le joueur.
+- **Perte d'ailier scénarisée, légère :** en phase 2 d'un boss classique, un ailier décroche en fumant environ 11 s puis revient en formation ; en phase 3 du méga-boss, VEGA décroche jusqu'à la victoire. Aucune perte en mode enfant, retour de tout l'escadron en formation de victoire.
+- **HUD escadron :** pastilles NOVA / ORION / VEGA en bas à gauche, ailier décroché barré et grisé.
+- Marqueur **V3.2** visible au menu et dans le HUD, validation iPhone avant merge.
+
+
 ## Version 2.9 — ponts ancrés, textures suivant la structure, musique actuelle
 
 - **Ponts et arches ancrés :** piliers enterrés sous le terrain échantillonné autour de leur emprise, semelles enterrées, poutre qui monte avec les parois du canyon et arche supprimée quand les parois sont trop hautes. L'arche sans piliers de l'avant-poste a disparu. Aiguilles rocheuses, antennes, plateformes, épaves et cristaux sont aussi posés sur le terrain échantillonné.
@@ -11,7 +28,7 @@
 
 - Production moderne, identité héroïque escadron conservée : sidechain léger sous le kick, basse synthé punchy avec sub et filtre d'attaque, drums trap et breakbeat dosés (rolls de charley, ghost notes, kick syncopé), arpèges synthwave en doubles-croches à haute intensité.
 - Pads larges enrichis en 7e et 9e, réverbération générée en code, écho pointé synchronisé au tempo, lead expressif avec vibrato et glissando en début de phrase, accords plaqués en contretemps.
-- Montées (risers) en fin de phrase, impacts et drops au début des phrases boss, couches dynamiques selon l'intensité, limiteur renforcé pour iPhone. Aucun asset externe, bouton TEST / SON et touche M conservés.
+- Montées (risers) en fin de phrase, impacts et drops au début des phrases boss, couches dynamiques selon l'intensité, limiteur renforcé pour iPhone. Aucun asset externe, touche M et bouton SON du menu conservés, bandeau TEST / SON retiré en V3.2.
 - Marqueur **V2.8** visible au menu et dans le HUD, validation iPhone avant merge.
 
 ## Version 2.7 — finition production console
@@ -25,7 +42,7 @@
 
 - **Accueil élaboré :** titre animé, planète, étoiles, escadron en formation, briefing Mars, présentation de NOVA, ORION et VEGA, menu Jouer / Reprise rapide / Carte galactique / Mode enfant / Son / Crédits. Introduction scénarisée d'environ 12 secondes, appels radio, passage en un tap, animations réduites si le système le demande.
 - **Boss distincts, phases 66 % et 33 %, point faible exposé, barre segmentée :** Mars tourelles destructibles puis cœur ; Europa noyau de glace qui se fissure et invoque des drones ; Lune anneau rotatif et tirs radiaux avec brèche ; Titan cônes lance-missiles à tête chercheuse lente ; Io trois modules orbitaux destructibles ; Encelade geysers télégraphiés qui masquent et repoussent.
-- **Niveau spatial original :** après Encelade, ceinture d'astéroïdes destructibles en gravité nulle, planète en fond, puis tranchée d'une station orbitale géante, tourelles et cœur de station. Aucun asset ni design copié d'une franchise existante. Accès rapide depuis l'accueil : **TEST : NIVEAU ESPACE**.
+- **Niveau spatial original :** après Encelade, ceinture d'astéroïdes destructibles en gravité nulle, planète en fond, puis approche progressive guidée par balises cyan et tranchée d'une station orbitale géante, tourelles et cœur de station. La transition ceinture d'astéroïdes → tranchée est étalée et fondue (parois qui convergent, astéroïdes qui s'écartent, caméra, brouillard et musique qui glissent), sans apparition brusque. Aucun asset ni design copié d'une franchise existante. Accès rapide depuis l'accueil : **TEST : NIVEAU ESPACE**.
 - **Méga-boss final :** introduction théâtrale, alerte, obscurcissement, musique coupée puis montée, escadron radio, silhouette immense, nom affiché, quatre modules destructibles, attaques radiales, murs de tirs avec brèche, missiles lents, renforts, point faible et fanfare de victoire. Accès rapide : **TEST : BOSS FINAL**.
 - Marqueur **V2.6** visible au menu et dans le HUD. Mode enfant conservé, validation iPhone avant merge.
 
@@ -40,7 +57,7 @@
 - Le style synthétique héroïque d'origine est conservé, mais la boucle de 16 notes devient une partition adaptative de 4 mesures : progression i–VI–III–VII, pad harmonique, basse suivant les accords, arpèges et batterie synthétisée (kick, caisse claire, charley).
 - Chaque monde a sa tonalité, son tempo et son timbre : Mars ré mineur, Europa mi mineur cristallin, Lune do mineur dépouillé, Titan fa mineur chaud, Io sol mineur plus agressif, Encelade la mineur lumineux.
 - L'intensité monte progressivement avec les zones, la pression ennemie, le combo, le boost et le boss, sans changement brutal de tempo. Signal d'alerte boss, fanfare d'escadron pendant la victoire 360°, écho généré en code et limiteur de bus pour éviter la saturation sur iPhone.
-- Aucun asset audio externe, aucune licence tierce : tout est synthétisé en WebAudio après interaction, bouton TEST / SON et touche M conservés.
+- Aucun asset audio externe, aucune licence tierce : tout est synthétisé en WebAudio après interaction, touche M et bouton SON du menu conservés, bandeau TEST / SON retiré en V3.2.
 - Marqueur **V2.1** visible au menu et dans le HUD.
 
 ## Version 2.0 — lots 0+1 : debug visuel et consistance
@@ -74,7 +91,7 @@ Ouvrir `index.html` dans un navigateur récent avec WebGL activé. Aucun serveur
 | M | Son |
 | Échap | Menu |
 
-Le prototype comporte un mode enfant, des ennemis, des tirs, un boss et une musique générative.
+Campagne : Mars, Europa, Lune, Titan, Io, Encelade, niveau spatial ceinture d'astéroïdes puis station orbitale, et méga-boss final LE DÉVOREUR D'ORBITE. Boss distincts par monde avec phases et point faible, power-ups, multiplicateur de score, mode enfant invulnérable, mode Arcade score ×2, sauvegarde locale de progression, galerie des boss et musique générative moderne synthétisée en WebAudio, sans asset externe. Sur iPhone, pilotage et tir à deux pouces, qualité graphique adaptative selon le FPS.
 
 ## Mise à jour 1.1 — terrain et rendu
 
@@ -108,7 +125,7 @@ L'architecture reste un seul `index.html` autonome. Il s'agit d'une implémentat
 - **Victoire cinématique :** caméra orbitale à **360° autour du vaisseau** pendant 6,6 secondes après chaque boss.
 - **Mission 2 — Europa :** lancement automatique après la victoire sur Mars, avec palette glacée, aiguilles de glace, installations scientifiques, grande silhouette de Jupiter, nouveau boss plus résistant et tonalité musicale adaptée.
 - Le score et les cibles détruites sont conservés entre les deux missions ; une victoire finale termine la campagne.
-- Le jeu conserve son fonctionnement autonome et la touche M ainsi que le bouton TEST / SON.
+- Le jeu conserve son fonctionnement autonome et la touche M ainsi que le bouton SON du menu.
 
 **À vérifier en navigateur :** cadrage du vaisseau pendant la rotation, rendu des décors d'Europa, commandes, son et transitions complètes.
 
@@ -130,7 +147,7 @@ Le profil du canyon varie progressivement entre les zones. Les éléments de dé
 - Le jeu tient dans un unique fichier `index.html`.
 - La syntaxe JavaScript a été vérifiée.
 - Les tests de rendu et de gameplay dans un navigateur n'ont pas pu être menés à leur terme dans l'environnement de test ; la jouabilité réelle doit être validée.
-- Dépôt actuellement privé ; GitHub Pages peut nécessiter une modification de visibilité selon l'abonnement GitHub.
+- Dépôt public. Description, sujets et page GitHub : voir les réglages du dépôt, hors contenu versionné. GitHub Pages activé mais encore en 404 au dernier contrôle, voir en tête de ce README.
 
 ## Attribution
 
@@ -140,6 +157,6 @@ Projet inspiré de l'univers de **[LOWLIGHT par Kevin Ngo](https://github.com/ke
 
 # English
 
-**LOWLIGHT — SQUADRON: Mission Mars** is a self-contained 3D arcade space shooter prototype. Open `index.html` in a modern WebGL-enabled browser. Arrow keys/WASD steer; Space shoots; Shift boosts; P pauses; M mutes; Escape returns to the menu.
+**LOWLIGHT — SQUADRON: Mission Mars** is a self-contained 3D arcade space shooter. Stable V2.9 on `main`; V3.2 wingmen-fire branch in draft PR, iPhone validation before merge. Open `index.html` in a modern WebGL-enabled browser. Arrow keys/WASD steer; Space shoots; Shift boosts; P pauses; M mutes; Escape returns to the menu. GitHub Pages was still returning 404 at last check despite being enabled, so use the PR's pinned test link.
 
 This is an independent fan-made derivative concept acknowledging Kevin Ngo's MIT-licensed LOWLIGHT project. Visual, audio, and gameplay testing is still required.
