@@ -3,7 +3,7 @@
 Shoot'em up spatial 3D arcade autonome, en un seul `index.html` WebGL, sans asset externe : six mondes, une ceinture d'astéroïdes, une station orbitale, un méga-boss final et un escadron ami, **NOVA, ORION et VEGA**.
 
 - **Version stable : V2.9**, mergée dans `main` après validation iPhone de Fred.
-- **En cours : V3.0 — ailiers qui tirent**, sur branche dédiée et PR brouillon, validation iPhone avant merge. Ne pas confondre la version de test V3.0 avec la version stable V2.9.
+- **En cours : V3.1 — ailiers qui tirent, transition espace adoucie**, sur branche dédiée et PR brouillon, validation iPhone avant merge. Ne pas confondre la version de test V3.1 avec la version stable V2.9.
 - **Jouer / tester :** ouvrir `index.html` dans un navigateur récent avec WebGL. Le lien de test iPhone de la branche en cours est épinglé sur le SHA exact dans la PR ; fermer l'ancien onglet avant de tester pour éviter le cache.
 - **GitHub Pages :** activé côté réglages, mais l'adresse `https://fff3347.github.io/SQUADRON-Mission-Mars/` répondait encore **404** au dernier contrôle du 25 décembre 2026, build coincé côté GitHub malgré un `index.html` racine correct. Tant que Pages ne répond pas, le lien épinglé de la PR reste la voie de test, et le lien SQUADRON du portail GAME-DOCK reste mort. C'est un réglage / état GitHub, pas un défaut du dépôt.
 
@@ -14,7 +14,7 @@ Shoot'em up spatial 3D arcade autonome, en un seul `index.html` WebGL, sans asse
 - **Escadron pendant les boss et le méga-boss :** formation de tir élargie, modules destructibles répartis entre les ailiers, puis point faible, appels radio dédiés, esquives latérales face aux tirs entrants, aucune collision avec le joueur.
 - **Perte d'ailier scénarisée, légère :** en phase 2 d'un boss classique, un ailier décroche en fumant environ 11 s puis revient en formation ; en phase 3 du méga-boss, VEGA décroche jusqu'à la victoire. Aucune perte en mode enfant, retour de tout l'escadron en formation de victoire.
 - **HUD escadron :** pastilles NOVA / ORION / VEGA en bas à gauche, ailier décroché barré et grisé.
-- Marqueur **V3.0** visible au menu et dans le HUD, validation iPhone avant merge.
+- Marqueur **V3.1** visible au menu et dans le HUD, validation iPhone avant merge.
 
 
 ## Version 2.9 — ponts ancrés, textures suivant la structure, musique actuelle
@@ -42,7 +42,7 @@ Shoot'em up spatial 3D arcade autonome, en un seul `index.html` WebGL, sans asse
 
 - **Accueil élaboré :** titre animé, planète, étoiles, escadron en formation, briefing Mars, présentation de NOVA, ORION et VEGA, menu Jouer / Reprise rapide / Carte galactique / Mode enfant / Son / Crédits. Introduction scénarisée d'environ 12 secondes, appels radio, passage en un tap, animations réduites si le système le demande.
 - **Boss distincts, phases 66 % et 33 %, point faible exposé, barre segmentée :** Mars tourelles destructibles puis cœur ; Europa noyau de glace qui se fissure et invoque des drones ; Lune anneau rotatif et tirs radiaux avec brèche ; Titan cônes lance-missiles à tête chercheuse lente ; Io trois modules orbitaux destructibles ; Encelade geysers télégraphiés qui masquent et repoussent.
-- **Niveau spatial original :** après Encelade, ceinture d'astéroïdes destructibles en gravité nulle, planète en fond, puis tranchée d'une station orbitale géante, tourelles et cœur de station. Aucun asset ni design copié d'une franchise existante. Accès rapide depuis l'accueil : **TEST : NIVEAU ESPACE**.
+- **Niveau spatial original :** après Encelade, ceinture d'astéroïdes destructibles en gravité nulle, planète en fond, puis approche progressive guidée par balises cyan et tranchée d'une station orbitale géante, tourelles et cœur de station. La transition ceinture d'astéroïdes → tranchée est étalée et fondue (parois qui convergent, astéroïdes qui s'écartent, caméra, brouillard et musique qui glissent), sans apparition brusque. Aucun asset ni design copié d'une franchise existante. Accès rapide depuis l'accueil : **TEST : NIVEAU ESPACE**.
 - **Méga-boss final :** introduction théâtrale, alerte, obscurcissement, musique coupée puis montée, escadron radio, silhouette immense, nom affiché, quatre modules destructibles, attaques radiales, murs de tirs avec brèche, missiles lents, renforts, point faible et fanfare de victoire. Accès rapide : **TEST : BOSS FINAL**.
 - Marqueur **V2.6** visible au menu et dans le HUD. Mode enfant conservé, validation iPhone avant merge.
 
@@ -157,6 +157,6 @@ Projet inspiré de l'univers de **[LOWLIGHT par Kevin Ngo](https://github.com/ke
 
 # English
 
-**LOWLIGHT — SQUADRON: Mission Mars** is a self-contained 3D arcade space shooter. Stable V2.9 on `main`; V3.0 wingmen-fire branch in draft PR, iPhone validation before merge. Open `index.html` in a modern WebGL-enabled browser. Arrow keys/WASD steer; Space shoots; Shift boosts; P pauses; M mutes; Escape returns to the menu. GitHub Pages was still returning 404 at last check despite being enabled, so use the PR's pinned test link.
+**LOWLIGHT — SQUADRON: Mission Mars** is a self-contained 3D arcade space shooter. Stable V2.9 on `main`; V3.1 wingmen-fire branch in draft PR, iPhone validation before merge. Open `index.html` in a modern WebGL-enabled browser. Arrow keys/WASD steer; Space shoots; Shift boosts; P pauses; M mutes; Escape returns to the menu. GitHub Pages was still returning 404 at last check despite being enabled, so use the PR's pinned test link.
 
 This is an independent fan-made derivative concept acknowledging Kevin Ngo's MIT-licensed LOWLIGHT project. Visual, audio, and gameplay testing is still required.
