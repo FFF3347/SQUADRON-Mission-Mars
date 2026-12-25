@@ -70,7 +70,7 @@ button:focus-visible{outline:3px solid #8cecff;outline-offset:2px}
 @keyframes creditsScroll{from{transform:translateY(18px)}to{transform:translateY(-55px)}}
 @media(prefers-reduced-motion:reduce){.credits-scroll{animation:none}#letterboxTop,#letterboxBottom,#chapter{transition:none}}
 </style></head><body><canvas id="gl"></canvas><div id="hyperspace" aria-hidden="true"></div><div id="lensflare" aria-hidden="true"></div><div id="letterboxTop"></div><div id="letterboxBottom"></div><div id="chapter" aria-live="polite"><small id="chapterKicker"></small><div id="chapterTitle"></div></div><div id="tutorial"></div><div id="results" aria-live="polite"></div><div id="fade"></div><div id="fallback">Ce navigateur n'a pas permis d'initialiser WebGL. Essaie Chrome ou Edge avec l'accélération graphique activée.</div>
-<div id="hud"><div id="top"><div id="stat"><div class="small">BOUCLIER</div><div id="shield"><div id="shieldfill"></div></div><div class="small">SCORE</div><div class="nums" id="score">000000</div></div><div id="right"><div class="small">MISSION MARS / <span id="phase">01</span></div><div class="nums" id="kills">00 <span style="font-size:11px;color:#ffb88c">CIBLES</span></div><div class="small" style="margin-top:7px">BOOST</div><div id="boostbar"><div id="boostfill"></div></div></div></div><div id="bossbar"><label id="bossLabel">BOSS</label><div id="bossmeter"><div id="bossfill"></div><div id="bossSegments"></div></div></div><div id="msg"></div><div id="radio"></div><div id="soundbar"><span id="audioStatus">SON : PRÊT</span><button id="audioButton" type="button">TEST / SON</button></div><div id="bottom">V2.7 · FLÈCHES / WASD · PILOTAGE &nbsp; | &nbsp; ESPACE · LASER &nbsp; | &nbsp; MAJ · BOOST &nbsp; | &nbsp; P · PAUSE &nbsp; | &nbsp; M · SON</div></div>
+<div id="hud"><div id="top"><div id="stat"><div class="small">BOUCLIER</div><div id="shield"><div id="shieldfill"></div></div><div class="small">SCORE</div><div class="nums" id="score">000000</div></div><div id="right"><div class="small">MISSION MARS / <span id="phase">01</span></div><div class="nums" id="kills">00 <span style="font-size:11px;color:#ffb88c">CIBLES</span></div><div class="small" style="margin-top:7px">BOOST</div><div id="boostbar"><div id="boostfill"></div></div></div></div><div id="bossbar"><label id="bossLabel">BOSS</label><div id="bossmeter"><div id="bossfill"></div><div id="bossSegments"></div></div></div><div id="msg"></div><div id="radio"></div><div id="soundbar"><span id="audioStatus">SON : PRÊT</span><button id="audioButton" type="button">TEST / SON</button></div><div id="bottom">V2.8 · FLÈCHES / WASD · PILOTAGE &nbsp; | &nbsp; ESPACE · LASER &nbsp; | &nbsp; MAJ · BOOST &nbsp; | &nbsp; P · PAUSE &nbsp; | &nbsp; M · SON</div></div>
 <div id="menu" class="screen"><div class="panel">
 <div class="title-art" aria-hidden="true"><div class="squadron-art"><div class="ship-art vega"></div><div class="ship-art nova"></div><div class="ship-art leader"></div><div class="ship-art orion"></div></div></div>
 <div class="logo-lockup"><div id="studioLogo">LOWLIGHT <span>WORKS</span> · PRÉSENTE</div><div class="eyebrow">LOWLIGHT UNIVERSE / ÉPISODE 01</div><div class="heading">LOWLIGHT<br><span class="accent">SQUADRON</span></div><div style="letter-spacing:5px;color:#ffd9b5;margin-top:8px;font-size:14px">MISSION MARS — CAMPAGNE SYSTÈME SOLAIRE</div></div>
@@ -93,10 +93,10 @@ button:focus-visible{outline:3px solid #8cecff;outline-offset:2px}
 </nav>
 <div id="optionsPanel"><label>Qualité graphique <select id="optQuality"><option value="auto">Automatique adaptative</option><option value="2">Haute</option><option value="1">Équilibrée</option><option value="0">Éco iPhone</option></select></label><label>Vibrations haptiques <input id="optHaptics" type="checkbox" checked></label><label>Tutoriel intégré <input id="optTutorial" type="checkbox" checked></label><label>Réduire les flashs <input id="optFlashes" type="checkbox"></label></div>
 <div id="galleryPanel"><h3 style="margin:0 0 9px;color:#8cecff;letter-spacing:2px">GALERIE DES BOSS</h3><div class="gallery-grid" id="galleryGrid"></div></div>
-<div id="credits" tabindex="-1"><div class="credits-scroll"><strong>LOWLIGHT SQUADRON</strong> — jeu WebGL autonome, aucun asset externe. Musique, textures et vaisseaux générés en code. Inspiration arcade escadron, sans asset copié. Conception et développement : projet FFF3347. Version V2.7, validation iPhone en cours.<br><br>Musique, textures, vaisseaux et station générés en code.<br>Merci à l’escadron NOVA, ORION et VEGA.</div></div>
+<div id="credits" tabindex="-1"><div class="credits-scroll"><strong>LOWLIGHT SQUADRON</strong> — jeu WebGL autonome, aucun asset externe. Musique, textures et vaisseaux générés en code. Inspiration arcade escadron, sans asset copié. Conception et développement : projet FFF3347. Version V2.8, validation iPhone en cours.<br><br>Musique, textures, vaisseaux et station générés en code.<br>Merci à l’escadron NOVA, ORION et VEGA.</div></div>
 <div><span class="chip">6 MONDES + ESPACE + MÉGA-BOSS</span><span class="chip">ESCADRON RADIO</span><span class="chip">BOSS VARIÉS</span><span class="chip">MUSIQUE DYNAMIQUE</span><span class="chip">TEXTURES 32 BITS</span></div>
 <div class="controls"><strong>Flèches / WASD</strong> pilotage · <strong>Espace</strong> tirs · <strong>Maj</strong> boost · <strong>P</strong> pause · <strong>M</strong> son · <strong>Manette</strong> compatible · joystick tactile Orbital</div>
-<p class="warning">Version V2.7 — finition production console, résultats et sauvegarde · Fichier autonome · Audio activé après interaction</p>
+<p class="warning">Version V2.8 — finition production console, résultats et sauvegarde · Fichier autonome · Audio activé après interaction</p>
 </div></div>
 <div id="intro" role="dialog" aria-modal="true" aria-labelledby="introTitle"><div class="intro-card">
 <div class="intro-kicker" id="introKicker">TRANSMISSION ESCADRON</div><div id="introTitle">DÉCOLLAGE</div>
@@ -285,7 +285,7 @@ const shipMesh=[[[0,.12,-2.15],[-.55,-.18,1],[.55,-.18,1],C.metal],[[0,.62,.5],[
 function drawShip(x,y,z,roll,pitch,yaw,scale=1,boost=false,hostile=false,tint=null){const oldOrigin=textureOrigin;textureOrigin=[x,y,z];for(const [a,b,c,col] of shipMesh)tri(transform(a,x,y,z,roll,pitch,yaw,scale),transform(b,x,y,z,roll,pitch,yaw,scale),transform(c,x,y,z,roll,pitch,yaw,scale),hostile?(col===C.glass?C.red:C.enemy):tint?(col===C.glass?[1,1,1]:col===C.metal?tint:col===C.metalDark?[tint[0]*.45,tint[1]*.45,tint[2]*.55]:col):col,col===C.glass?6:5);textureOrigin=oldOrigin;const len=(boost?1.9:.7)*(0.72+Math.sin(total*24)*.16)*scale;for(const side of [-1,1]){const p=transform([side*.65,-.17,1.06],x,y,z,roll,pitch,yaw,scale);const q=transform([side*.65,-.17,1.06+len],x,y,z,roll,pitch,yaw,scale);const l=transform([side*.85,-.17,1.06],x,y,z,roll,pitch,yaw,scale);tri(p,q,l,hostile?C.red:C.cyan);tri(l,q,transform([side*.65,.08,1.06],x,y,z,roll,pitch,yaw,scale),C.engine)}}
 function hash(n){const s=Math.sin(n*127.1+23.7)*43758.5453;return s-Math.floor(s)}function smooth(n){return n*n*(3-2*n)}function ridge(x,z){return .65*Math.sin(z*.018+x*.2)+1.8*Math.sin(z*.007+x*.34)}
 const ZONE_NAMES=['ENTRÉE DU CANYON','GORGES ÉTROITES','AIGUILLES ROCHEUSES','AVANT-POSTE ENNEMI','BASSIN DES TEMPÊTES','FORTERESSE MARTIENNE'];
-const ZONE_LENGTH=850;const MISSION_TIME=150;const VERSION="V2.7";
+const ZONE_LENGTH=850;const MISSION_TIME=150;const VERSION="V2.8";
 const ZONE_WIDTH=[38,22.6,32,44,54,48];
 const ZONE_HEIGHT=[5,11,8,6,3,8];
 const ZONE_COLORS=[C.rust,C.sand2,C.rock,C.ground,C.sand,C.shadow];
@@ -714,20 +714,21 @@ if(state==='victory'){
 }
 const count=verts.length;if(vertexStaging.length<count){vertexStaging=new Float32Array(Math.ceil(count*1.3));gl.bindBuffer(gl.ARRAY_BUFFER,vbo);gl.bufferData(gl.ARRAY_BUFFER,vertexStaging.byteLength,gl.DYNAMIC_DRAW)}vertexStaging.set(verts);gl.bindBuffer(gl.ARRAY_BUFFER,vbo);gl.bufferSubData(gl.ARRAY_BUFFER,0,vertexStaging.subarray(0,count));bindVertexLayout();gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,textureAtlas);gl.uniform1i(uAtlas,0);gl.uniform1f(uQuality,qualityLevel);gl.uniform2f(uResolution,W,H);gl.uniform1f(uTime,total);gl.uniform1f(uWorld,level);const cameraX=state==='victory'?0:camX+(rumble?Math.sin(total*110)*rumble*.1:0),cameraY=state==='victory'?0:camY;gl.uniform3f(uCam,cameraX,cameraY,11);gl.uniform1f(uAspect,W/H);gl.uniform3f(uFog,...(PLANETS[level]?.fog||PLANETS[1].fog));gl.uniform1f(uScroll,distance);gl.uniform1f(uLight,1);gl.clearColor(...(PLANETS[level]?.bg||PLANETS[1].bg));gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.drawArrays(gl.TRIANGLES,0,tris*3)}
 // Web Audio instruments and self-contained arcade soundtrack. All audio starts from a user gesture.
-// V2.1 keeps the original heroic D-minor synth identity, but turns the 16-note loop into a
-// four-bar adaptive score: world-specific harmony/tempo/timbre, bass, pads, arpeggios and drums.
-let ac,master,musicBus,sfxBus,musicFilter,noiseBuffer,musicNextAt=0,beat=0,audioError="";
+// V2.8 modernises the production while keeping the heroic squadron identity: sidechain
+// pumping, punchy synth bass, dosed trap/breakbeat drums, synthwave arpeggios, wide
+// 7th/9th pads, expressive vibrato/glide lead, risers and boss drops. No external asset.
+let ac,master,musicBus,duckBus,drumBus,sfxBus,musicFilter,noiseBuffer,echoDelay,musicNextAt=0,beat=0,audioError="";
 let musicIntensity=.32,musicTempo=118,musicBossSeen=false;
 const audioStatus=document.getElementById('audioStatus'),audioButton=document.getElementById('audioButton');
 // root = tonic MIDI note. chords = [root offset, third] for i–VI–III–VII in each world.
 const WORLD_MUSIC=[null,
- {root:50,bpm:118,chords:[[0,3],[-4,4],[3,4],[-2,4]],lead:'sawtooth',cutoff:2600,arp:.72}, // Mars, D minor
- {root:52,bpm:112,chords:[[0,3],[-4,4],[3,4],[-2,4]],lead:'triangle',cutoff:3400,arp:.9}, // Europa, E minor, crystalline
- {root:48,bpm:108,chords:[[0,3],[-4,4],[3,4],[-2,4]],lead:'triangle',cutoff:2100,arp:.48}, // Lune, C minor, sparse
- {root:53,bpm:116,chords:[[0,3],[-4,4],[3,4],[-2,4]],lead:'sawtooth',cutoff:1900,arp:.62}, // Titan, F minor, warm
- {root:55,bpm:124,chords:[[0,3],[-4,4],[3,4],[-2,4]],lead:'square',cutoff:3000,arp:.8}, // Io, G minor, volcanic
- {root:57,bpm:114,chords:[[0,3],[-4,4],[3,4],[-2,4]],lead:'triangle',cutoff:3800,arp:1}, // Encelade, A minor, bright
- {root:45,bpm:122,chords:[[0,3],[-4,4],[3,4],[-2,4]],lead:'square',cutoff:3600,arp:1} // Orbite, A minor, driving space arp
+ {root:50,bpm:122,chords:[[0,3,10,14],[-4,4,11,14],[3,4,11,14],[-2,4,11,14]],lead:'sawtooth',cutoff:2600,arp:.72}, // Mars, D minor
+ {root:52,bpm:116,chords:[[0,3,10,14],[-4,4,11,14],[3,4,11,14],[-2,4,11,14]],lead:'triangle',cutoff:3400,arp:.9}, // Europa, E minor, crystalline
+ {root:48,bpm:112,chords:[[0,3,10,14],[-4,4,11,14],[3,4,11,14],[-2,4,11,14]],lead:'triangle',cutoff:2100,arp:.48}, // Lune, C minor, sparse
+ {root:53,bpm:120,chords:[[0,3,10,14],[-4,4,11,14],[3,4,11,14],[-2,4,11,14]],lead:'sawtooth',cutoff:1900,arp:.62}, // Titan, F minor, warm
+ {root:55,bpm:128,chords:[[0,3,10,14],[-4,4,11,14],[3,4,11,14],[-2,4,11,14]],lead:'square',cutoff:3000,arp:.8}, // Io, G minor, volcanic
+ {root:57,bpm:118,chords:[[0,3,10,14],[-4,4,11,14],[3,4,11,14],[-2,4,11,14]],lead:'triangle',cutoff:3800,arp:1}, // Encelade, A minor, bright
+ {root:45,bpm:126,chords:[[0,3,10,14],[-4,4,11,14],[3,4,11,14],[-2,4,11,14]],lead:'square',cutoff:3600,arp:1} // Orbite, A minor, driving space arp
 ];
 const midiHz=m=>440*Math.pow(2,(m-69)/12);
 function audioLabel(){if(!audioStatus)return;audioStatus.textContent=audioError?'SON : ERREUR':muted?'SON : OFF':!ac?'SON : PRÊT':ac.state==='running'?'SON : ON':'SON : BLOQUÉ';audioStatus.title=audioError||(!ac?'Démarre la mission ou clique sur TEST / SON':'État audio : '+ac.state)}
@@ -739,16 +740,25 @@ function audioInit(){
    ac=new A();
    // Gentle bus limiting: the score can stack lead, pad, bass and drums without clipping on iPhone.
    const limiter=ac.createDynamicsCompressor();
-   limiter.threshold.value=-15;limiter.knee.value=18;limiter.ratio.value=8;limiter.attack.value=.003;limiter.release.value=.18;
+   limiter.threshold.value=-11;limiter.knee.value=12;limiter.ratio.value=14;limiter.attack.value=.002;limiter.release.value=.14;
    limiter.connect(ac.destination);
-   master=ac.createGain();master.gain.value=muted?0:.72;master.connect(limiter);
+   master=ac.createGain();master.gain.value=muted?0:.68;master.connect(limiter);
    musicFilter=ac.createBiquadFilter();musicFilter.type='lowpass';musicFilter.frequency.value=2800;musicFilter.Q.value=.4;
    musicBus=ac.createGain();musicBus.gain.value=.62;musicBus.connect(musicFilter);musicFilter.connect(master);
+   // Sidechain bus: pads, lead and arpeggios duck briefly under each kick (modern pumping,
+   // kept light so the heroic melody stays readable on an iPhone speaker).
+   duckBus=ac.createGain();duckBus.gain.value=.92;duckBus.connect(musicFilter);
+   drumBus=ac.createGain();drumBus.gain.value=.95;drumBus.connect(musicFilter);
+   // Generated impulse reverb: wide modern space for pads/lead, high-passed to avoid mud.
+   const verb=ac.createConvolver(),verbLen=Math.ceil(ac.sampleRate*1.7),imp=ac.createBuffer(2,verbLen,ac.sampleRate);
+   for(let ch=0;ch<2;ch++){const d=imp.getChannelData(ch);for(let i=0;i<verbLen;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/verbLen,2.6)}
+   verb.buffer=imp;const verbHp=ac.createBiquadFilter();verbHp.type='highpass';verbHp.frequency.value=420;
+   const verbGain=ac.createGain();verbGain.gain.value=.14;duckBus.connect(verbHp);verbHp.connect(verb);verb.connect(verbGain);verbGain.connect(master);
    sfxBus=ac.createGain();sfxBus.gain.value=.82;sfxBus.connect(master);
    // Short dotted-feel echo, generated in code: depth for the lead without any external asset.
-   const delay=ac.createDelay(.6),feedback=ac.createGain(),echoGain=ac.createGain(),echoFilter=ac.createBiquadFilter();
+   const delay=ac.createDelay(.6),feedback=ac.createGain(),echoGain=ac.createGain(),echoFilter=ac.createBiquadFilter();echoDelay=delay;
    delay.delayTime.value=.29;feedback.gain.value=.23;echoGain.gain.value=.11;echoFilter.type='lowpass';echoFilter.frequency.value=1900;
-   musicBus.connect(delay);delay.connect(echoFilter);echoFilter.connect(feedback);feedback.connect(delay);echoFilter.connect(echoGain);echoGain.connect(master);
+   duckBus.connect(delay);delay.connect(echoFilter);echoFilter.connect(feedback);feedback.connect(delay);echoFilter.connect(echoGain);echoGain.connect(master);
    noiseBuffer=ac.createBuffer(1,Math.ceil(ac.sampleRate*.7),ac.sampleRate);
    const data=noiseBuffer.getChannelData(0);for(let i=0;i<data.length;i++)data[i]=Math.random()*2-1;
    ac.onstatechange=audioLabel;
@@ -758,11 +768,14 @@ function audioInit(){
  }catch(e){audioError=String(e);audioLabel()}
 }
 function toggleMute(){muted=!muted;if(!muted)audioInit();if(master&&ac)master.gain.setTargetAtTime(muted?0:.72,ac.currentTime,.025);if(!muted)musicNextAt=0;audioLabel()}
-function toneAt(freq,t,dur,vol,kind='sine',bus=null,slide=0,pan=0,cutoff=0,attack=.012){
+function toneAt(freq,t,dur,vol,kind='sine',bus=null,slide=0,pan=0,cutoff=0,attack=.012,vib=0,glideFrom=0){
  if(!ac||muted||ac.state!=='running')return;
  const o=ac.createOscillator(),g=ac.createGain();let out=g;
- o.type=kind;o.frequency.setValueAtTime(Math.max(30,freq),t);
+ o.type=kind;
+ if(glideFrom){o.frequency.setValueAtTime(Math.max(30,freq*glideFrom),t);o.frequency.exponentialRampToValueAtTime(Math.max(30,freq),t+Math.min(.14,dur*.45))}
+ else o.frequency.setValueAtTime(Math.max(30,freq),t);
  if(slide)o.frequency.exponentialRampToValueAtTime(Math.max(30,freq*slide),t+dur);
+ if(vib){const lfo=ac.createOscillator(),lg=ac.createGain();lfo.frequency.value=5.4;lg.gain.setValueAtTime(0,t);lg.gain.linearRampToValueAtTime(freq*vib,t+Math.min(.22,dur));lfo.connect(lg);lg.connect(o.frequency);lfo.start(t);lfo.stop(t+dur+.03)}
  g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(Math.max(.0002,vol),t+attack);
  g.gain.setValueAtTime(Math.max(.0002,vol),Math.max(t+attack,t+dur-.035));
  g.gain.exponentialRampToValueAtTime(.0001,t+dur);
@@ -772,19 +785,35 @@ function toneAt(freq,t,dur,vol,kind='sine',bus=null,slide=0,pan=0,cutoff=0,attac
  o.onended=()=>{o.disconnect();g.disconnect()};
 }
 function tone(freq,dur,vol,kind='sine',when=0,bus=null,slide=0){if(ac)toneAt(freq,ac.currentTime+when,dur,vol,kind,bus,slide)}
-function noiseAt(t,dur,vol,type='highpass',freq=6000,pan=0){
+function noiseAt(t,dur,vol,type='highpass',freq=6000,pan=0,bus=null){
  if(!ac||muted||ac.state!=='running'||!noiseBuffer)return;
  const src=ac.createBufferSource(),f=ac.createBiquadFilter(),g=ac.createGain();let out=g;
  src.buffer=noiseBuffer;src.loop=true;f.type=type;f.frequency.value=freq;f.Q.value=.7;
  g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(Math.max(.0002,vol),t+.006);
  g.gain.exponentialRampToValueAtTime(.0001,t+dur);
  if(pan&&ac.createStereoPanner){const p=ac.createStereoPanner();p.pan.value=pan;g.connect(p);out=p}
- src.connect(f);f.connect(g);out.connect(musicBus);src.start(t,Math.random()*.3);src.stop(t+dur+.02);
+ src.connect(f);f.connect(g);out.connect(bus||musicBus);src.start(t,Math.random()*.3);src.stop(t+dur+.02);
  src.onended=()=>{src.disconnect();f.disconnect();g.disconnect()};
 }
-function kickAt(t,vol=.2){toneAt(118,t,.16,vol,'sine',musicBus,.42);noiseAt(t,.025,vol*.12,'lowpass',900)}
-function snareAt(t,vol=.11){noiseAt(t,.13,vol,'bandpass',1900);toneAt(196,t,.07,vol*.45,'triangle',musicBus,.72)}
-function hatAt(t,vol=.035,open=false){noiseAt(t,open?.16:.045,vol,'highpass',7200,(beat%2?.18:-.18))}
+function sidechain(t,depth=.34){if(!duckBus||!ac)return;const g=duckBus.gain;g.cancelScheduledValues(t);g.setValueAtTime(Math.max(.45,.92-depth),t);g.exponentialRampToValueAtTime(.92,t+.19)}
+function kickAt(t,vol=.2){toneAt(152,t,.2,vol,'sine',drumBus,.28);toneAt(58,t,.24,vol*.55,'sine',drumBus,.82);noiseAt(t,.018,vol*.16,'highpass',2400,0,drumBus);sidechain(t,.16+vol*.9)}
+function snareAt(t,vol=.11){noiseAt(t,.14,vol,'bandpass',1900,0,drumBus);noiseAt(t+.012,.09,vol*.5,'highpass',4200,-.08,drumBus);noiseAt(t+.026,.07,vol*.34,'highpass',5200,.08,drumBus);toneAt(196,t,.07,vol*.42,'triangle',drumBus,.72)}
+function hatAt(t,vol=.035,open=false,pan=0){noiseAt(t,open?.22:.04,vol,'highpass',7800,pan||(beat%2?.2:-.2),drumBus)}
+function bassAt(midi,t,dur,vol,intensity){
+ if(!ac||muted||ac.state!=='running')return;
+ const f=midiHz(midi),o=ac.createOscillator(),sub=ac.createOscillator(),flt=ac.createBiquadFilter(),g=ac.createGain();
+ o.type='sawtooth';o.frequency.value=f;sub.type='sine';sub.frequency.value=f/2;
+ flt.type='lowpass';flt.Q.value=6;flt.frequency.setValueAtTime(950+intensity*900,t);flt.frequency.exponentialRampToValueAtTime(170,t+dur);
+ g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(vol,t+.008);g.gain.exponentialRampToValueAtTime(Math.max(.0002,vol*.42),t+dur*.55);g.gain.exponentialRampToValueAtTime(.0001,t+dur);
+ o.connect(flt);sub.connect(flt);flt.connect(g);g.connect(duckBus);o.start(t);sub.start(t);o.stop(t+dur+.03);sub.stop(t+dur+.03);
+ noiseAt(t,.014,vol*.12,'highpass',2600,0,drumBus);
+}
+function riserAt(t,dur,vol){if(!ac||muted||ac.state!=='running'||!noiseBuffer)return;
+ const src=ac.createBufferSource(),f=ac.createBiquadFilter(),g=ac.createGain();src.buffer=noiseBuffer;src.loop=true;
+ f.type='bandpass';f.Q.value=7;f.frequency.setValueAtTime(380,t);f.frequency.exponentialRampToValueAtTime(5200,t+dur);
+ g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(vol,t+dur);g.gain.exponentialRampToValueAtTime(.0001,t+dur+.05);
+ src.connect(f);f.connect(g);g.connect(drumBus);src.start(t,Math.random()*.3);src.stop(t+dur+.08)}
+function impactAt(t,vol=.22){toneAt(96,t,.55,vol,'sine',drumBus,.34);noiseAt(t,.7,vol*.32,'highpass',5600,0,drumBus);sidechain(t,.5)}
 function sfx(k){if(!ac||muted)return;switch(k){
  case'laser':tone(780,.13,.075,'sawtooth',0,sfxBus,.24);break;
  case'enemy':tone(300,.19,.05,'triangle',0,sfxBus,.52);break;
@@ -798,7 +827,7 @@ function audioBossCue(){
  if(!ac||muted||ac.state!=='running')return;
  const w=WORLD_MUSIC[level]||WORLD_MUSIC[1],t=ac.currentTime+.03;
  // Brass-like warning hits announce the tempo/intensity lift instead of switching abruptly.
- [0,0,7,12].forEach((n,i)=>{const f=midiHz(w.root+12+n);toneAt(f,t+i*.19,.24,.09,'sawtooth',musicBus,0,-.15,2200,.02);toneAt(f*1.5,t+i*.19,.2,.045,'triangle',musicBus,0,.15,2600,.02);kickAt(t+i*.19,.16)});
+ [0,0,7,12].forEach((n,i)=>{const f=midiHz(w.root+12+n);toneAt(f,t+i*.19,.24,.09,'sawtooth',duckBus,0,-.15,2200,.02);toneAt(f*1.5,t+i*.19,.2,.045,'triangle',duckBus,0,.15,2600,.02);kickAt(t+i*.19,.16)});
 }
 function audioWin(ok){
  if(!ac||muted||ac.state!=='running')return;
@@ -825,31 +854,40 @@ function scheduleMusicStep(step,t,isBoss){
  const chordRoot=w.root+chord[0],third=chord[1],intensity=musicIntensity;
  const stepDur=60/musicTempo/4;
  // Pad: one warm chord per bar, quiet enough to leave room for radio, lasers and explosions.
- if(pos===0){[0,third,7,14].forEach((n,i)=>{const f=midiHz(chordRoot+12+n);
-  toneAt(f,t,stepDur*16.5,.026+intensity*.014,'triangle',musicBus,0,(i-1.5)*.18,w.cutoff,.35);
-  toneAt(f*1.003,t,stepDur*16.5,.012+intensity*.008,'sawtooth',musicBus,0,(1.5-i)*.14,w.cutoff*.72,.45)});}
+ if(pos===0){const ext=[0,third,7,chord[2]??10,chord[3]??14];ext.forEach((n,i)=>{const f=midiHz(chordRoot+12+n),wide=(i-(ext.length-1)/2)*.24;
+  toneAt(f,t,stepDur*16.5,(i<3?.024:.015)+intensity*.011,'triangle',duckBus,0,wide,w.cutoff,.4);
+  toneAt(f*1.004,t,stepDur*16.5,.010+intensity*.007,'sawtooth',duckBus,0,-wide,w.cutoff*.68,.5)});}
  // Bass follows the harmony: root pulse, fifth lift, octave answers as intensity rises.
  if(pos%2===0){const bassNotes=[0,0,7,0,0,0,10,12],n=bassNotes[(pos/2)%8];
-  toneAt(midiHz(chordRoot-12+n),t,stepDur*1.75,.105+intensity*.055,'sawtooth',musicBus,.94,0,720+intensity*650,.008);
-  toneAt(midiHz(chordRoot-24+n),t,stepDur*1.9,.07+intensity*.035,'sine',musicBus,0,0,520,.008);}
+  bassAt(chordRoot-12+n,t,stepDur*1.8,.13+intensity*.07,intensity);}
  // Lead keeps the original motif's contour in bars 1-2, then answers a fourth higher in bars 3-4.
  const motif=[0,null,3,null,7,null,10,7,3,null,5,null,12,null,10,7];
  const answer=[12,null,10,null,8,null,12,15,12,null,10,null,7,null,5,3];
  const rel=(bar<2?motif:answer)[pos];
- if(rel!==null&&intensity>.22){const f=midiHz(w.root+12+rel+(bar===3?0:0));
-  toneAt(f,t,stepDur*1.85,.055+intensity*.045,w.lead,musicBus,0,-.08,w.cutoff,.014);
-  toneAt(f*2.005,t,stepDur*1.35,.018+intensity*.016,'triangle',musicBus,0,.12,w.cutoff+900,.01);}
+ if(rel!==null&&intensity>.22){const f=midiHz(w.root+12+rel),phraseStart=(pos===0||pos===8);
+  toneAt(f,t,stepDur*1.95,.055+intensity*.045,w.lead,duckBus,0,-.08,w.cutoff+500,.014,.006,phraseStart?.94:0);
+  toneAt(f*2.005,t,stepDur*1.35,.016+intensity*.015,'triangle',duckBus,0,.14,w.cutoff+1300,.01,.004,0);}
  // Chord-tone arpeggio: the main adaptive layer, brighter on ice worlds, restrained on the Moon.
- if(intensity>.42&&pos%2===1){const arpNotes=[0,third,7,12,7,third,14,12],n=arpNotes[Math.floor(pos/2)%8];
-  toneAt(midiHz(chordRoot+24+n),t,stepDur*.92,.014+intensity*.026*w.arp,'triangle',musicBus,0,pos%4===1?.32:-.32,w.cutoff+1400,.006);}
- if(isBoss&&pos%4===2)toneAt(midiHz(chordRoot+19),t,stepDur*1.4,.035,'square',musicBus,.97,.2,2400,.01);
+ if(intensity>.42){const arpNotes=[0,third,7,chord[2]??10,12,7,chord[3]??14,12],n=arpNotes[pos%8];
+  if(pos%2===1)toneAt(midiHz(chordRoot+24+n),t,stepDur*.92,.014+intensity*.026*w.arp,'triangle',duckBus,0,pos%4===1?.36:-.36,w.cutoff+1600,.006);
+  if(intensity>.6&&pos%2===0)toneAt(midiHz(chordRoot+24+n),t,stepDur*.7,.007+intensity*.013*w.arp,'square',duckBus,0,pos%4===0?-.42:.42,w.cutoff+1900,.004);}
+ if(isBoss&&pos%4===2)toneAt(midiHz(chordRoot+19),t,stepDur*1.4,.035,'square',duckBus,.97,.2,2600,.01,.005,0);
+ // Plucked chord stabs on the backbeat at high intensity: modern pop punctuation.
+ if(intensity>.62&&(pos===4||pos===12)){[0,third,7].forEach((n,i)=>toneAt(midiHz(chordRoot+12+n),t,stepDur*1.1,.02,'triangle',duckBus,0,(i-1)*.3,w.cutoff+900,.004))}
+ // Risers into each phrase end, impact drop on boss phrase starts.
+ if(bar===3&&pos===12)riserAt(t,stepDur*4,isBoss?.075:.045);
+ if(isBoss&&bar===0&&pos===0)impactAt(t,.24);
+ if(!isBoss&&intensity>.78&&bar===0&&pos===0)impactAt(t,.13);
  // Drums: four-on-the-floor kick, backbeat snare, hats that open up with intensity.
- if(pos%4===0)kickAt(t,.15+intensity*.075);
+ if(pos%4===0)kickAt(t,.16+intensity*.08);
+ if(intensity>.55&&pos===10)kickAt(t,.09+intensity*.04); // syncopated breakbeat kick
  if(isBoss&&(pos===14||pos===15))kickAt(t,.11);
- if(pos===4||pos===12)snareAt(t,.07+intensity*.055);
+ if(pos===4||pos===12)snareAt(t,.075+intensity*.055);
+ if(intensity>.58&&(pos===7||pos===15))snareAt(t,.028); // ghost notes
  if(intensity>.34&&pos%2===0)hatAt(t,.018+intensity*.026,pos===14);
- if(intensity>.68&&pos%2===1)hatAt(t,.012+intensity*.018,false);
- if(pos===15&&(bar===3||isBoss))snareAt(t,.055); // small fill into the next phrase
+ if(intensity>.62&&pos%2===1)hatAt(t,.011+intensity*.017,false);
+ if(intensity>.7&&(pos===14||pos===15)){hatAt(t+stepDur*.5,.02,false,.3);hatAt(t+stepDur*.75,.014,false,-.3)} // dosed trap roll
+ if(pos===15&&(bar===3||isBoss)){snareAt(t,.05);snareAt(t+stepDur*.5,.065)} // fill into the next phrase
 }
 function audioStep(dt,isBoss,boosted){
  if(!ac||muted||ac.state!=='running'||state!=='playing')return;
@@ -860,7 +898,7 @@ function audioStep(dt,isBoss,boosted){
  const targetTempo=w.bpm+musicIntensity*7+(isBoss?13:0)+(boosted?3:0);
  musicTempo+=(targetTempo-musicTempo)*Math.min(1,dt*.8);
  if(musicFilter)musicFilter.frequency.setTargetAtTime(w.cutoff*(0.82+musicIntensity*.38),ac.currentTime,.18);
- if(musicBus)musicBus.gain.setTargetAtTime(.58+musicIntensity*.1,ac.currentTime,.16);
+ if(musicBus)musicBus.gain.setTargetAtTime(.58+musicIntensity*.1,ac.currentTime,.16);if(echoDelay)echoDelay.delayTime.setTargetAtTime(60/musicTempo*.75,ac.currentTime,.2);
  if(isBoss&&!musicBossSeen)musicBossSeen=true;
  // Lookahead scheduling on the audio clock: no frame-rate jitter, no catch-up burst after pause.
  const now=ac.currentTime;

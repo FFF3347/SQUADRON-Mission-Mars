@@ -1,5 +1,12 @@
 # LOWLIGHT — SQUADRON: Mission Mars
 
+## Version 2.8 — musique modernisée
+
+- Production moderne, identité héroïque escadron conservée : sidechain léger sous le kick, basse synthé punchy avec sub et filtre d'attaque, drums trap et breakbeat dosés (rolls de charley, ghost notes, kick syncopé), arpèges synthwave en doubles-croches à haute intensité.
+- Pads larges enrichis en 7e et 9e, réverbération générée en code, écho pointé synchronisé au tempo, lead expressif avec vibrato et glissando en début de phrase, accords plaqués en contretemps.
+- Montées (risers) en fin de phrase, impacts et drops au début des phrases boss, couches dynamiques selon l'intensité, limiteur renforcé pour iPhone. Aucun asset externe, bouton TEST / SON et touche M conservés.
+- Marqueur **V2.8** visible au menu et dans le HUD, validation iPhone avant merge.
+
 ## Version 2.7 — finition production console
 
 - Logo studio fictif original **LOWLIGHT WORKS**, letterbox cinématique, titres de chapitre, transitions en fondu, portraits radio colorés pour NOVA, ORION et VEGA, bips radio synthétisés, traînées de réacteur, lens flare discret et vibrations haptiques si l'appareil les propose.
