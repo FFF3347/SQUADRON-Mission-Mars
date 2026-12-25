@@ -1,5 +1,22 @@
 # LOWLIGHT — SQUADRON: Mission Mars
 
+Shoot'em up spatial 3D arcade autonome, en un seul `index.html` WebGL, sans asset externe : six mondes, une ceinture d'astéroïdes, une station orbitale, un méga-boss final et un escadron ami, **NOVA, ORION et VEGA**.
+
+- **Version stable : V2.9**, mergée dans `main` après validation iPhone de Fred.
+- **En cours : V3.0 — ailiers qui tirent**, sur branche dédiée et PR brouillon, validation iPhone avant merge. Ne pas confondre la version de test V3.0 avec la version stable V2.9.
+- **Jouer / tester :** ouvrir `index.html` dans un navigateur récent avec WebGL. Le lien de test iPhone de la branche en cours est épinglé sur le SHA exact dans la PR ; fermer l'ancien onglet avant de tester pour éviter le cache.
+- **GitHub Pages :** activé côté réglages, mais l'adresse `https://fff3347.github.io/SQUADRON-Mission-Mars/` répondait encore **404** au dernier contrôle du 25 décembre 2026, build coincé côté GitHub malgré un `index.html` racine correct. Tant que Pages ne répond pas, le lien épinglé de la PR reste la voie de test, et le lien SQUADRON du portail GAME-DOCK reste mort. C'est un réglage / état GitHub, pas un défaut du dépôt.
+
+## Version 3.0 — ailiers qui tirent, escadron pendant les boss (en cours, PR brouillon)
+
+- **NOVA, ORION et VEGA combattent vraiment :** ils restent en couverture rapprochée pendant toute la mission au lieu de se disperser, choisissent des cibles scriptées et proches, tourelles et chasseurs d'abord, et tirent des traçantes distinctes, cyan, vertes et orange.
+- **Équilibrage anti-vol de partie :** un tir d'ailier toutes les ~0,7 s par vaisseau, dégâts réduits, score réduit à 35 % sur leurs destructions, aucun multiplicateur de combo gagné par eux et aucun power-up généré par leurs kills. Le joueur reste l'arme principale.
+- **Escadron pendant les boss et le méga-boss :** formation de tir élargie, modules destructibles répartis entre les ailiers, puis point faible, appels radio dédiés, esquives latérales face aux tirs entrants, aucune collision avec le joueur.
+- **Perte d'ailier scénarisée, légère :** en phase 2 d'un boss classique, un ailier décroche en fumant environ 11 s puis revient en formation ; en phase 3 du méga-boss, VEGA décroche jusqu'à la victoire. Aucune perte en mode enfant, retour de tout l'escadron en formation de victoire.
+- **HUD escadron :** pastilles NOVA / ORION / VEGA en bas à gauche, ailier décroché barré et grisé.
+- Marqueur **V3.0** visible au menu et dans le HUD, validation iPhone avant merge.
+
+
 ## Version 2.9 — ponts ancrés, textures suivant la structure, musique actuelle
 
 - **Ponts et arches ancrés :** piliers enterrés sous le terrain échantillonné autour de leur emprise, semelles enterrées, poutre qui monte avec les parois du canyon et arche supprimée quand les parois sont trop hautes. L'arche sans piliers de l'avant-poste a disparu. Aiguilles rocheuses, antennes, plateformes, épaves et cristaux sont aussi posés sur le terrain échantillonné.
@@ -74,7 +91,7 @@ Ouvrir `index.html` dans un navigateur récent avec WebGL activé. Aucun serveur
 | M | Son |
 | Échap | Menu |
 
-Le prototype comporte un mode enfant, des ennemis, des tirs, un boss et une musique générative.
+Campagne : Mars, Europa, Lune, Titan, Io, Encelade, niveau spatial ceinture d'astéroïdes puis station orbitale, et méga-boss final LE DÉVOREUR D'ORBITE. Boss distincts par monde avec phases et point faible, power-ups, multiplicateur de score, mode enfant invulnérable, mode Arcade score ×2, sauvegarde locale de progression, galerie des boss et musique générative moderne synthétisée en WebAudio, sans asset externe. Sur iPhone, pilotage et tir à deux pouces, qualité graphique adaptative selon le FPS.
 
 ## Mise à jour 1.1 — terrain et rendu
 
@@ -130,7 +147,7 @@ Le profil du canyon varie progressivement entre les zones. Les éléments de dé
 - Le jeu tient dans un unique fichier `index.html`.
 - La syntaxe JavaScript a été vérifiée.
 - Les tests de rendu et de gameplay dans un navigateur n'ont pas pu être menés à leur terme dans l'environnement de test ; la jouabilité réelle doit être validée.
-- Dépôt actuellement privé ; GitHub Pages peut nécessiter une modification de visibilité selon l'abonnement GitHub.
+- Dépôt public. Description, sujets et page GitHub : voir les réglages du dépôt, hors contenu versionné. GitHub Pages activé mais encore en 404 au dernier contrôle, voir en tête de ce README.
 
 ## Attribution
 
@@ -140,6 +157,6 @@ Projet inspiré de l'univers de **[LOWLIGHT par Kevin Ngo](https://github.com/ke
 
 # English
 
-**LOWLIGHT — SQUADRON: Mission Mars** is a self-contained 3D arcade space shooter prototype. Open `index.html` in a modern WebGL-enabled browser. Arrow keys/WASD steer; Space shoots; Shift boosts; P pauses; M mutes; Escape returns to the menu.
+**LOWLIGHT — SQUADRON: Mission Mars** is a self-contained 3D arcade space shooter. Stable V2.9 on `main`; V3.0 wingmen-fire branch in draft PR, iPhone validation before merge. Open `index.html` in a modern WebGL-enabled browser. Arrow keys/WASD steer; Space shoots; Shift boosts; P pauses; M mutes; Escape returns to the menu. GitHub Pages was still returning 404 at last check despite being enabled, so use the PR's pinned test link.
 
 This is an independent fan-made derivative concept acknowledging Kevin Ngo's MIT-licensed LOWLIGHT project. Visual, audio, and gameplay testing is still required.
