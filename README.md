@@ -1,5 +1,11 @@
 # LOWLIGHT — SQUADRON: Mission Mars
 
+## Version 2.0 — lots 0+1 : debug visuel et consistance
+
+- **Lot 0, debug visuel :** caméra clampée au couloir du canyon, plus aucune géométrie dessinée derrière le joueur (z > 8), plan proche relevé, LOD sans saut, tourelles posées au sol, victoire 360° recentrée avec fondu du terrain et easing.
+- **Lot 1, consistance :** missions de 2 min 30 avant boss, spawn scénarisé en formations et vagues (lignes, V, colonnes, croix, tourelles, champs d'astéroïdes/cristaux, convois), mini-événements par zone, power-ups réparation / tir triple / boost, multiplicateur de score ×1 à ×5, difficulté graduée par monde. Le boost accélère le défilement sans raccourcir le minuteur de mission. Mode enfant conservé.
+- Marqueur **V2.0** visible au menu et dans le HUD.
+
 ## Version 1.7 — boost hyperespace
 
 - **Accélération du gameplay :** le boost multiplie la vitesse de simulation par 2,25 (défilement, ennemis, tirs, boss et animations).
