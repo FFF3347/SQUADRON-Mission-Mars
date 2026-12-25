@@ -4,6 +4,7 @@
 
 - **Lot 0, debug visuel :** caméra clampée au couloir du canyon, plus aucune géométrie dessinée derrière le joueur (z > 8), plan proche relevé, LOD sans saut, tourelles posées au sol, victoire 360° recentrée avec fondu du terrain et easing.
 - **Lot 1, consistance :** missions de 2 min 30 avant boss, spawn scénarisé en formations et vagues (lignes, V, colonnes, croix, tourelles, champs d'astéroïdes/cristaux, convois), mini-événements par zone, power-ups réparation / tir triple / boost, multiplicateur de score ×1 à ×5, difficulté graduée par monde. Le boost accélère le défilement sans raccourcir le minuteur de mission. Mode enfant conservé.
+- **Escadron ami (inspiration Star Fox) :** NOVA, ORION et VEGA décollent en formation au début de chaque mission, appels radio courts, dispersion après environ 11 s, retour en formation de victoire pendant la rotation 360°. Vaisseaux non hostiles, aucun tir possible sur eux, couleurs distinctes.
 - Marqueur **V2.0** visible au menu et dans le HUD.
 
 ## Version 1.7 — boost hyperespace
