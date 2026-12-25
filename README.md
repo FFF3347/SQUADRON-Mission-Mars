@@ -1,5 +1,12 @@
 # LOWLIGHT — SQUADRON: Mission Mars
 
+## Version 2.7 — finition production console
+
+- Logo studio fictif original **LOWLIGHT WORKS**, letterbox cinématique, titres de chapitre, transitions en fondu, portraits radio colorés pour NOVA, ORION et VEGA, bips radio synthétisés, traînées de réacteur, lens flare discret et vibrations haptiques si l'appareil les propose.
+- Sauvegarde locale de la progression, reprise de campagne, médailles et rangs S/A/B/C, écran de résultats, galerie des boss vaincus, mode Arcade score ×2, tutoriel intégré et options qualité/accessibilité persistantes.
+- Aucune marque, aucun logo et aucun asset PlayStation ou Star Fox copiés : identité, noms et visuels originaux, tout généré en code.
+- Marqueur **V2.7** visible au menu et dans le HUD.
+
 ## Version 2.6 — accueil, boss variés, niveau spatial et méga-boss
 
 - **Accueil élaboré :** titre animé, planète, étoiles, escadron en formation, briefing Mars, présentation de NOVA, ORION et VEGA, menu Jouer / Reprise rapide / Carte galactique / Mode enfant / Son / Crédits. Introduction scénarisée d'environ 12 secondes, appels radio, passage en un tap, animations réduites si le système le demande.
