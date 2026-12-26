@@ -3,9 +3,16 @@
 Shoot'em up spatial 3D arcade autonome, en un seul `index.html` WebGL, sans asset externe : six mondes, une ceinture d'astéroïdes, une station orbitale, un méga-boss final et un escadron ami, **NOVA, ORION et VEGA**.
 
 - **Version stable : V2.9**, mergée dans `main` après validation iPhone de Fred.
-- **En cours : V3.5 — clipping réduit et tourelles destructibles, empilée sur V3.4 orbite 360° validée et V3.3 identité des mondes**, sur branches dédiées et PR brouillon, validation iPhone avant merge.
+- **En cours : V3.6 — explosions et traînées de missiles lisibles, partie du `main` à jour après fusion de V3.3, V3.4 et V3.5**, sur branche dédiée et PR brouillon, validation iPhone avant merge.
 - **Jouer / tester :** ouvrir `index.html` dans un navigateur récent avec WebGL. Le lien de test iPhone de la branche en cours est épinglé sur le SHA exact dans la PR ; fermer l'ancien onglet avant de tester pour éviter le cache.
 - **GitHub Pages :** activé côté réglages, mais l'adresse `https://fff3347.github.io/SQUADRON-Mission-Mars/` répondait encore **404** au dernier contrôle du 25 décembre 2026, build coincé côté GitHub malgré un `index.html` racine correct. Tant que Pages ne répond pas, le lien épinglé de la PR reste la voie de test, et le lien SQUADRON du portail GAME-DOCK reste mort. C'est un réglage / état GitHub, pas un défaut du dépôt.
+
+## Version 3.6 — explosions lisibles, traînées de missiles (en cours, PR brouillon depuis main)
+
+- **Retour visuel de destruction enfin lisible, style 32 bits léger :** chaque explosion combine un flash blanc-orange bref, des étincelles émissives qui refroidissent au rouge sombre, des éclats métalliques qui culbutent sous gravité, une fumée courte qui monte, grossit et se fond dans le brouillard du monde, et — pour les vraies destructions (ennemis, tourelles, modules et boss) — un anneau de choc face caméra qui s'étend en s'affinant. Le boss et le méga-boss ont une explosion renforcée multi-flash qui survit dans l'orbite de victoire au lieu d'être effacée au passage en victoire.
+- **Traînées de missiles :** les missiles à tête chercheuse des boss laissent une traînée alternée flamme/fumée émise à cadence fixe derrière le missile, avec ailettes rouges et nez lumineux pour les repérer plus tôt.
+- **Système maison plutôt que three.quarks** (idée du vivier sources, licence MIT) : coût GPU iPhone non mesuré et rendu WebGL maison en une passe sans alpha ; le système procédural original est plafonné (320 particules, 10 anneaux, fumée/traînées anciennes abandonnées en premier, octaèdres plats de 8 triangles) pour ne pas inonder une frame lors de la mort d'un boss. Aucun asset externe copié.
+- Marqueur **V3.6 · EXPLOSIONS** visible au menu et dans le HUD, validation iPhone avant merge.
 
 ## Version 3.5 — clipping réduit, tourelles destructibles (en cours, PR brouillon empilée sur V3.4)
 
