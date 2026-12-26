@@ -3,9 +3,15 @@
 Shoot'em up spatial 3D arcade autonome, en un seul `index.html` WebGL, sans asset externe : six mondes, une ceinture d'astéroïdes, une station orbitale, un méga-boss final et un escadron ami, **NOVA, ORION et VEGA**.
 
 - **Version stable : V2.9**, mergée dans `main` après validation iPhone de Fred.
-- **En cours : V3.6 — explosions et traînées de missiles lisibles, partie du `main` à jour après fusion de V3.3, V3.4 et V3.5**, sur branche dédiée et PR brouillon, validation iPhone avant merge.
+- **En cours : V3.7 — déplacement latéral +50 % et vertical +30 %, empilée sur la V3.6 explosions (PR brouillon n°13)**, sur branche dédiée et PR brouillon, validation iPhone avant merge. Fusion seulement après la V3.6.
 - **Jouer / tester :** ouvrir `index.html` dans un navigateur récent avec WebGL. Le lien de test iPhone de la branche en cours est épinglé sur le SHA exact dans la PR ; fermer l'ancien onglet avant de tester pour éviter le cache.
 - **GitHub Pages :** activé côté réglages, mais l'adresse `https://fff3347.github.io/SQUADRON-Mission-Mars/` répondait encore **404** au dernier contrôle du 25 décembre 2026, build coincé côté GitHub malgré un `index.html` racine correct. Tant que Pages ne répond pas, le lien épinglé de la PR reste la voie de test, et le lien SQUADRON du portail GAME-DOCK reste mort. C'est un réglage / état GitHub, pas un défaut du dépôt.
+
+## Version 3.7 — déplacement plus vif (en cours, PR brouillon empilée sur V3.6)
+
+- **Vitesse latérale +50 % et verticale +30 %** à la demande de Fred, sur tous les niveaux : coefficients d'accélération latérale 16 → 24 (niveaux planétaires) et 13 → 19,5 (niveau spatial), verticale 13 → 16,9 et 11 → 14,3. L'amortissement est inchangé, donc la vitesse de croisière latérale/verticale et la réactivité augmentent exactement dans ces proportions, sans changer le temps de réponse du manche.
+- Bornes du couloir, inclinaisons (roll/pitch/yaw), explosions V3.6, clipping/tourelles V3.5, orbite V3.4 et identité des mondes V3.3 inchangés.
+- Marqueur **V3.7 · VITESSE +50/+30** visible au menu et dans le HUD, validation iPhone avant merge. Fusion seulement après la V3.6 (PR n°13).
 
 ## Version 3.6 — explosions lisibles, traînées de missiles (en cours, PR brouillon depuis main)
 
