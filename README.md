@@ -3,9 +3,15 @@
 Shoot'em up spatial 3D arcade autonome, en un seul `index.html` WebGL, sans asset externe : six mondes, une ceinture d'astéroïdes, une station orbitale, un méga-boss final et un escadron ami, **NOVA, ORION et VEGA**.
 
 - **Version stable : V2.9**, mergée dans `main` après validation iPhone de Fred.
-- **En cours : V3.3 — ailiers qui tirent, transition espace adoucie, bandeau son retiré, sol prolongé jusqu'à la caméra, intro cinématique modernisée**, sur branche dédiée et PR brouillon, validation iPhone avant merge. Ne pas confondre la version de test V3.3 avec la version stable V2.9.
+- **En cours : V3.4 — orbite de victoire 360° corrigée (plus de mur dans le dos à l'arrivée), empilée sur V3.3 identité des mondes**, sur branches dédiées et PR brouillon, validation iPhone avant merge.
 - **Jouer / tester :** ouvrir `index.html` dans un navigateur récent avec WebGL. Le lien de test iPhone de la branche en cours est épinglé sur le SHA exact dans la PR ; fermer l'ancien onglet avant de tester pour éviter le cache.
 - **GitHub Pages :** activé côté réglages, mais l'adresse `https://fff3347.github.io/SQUADRON-Mission-Mars/` répondait encore **404** au dernier contrôle du 25 décembre 2026, build coincé côté GitHub malgré un `index.html` racine correct. Tant que Pages ne répond pas, le lien épinglé de la PR reste la voie de test, et le lien SQUADRON du portail GAME-DOCK reste mort. C'est un réglage / état GitHub, pas un défaut du dépôt.
+
+## Version 3.4 — orbite de victoire 360° sans mur (en cours, PR brouillon empilée sur V3.3)
+
+- **Cause corrigée :** l'orbite de fin de mission (rayon 11) traversait les parois du canyon/tranchée et le terrain derrière l'escadron était absent, d'où un mur dans le dos à l'arrivée.
+- **Correctif :** rayon resserré dans le couloir de vol (9 → 8,6) avec élévation progressive, parois proches retirées pendant l'orbite (sol et horizon lointain conservés), sol prolongé derrière l'escadron, triangles derrière la caméra virtuelle éliminés, formation de victoire resserrée dans le plan du joueur.
+- Marqueur **V3.4 · ORBITE 360 CORRIGÉE** visible au menu et dans le HUD, validation iPhone avant merge. Fusion seulement après V3.3.
 
 ## Version 3.0 — ailiers qui tirent, escadron pendant les boss (en cours, PR brouillon)
 
