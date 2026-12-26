@@ -3,9 +3,15 @@
 Shoot'em up spatial 3D arcade autonome, en un seul `index.html` WebGL, sans asset externe : six mondes, une ceinture d'astéroïdes, une station orbitale, un méga-boss final et un escadron ami, **NOVA, ORION et VEGA**.
 
 - **Version stable : V2.9**, mergée dans `main` après validation iPhone de Fred.
-- **En cours : V3.4 — orbite de victoire 360° corrigée (plus de mur dans le dos à l'arrivée), empilée sur V3.3 identité des mondes**, sur branches dédiées et PR brouillon, validation iPhone avant merge.
+- **En cours : V3.5 — clipping réduit et tourelles destructibles, empilée sur V3.4 orbite 360° validée et V3.3 identité des mondes**, sur branches dédiées et PR brouillon, validation iPhone avant merge.
 - **Jouer / tester :** ouvrir `index.html` dans un navigateur récent avec WebGL. Le lien de test iPhone de la branche en cours est épinglé sur le SHA exact dans la PR ; fermer l'ancien onglet avant de tester pour éviter le cache.
 - **GitHub Pages :** activé côté réglages, mais l'adresse `https://fff3347.github.io/SQUADRON-Mission-Mars/` répondait encore **404** au dernier contrôle du 25 décembre 2026, build coincé côté GitHub malgré un `index.html` racine correct. Tant que Pages ne répond pas, le lien épinglé de la PR reste la voie de test, et le lien SQUADRON du portail GAME-DOCK reste mort. C'est un réglage / état GitHub, pas un défaut du dépôt.
+
+## Version 3.5 — clipping réduit, tourelles destructibles (en cours, PR brouillon empilée sur V3.4)
+
+- **Tourelles enfin destructibles par le joueur :** au sol, leur centre était à y=-3,15 avec un haut de hitbox à y=-2,03, alors que le tir le plus bas du joueur vole à y=-1,47 — intouchables, seuls les ailiers pouvaient les endommager. Elles sont maintenant montées sur un piédestal enterré, tête dans la ligne de tir (centre y=-1,95), hitbox verticale élargie, collision des tirs balayée (plus de traversée entre deux images à bas FPS), flash d'impact, fumée et tête noircie quand elles sont endommagées, explosion renforcée à la destruction. Les modules-tourelles des boss laissent une souche calcinée au lieu de disparaître dans la coque.
+- **Clipping réduit :** plage de profondeur resserrée (near 1,35 / far 260 au lieu de 1,5 / ~2400, la scène ne dépasse pas ~237 unités) pour supprimer le z-fighting des surfaces proches ; fondu brouillard de la tuile de terrain de premier plan qui disparaissait d'un coup en traversant la caméra ; tablier de sol abaissé de 5 cm sous la surface des tuiles (plus de bande coplanaire scintillante en bas d'écran) ; ennemis, tirs ennemis et power-ups retirés juste derrière le joueur au lieu d'être tranchés par le plan caméra ; soulèvement doux du joueur et des ailiers au-dessus du terrain échantillonné pour ne plus traverser les parois du canyon en vol bas latéral.
+- Marqueur **V3.5 · CLIPPING RÉDUIT · TOURELLES DESTRUCTIBLES** visible au menu et dans le HUD, validation iPhone avant merge. Fusion seulement après V3.3 puis V3.4.
 
 ## Version 3.4 — orbite de victoire 360° sans mur (en cours, PR brouillon empilée sur V3.3)
 
