@@ -2,50 +2,59 @@
 
 Shoot'em up spatial 3D arcade autonome, en un seul `index.html` WebGL, sans asset externe : six mondes, une ceinture d'astéroïdes, une station orbitale, un méga-boss final et un escadron ami, **NOVA, ORION et VEGA**.
 
-- **Version stable : V3.8**, mergée dans `main` le 26 décembre 2026 après validation iPhone de Fred (👍 sur le test V3.8, puis « Met à jour toutes les docs, et Merge »).
-- **Modifications du 26 décembre au soir, mergées dans cet ordre :** PR n°13 **V3.6 explosions lisibles et traînées de missiles**, puis PR n°14 **V3.7 déplacement latéral +50 % / vertical +30 %**, puis PR n°15 **V3.8 déplacement latéral encore +25 % / vertical +10 %** (documentation mise à jour dans la PR n°15). Cumul depuis la V3.6 : latéral ×1,875, vertical ×1,43.
-- **Jouer / tester :** ouvrir `index.html` dans un navigateur récent avec WebGL, ou l'adresse GitHub Pages ci-dessous. Fermer l'ancien onglet avant de tester pour éviter le cache, et vérifier le marqueur **V3.8 · VITESSE ENCORE +25/+10** au menu et dans le HUD.
-- **GitHub Pages :** en ligne à l'adresse `https://fff3347.github.io/SQUADRON-Mission-Mars/` (contrôle du 26 décembre 2026 : la page répond, un ancien marqueur peut encore apparaître tant que le déploiement / le cache n'a pas rattrapé `main` ; le marqueur servi doit devenir **V3.8 · VITESSE ENCORE +25/+10**).
+- **Version stable : V2.9**, mergée dans `main` après validation iPhone de Fred.
+- **En cours : V3.9 — rôles d'escadron et surfaces des mondes par seed**, sur branche dédiée et PR brouillon depuis main V3.8, validation iPhone avant merge.
+- **Jouer / tester :** ouvrir `index.html` dans un navigateur récent avec WebGL. Le lien de test iPhone de la branche en cours est épinglé sur le SHA exact dans la PR ; fermer l'ancien onglet avant de tester pour éviter le cache.
+- **GitHub Pages :** activé côté réglages, mais l'adresse `https://fff3347.github.io/SQUADRON-Mission-Mars/` répondait encore **404** au dernier contrôle du 25 décembre 2026, build coincé côté GitHub malgré un `index.html` racine correct. Tant que Pages ne répond pas, le lien épinglé de la PR reste la voie de test, et le lien SQUADRON du portail GAME-DOCK reste mort. C'est un réglage / état GitHub, pas un défaut du dépôt.
 
-## Version 3.8 — déplacement encore plus vif (mergée dans `main`, PR n°15)
+## Version 3.9 — rôles escadron + mondes seed (en cours, PR brouillon)
+
+- **NOVA · PORTEUR** : nacelle cargo visible sous le vaisseau, largue un power-up devant le joueur toutes les ~18 s (réparation si bouclier faible, sinon boost/tir triple en alternance), annonce radio.
+- **ORION · SOUTIEN** : feu de suppression plus rapide, priorité tourelles et renforts, marqueur vert au-dessus de sa cible.
+- **VEGA · RÉPARATEUR** : se rapproche quand le bouclier passe sous 70 %, faisceau de réparation vert, +2,2 bouclier/s, annonce radio. Rôles affichés au menu et dans les pastilles HUD.
+- **Surfaces des mondes par seed** (idée MapSynth du vivier, recréée) : un preset + une seed par monde, couleurs des tuiles de terrain variées de façon déterministe — strates de rouille Mars, failles Europa, régolithe Lune, dunes Titan, soufre Io, glace Encelade, roche Orbite. Zéro mémoire texture en plus, identité des mondes conservée.
+- **Feux d'artifice de victoire** (idée Amsterdam du vivier) pendant l'orbite 360°, désactivés si « Réduire les flashs ».
+- Vitesses V3.8, explosions V3.6, tourelles destructibles, clipping réduit, musique par monde et contrôles deux pouces inchangés. Badge **V3.9 · RÔLES ESCADRON + MONDES SEED** au menu, validation iPhone avant merge.
+
+## Version 3.8 — déplacement encore plus vif (fusionnée)
 
 - **Vitesse latérale encore +25 % et verticale +10 % depuis la V3.7** à la demande de Fred, sur tous les niveaux : coefficients d'accélération latérale 24 → 30 (niveaux planétaires) et 19,5 → 24,375 (niveau spatial), verticale 16,9 → 18,59 et 14,3 → 15,73. L'amortissement est inchangé, donc la vitesse de croisière latérale/verticale et la réactivité augmentent exactement dans ces proportions depuis la V3.7, sans changer le temps de réponse du manche.
 - Bornes du couloir, inclinaisons (roll/pitch/yaw), explosions V3.6, clipping/tourelles V3.5, orbite V3.4 et identité des mondes V3.3 inchangés.
-- Marqueur **V3.8 · VITESSE ENCORE +25/+10** visible au menu et dans le HUD. Validée sur iPhone par Fred le 26 décembre 2026, mergée dans `main` après la V3.6 (PR n°13) puis la V3.7 (PR n°14) ; documentation mise à jour dans cette même PR n°15.
+- Marqueur **V3.8 · VITESSE ENCORE +25/+10** visible au menu et dans le HUD, validation iPhone avant merge. Fusion seulement après V3.6 (PR n°13) puis V3.7 (PR n°14).
 
-## Version 3.7 — déplacement plus vif (mergée dans `main`, PR n°14)
+## Version 3.7 — déplacement plus vif (en cours, PR brouillon empilée sur V3.6)
 
 - **Vitesse latérale +50 % et verticale +30 %** à la demande de Fred, sur tous les niveaux : coefficients d'accélération latérale 16 → 24 (niveaux planétaires) et 13 → 19,5 (niveau spatial), verticale 13 → 16,9 et 11 → 14,3. L'amortissement est inchangé, donc la vitesse de croisière latérale/verticale et la réactivité augmentent exactement dans ces proportions, sans changer le temps de réponse du manche.
 - Bornes du couloir, inclinaisons (roll/pitch/yaw), explosions V3.6, clipping/tourelles V3.5, orbite V3.4 et identité des mondes V3.3 inchangés.
-- Marqueur **V3.7 · VITESSE +50/+30** visible au menu et dans le HUD à cette étape. Mergée dans `main` le 26 décembre 2026, après la V3.6 (PR n°13) et avant la V3.8 (PR n°15).
+- Marqueur **V3.7 · VITESSE +50/+30** visible au menu et dans le HUD, validation iPhone avant merge. Fusion seulement après la V3.6 (PR n°13).
 
-## Version 3.6 — explosions lisibles, traînées de missiles (mergée dans `main`, PR n°13)
+## Version 3.6 — explosions lisibles, traînées de missiles (en cours, PR brouillon depuis main)
 
 - **Retour visuel de destruction enfin lisible, style 32 bits léger :** chaque explosion combine un flash blanc-orange bref, des étincelles émissives qui refroidissent au rouge sombre, des éclats métalliques qui culbutent sous gravité, une fumée courte qui monte, grossit et se fond dans le brouillard du monde, et — pour les vraies destructions (ennemis, tourelles, modules et boss) — un anneau de choc face caméra qui s'étend en s'affinant. Le boss et le méga-boss ont une explosion renforcée multi-flash qui survit dans l'orbite de victoire au lieu d'être effacée au passage en victoire.
 - **Traînées de missiles :** les missiles à tête chercheuse des boss laissent une traînée alternée flamme/fumée émise à cadence fixe derrière le missile, avec ailettes rouges et nez lumineux pour les repérer plus tôt.
 - **Système maison plutôt que three.quarks** (idée du vivier sources, licence MIT) : coût GPU iPhone non mesuré et rendu WebGL maison en une passe sans alpha ; le système procédural original est plafonné (320 particules, 10 anneaux, fumée/traînées anciennes abandonnées en premier, octaèdres plats de 8 triangles) pour ne pas inonder une frame lors de la mort d'un boss. Aucun asset externe copié.
-- Marqueur **V3.6 · EXPLOSIONS** visible au menu et dans le HUD à cette étape. Mergée dans `main` le 26 décembre 2026 (PR n°13), avant la V3.7 (PR n°14) puis la V3.8 (PR n°15).
+- Marqueur **V3.6 · EXPLOSIONS** visible au menu et dans le HUD, validation iPhone avant merge.
 
-## Version 3.5 — clipping réduit, tourelles destructibles (mergée dans `main`, PR n°12)
+## Version 3.5 — clipping réduit, tourelles destructibles (en cours, PR brouillon empilée sur V3.4)
 
 - **Tourelles enfin destructibles par le joueur :** au sol, leur centre était à y=-3,15 avec un haut de hitbox à y=-2,03, alors que le tir le plus bas du joueur vole à y=-1,47 — intouchables, seuls les ailiers pouvaient les endommager. Elles sont maintenant montées sur un piédestal enterré, tête dans la ligne de tir (centre y=-1,95), hitbox verticale élargie, collision des tirs balayée (plus de traversée entre deux images à bas FPS), flash d'impact, fumée et tête noircie quand elles sont endommagées, explosion renforcée à la destruction. Les modules-tourelles des boss laissent une souche calcinée au lieu de disparaître dans la coque.
 - **Clipping réduit :** plage de profondeur resserrée (near 1,35 / far 260 au lieu de 1,5 / ~2400, la scène ne dépasse pas ~237 unités) pour supprimer le z-fighting des surfaces proches ; fondu brouillard de la tuile de terrain de premier plan qui disparaissait d'un coup en traversant la caméra ; tablier de sol abaissé de 5 cm sous la surface des tuiles (plus de bande coplanaire scintillante en bas d'écran) ; ennemis, tirs ennemis et power-ups retirés juste derrière le joueur au lieu d'être tranchés par le plan caméra ; soulèvement doux du joueur et des ailiers au-dessus du terrain échantillonné pour ne plus traverser les parois du canyon en vol bas latéral.
-- Marqueur **V3.5 · CLIPPING RÉDUIT · TOURELLES DESTRUCTIBLES** visible au menu et dans le HUD à cette étape. Mergée dans `main` après la V3.3 (PR n°10) puis la V3.4 (PR n°11).
+- Marqueur **V3.5 · CLIPPING RÉDUIT · TOURELLES DESTRUCTIBLES** visible au menu et dans le HUD, validation iPhone avant merge. Fusion seulement après V3.3 puis V3.4.
 
-## Version 3.4 — orbite de victoire 360° sans mur (mergée dans `main`, PR n°11)
+## Version 3.4 — orbite de victoire 360° sans mur (en cours, PR brouillon empilée sur V3.3)
 
 - **Cause corrigée :** l'orbite de fin de mission (rayon 11) traversait les parois du canyon/tranchée et le terrain derrière l'escadron était absent, d'où un mur dans le dos à l'arrivée.
 - **Correctif :** rayon resserré dans le couloir de vol (9 → 8,6) avec élévation progressive, parois proches retirées pendant l'orbite (sol et horizon lointain conservés), sol prolongé derrière l'escadron, triangles derrière la caméra virtuelle éliminés, formation de victoire resserrée dans le plan du joueur.
-- Marqueur **V3.4 · ORBITE 360 CORRIGÉE** visible au menu et dans le HUD à cette étape. Mergée dans `main` après la V3.3 (PR n°10).
+- Marqueur **V3.4 · ORBITE 360 CORRIGÉE** visible au menu et dans le HUD, validation iPhone avant merge. Fusion seulement après V3.3.
 
-## Version 3.0 / 3.3 — ailiers qui tirent, escadron pendant les boss, identité des mondes (mergée dans `main`, PR n°10 pour la V3.3)
+## Version 3.0 — ailiers qui tirent, escadron pendant les boss (en cours, PR brouillon)
 
 - **NOVA, ORION et VEGA combattent vraiment :** ils restent en couverture rapprochée pendant toute la mission au lieu de se disperser, choisissent des cibles scriptées et proches, tourelles et chasseurs d'abord, et tirent des traçantes distinctes, cyan, vertes et orange.
 - **Équilibrage anti-vol de partie :** un tir d'ailier toutes les ~0,7 s par vaisseau, dégâts réduits, score réduit à 35 % sur leurs destructions, aucun multiplicateur de combo gagné par eux et aucun power-up généré par leurs kills. Le joueur reste l'arme principale.
 - **Escadron pendant les boss et le méga-boss :** formation de tir élargie, modules destructibles répartis entre les ailiers, puis point faible, appels radio dédiés, esquives latérales face aux tirs entrants, aucune collision avec le joueur.
 - **Perte d'ailier scénarisée, légère :** en phase 2 d'un boss classique, un ailier décroche en fumant environ 11 s puis revient en formation ; en phase 3 du méga-boss, VEGA décroche jusqu'à la victoire. Aucune perte en mode enfant, retour de tout l'escadron en formation de victoire.
 - **HUD escadron :** pastilles NOVA / ORION / VEGA en bas à gauche, ailier décroché barré et grisé.
-- Marqueur **V3.3** visible au menu et dans le HUD à cette étape, mergée dans `main` (PR n°10).
+- Marqueur **V3.3** visible au menu et dans le HUD, validation iPhone avant merge.
 
 
 ## Version 2.9 — ponts ancrés, textures suivant la structure, musique actuelle
@@ -53,14 +62,14 @@ Shoot'em up spatial 3D arcade autonome, en un seul `index.html` WebGL, sans asse
 - **Ponts et arches ancrés :** piliers enterrés sous le terrain échantillonné autour de leur emprise, semelles enterrées, poutre qui monte avec les parois du canyon et arche supprimée quand les parois sont trop hautes. L'arche sans piliers de l'avant-poste a disparu. Aiguilles rocheuses, antennes, plateformes, épaves et cristaux sont aussi posés sur le terrain échantillonné.
 - **Textures suivant la structure 3D :** projection triplanaire en coordonnées monde réelles (x, hauteur, progression de mission) pour le terrain et les structures, échelle cohérente par matériau, plus aucun glissement lié au défilement ni retournement d'orientation sur les pentes. UV attachées aux objets pour vaisseaux et boss, fondu vers les UV pendant la rotation de victoire. Atlas procédural léger conservé, qualité adaptative conservée.
 - **Musique encore plus moderne :** 808 saturées syncopées avec glissandos, basse reese désaccordée, kick punchy, caisse claire doublée d'un clap, charley en doubles-croches avec ouvertures en contretemps et rolls trap, sidechain plus profond et rapide, lead supersaw, arpèges gatés, silence pré-drop et montée de caisse claire avant le drop, tempos relevés. Identité héroïque conservée, aucun asset externe.
-- Marqueur **V2.9** visible au menu et dans le HUD à cette étape, mergée dans `main` après validation iPhone.
+- Marqueur **V2.9** visible au menu et dans le HUD, validation iPhone avant merge.
 
 ## Version 2.8 — musique modernisée
 
 - Production moderne, identité héroïque escadron conservée : sidechain léger sous le kick, basse synthé punchy avec sub et filtre d'attaque, drums trap et breakbeat dosés (rolls de charley, ghost notes, kick syncopé), arpèges synthwave en doubles-croches à haute intensité.
 - Pads larges enrichis en 7e et 9e, réverbération générée en code, écho pointé synchronisé au tempo, lead expressif avec vibrato et glissando en début de phrase, accords plaqués en contretemps.
 - Montées (risers) en fin de phrase, impacts et drops au début des phrases boss, couches dynamiques selon l'intensité, limiteur renforcé pour iPhone. Aucun asset externe, touche M et bouton SON du menu conservés, bandeau TEST / SON retiré en V3.3.
-- Marqueur **V2.8** visible au menu et dans le HUD à cette étape, mergée dans `main` après validation iPhone.
+- Marqueur **V2.8** visible au menu et dans le HUD, validation iPhone avant merge.
 
 ## Version 2.7 — finition production console
 
@@ -75,7 +84,7 @@ Shoot'em up spatial 3D arcade autonome, en un seul `index.html` WebGL, sans asse
 - **Boss distincts, phases 66 % et 33 %, point faible exposé, barre segmentée :** Mars tourelles destructibles puis cœur ; Europa noyau de glace qui se fissure et invoque des drones ; Lune anneau rotatif et tirs radiaux avec brèche ; Titan cônes lance-missiles à tête chercheuse lente ; Io trois modules orbitaux destructibles ; Encelade geysers télégraphiés qui masquent et repoussent.
 - **Niveau spatial original :** après Encelade, ceinture d'astéroïdes destructibles en gravité nulle, planète en fond, puis approche progressive guidée par balises cyan et tranchée d'une station orbitale géante, tourelles et cœur de station. La transition ceinture d'astéroïdes → tranchée est étalée et fondue (parois qui convergent, astéroïdes qui s'écartent, caméra, brouillard et musique qui glissent), sans apparition brusque. Aucun asset ni design copié d'une franchise existante. Accès rapide depuis l'accueil : **TEST : NIVEAU ESPACE**.
 - **Méga-boss final :** introduction théâtrale, alerte, obscurcissement, musique coupée puis montée, escadron radio, silhouette immense, nom affiché, quatre modules destructibles, attaques radiales, murs de tirs avec brèche, missiles lents, renforts, point faible et fanfare de victoire. Accès rapide : **TEST : BOSS FINAL**.
-- Marqueur **V2.6** visible au menu et dans le HUD. Mode enfant conservé ; mergée dans `main` après validation iPhone.
+- Marqueur **V2.6** visible au menu et dans le HUD. Mode enfant conservé, validation iPhone avant merge.
 
 ## Version 2.2 — textures 32 bits légères
 
@@ -178,7 +187,7 @@ Le profil du canyon varie progressivement entre les zones. Les éléments de dé
 - Le jeu tient dans un unique fichier `index.html`.
 - La syntaxe JavaScript a été vérifiée.
 - Les tests de rendu et de gameplay dans un navigateur n'ont pas pu être menés à leur terme dans l'environnement de test ; la jouabilité réelle doit être validée.
-- Dépôt public. Description, sujets et page GitHub : voir les réglages du dépôt, hors contenu versionné. GitHub Pages en ligne et sert `main` (version stable V3.8), voir en tête de ce README ; en cas d'ancien marqueur affiché, fermer l'ancien onglet et laisser le déploiement / le cache rattraper `main`.
+- Dépôt public. Description, sujets et page GitHub : voir les réglages du dépôt, hors contenu versionné. GitHub Pages activé mais encore en 404 au dernier contrôle, voir en tête de ce README.
 
 ## Attribution
 
@@ -188,7 +197,7 @@ Projet inspiré de l'univers de **[LOWLIGHT par Kevin Ngo](https://github.com/ke
 
 # English
 
-**LOWLIGHT — SQUADRON: Mission Mars** is a self-contained 3D arcade space shooter. Stable **V3.8** on `main`, merged on 26 December 2026 after Fred's iPhone validation, in this order: PR #13 V3.6 readable explosions and missile trails, PR #14 V3.7 lateral speed +50% / vertical +30%, PR #15 V3.8 lateral speed a further +25% / vertical +10% (cumulative ×1.875 lateral, ×1.43 vertical since V3.6), with this documentation updated in PR #15. Open `index.html` in a modern WebGL-enabled browser, or play at https://fff3347.github.io/SQUADRON-Mission-Mars/ and check the **V3.8 · VITESSE ENCORE +25/+10** marker. Arrow keys/WASD steer; Space shoots; Shift boosts; P pauses; M mutes; Escape returns to the menu.
+**LOWLIGHT — SQUADRON: Mission Mars** is a self-contained 3D arcade space shooter. Stable V2.9 on `main`; V3.3 wingmen-fire branch in draft PR, iPhone validation before merge. Open `index.html` in a modern WebGL-enabled browser. Arrow keys/WASD steer; Space shoots; Shift boosts; P pauses; M mutes; Escape returns to the menu. GitHub Pages was still returning 404 at last check despite being enabled, so use the PR's pinned test link.
 
 This is an independent fan-made derivative concept acknowledging Kevin Ngo's MIT-licensed LOWLIGHT project. Visual, audio, and gameplay testing is still required.
 
