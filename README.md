@@ -3,7 +3,7 @@
 Shoot'em up spatial 3D arcade autonome, en un seul `index.html` WebGL, sans asset externe : six mondes, une ceinture d'astéroïdes, une station orbitale, un méga-boss final et un escadron ami, **NOVA, ORION et VEGA**.
 
 - **Version stable : V2.9**, mergée dans `main` après validation iPhone de Fred.
-- **En cours : V3.9 — rôles d'escadron et surfaces des mondes par seed**, sur branche dédiée et PR brouillon depuis main V3.8, validation iPhone avant merge.
+- **En cours : V3.10 — rôles d'escadron et surfaces des mondes par seed**, sur branche dédiée et PR brouillon depuis main V3.8, validation iPhone avant merge.
 - **Jouer / tester :** ouvrir `index.html` dans un navigateur récent avec WebGL. Le lien de test iPhone de la branche en cours est épinglé sur le SHA exact dans la PR ; fermer l'ancien onglet avant de tester pour éviter le cache.
 - **GitHub Pages :** activé côté réglages, mais l'adresse `https://fff3347.github.io/SQUADRON-Mission-Mars/` répondait encore **404** au dernier contrôle du 25 décembre 2026, build coincé côté GitHub malgré un `index.html` racine correct. Tant que Pages ne répond pas, le lien épinglé de la PR reste la voie de test, et le lien SQUADRON du portail GAME-DOCK reste mort. C'est un réglage / état GitHub, pas un défaut du dépôt.
 
@@ -205,3 +205,10 @@ This is an independent fan-made derivative concept acknowledging Kevin Ngo's MIT
 ## V3.3 — identité des mondes
 
 Chaque mission a une signature visuelle et sonore originale : objet céleste, météo ambiante procédurale, repères signature, noms de zones propres, motif mélodique, ligne de basse et groove distincts, même production moderne. Aucun asset externe.
+
+
+## V3.10 — Bombe X + tonneaux gâchettes
+
+- Bombe nova : touche X clavier, bouton X manette Xbox 360, bouton BOMBE tactile. Stock 3, max 5, HUD ●●●, zone, efface les tirs ennemis, dégâts boss.
+- Tonneaux latéraux : gâchettes LT/RT manette, Q/E clavier, boutons ↺/↻ tactiles. Esquive latérale, invulnérabilité courte, retour à l'assiette.
+- Manette : A tir, B boost, X bombe, LT/RT tonneaux.
