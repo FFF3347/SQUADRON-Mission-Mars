@@ -2,19 +2,18 @@
 
 Shoot'em up spatial 3D arcade autonome, en un seul `index.html` WebGL, sans asset externe : six mondes, une ceinture d'astéroïdes, une station orbitale, un méga-boss final et un escadron ami, **NOVA, ORION et VEGA**.
 
-- **Version stable : V2.9**, mergée dans `main` après validation iPhone de Fred.
-- **En cours : V3.10 — rôles d'escadron et surfaces des mondes par seed**, sur branche dédiée et PR brouillon depuis main V3.8, validation iPhone avant merge.
+- **Version stable : V3.10 — rôles d'escadron, mondes seed, bombe X et tonneaux gâchettes**, fusionnée dans `main` le 27 décembre 2026 après validation de Fred (« Merge et publie »).
 - **Jouer / tester :** ouvrir `index.html` dans un navigateur récent avec WebGL. Le lien de test iPhone de la branche en cours est épinglé sur le SHA exact dans la PR ; fermer l'ancien onglet avant de tester pour éviter le cache.
 - **GitHub Pages :** activé côté réglages, mais l'adresse `https://fff3347.github.io/SQUADRON-Mission-Mars/` répondait encore **404** au dernier contrôle du 25 décembre 2026, build coincé côté GitHub malgré un `index.html` racine correct. Tant que Pages ne répond pas, le lien épinglé de la PR reste la voie de test, et le lien SQUADRON du portail GAME-DOCK reste mort. C'est un réglage / état GitHub, pas un défaut du dépôt.
 
-## Version 3.9 — rôles escadron + mondes seed (en cours, PR brouillon)
+## Version 3.9 — rôles escadron + mondes seed (fusionnée dans V3.10)
 
 - **NOVA · PORTEUR** : nacelle cargo visible sous le vaisseau, largue un power-up devant le joueur toutes les ~18 s (réparation si bouclier faible, sinon boost/tir triple en alternance), annonce radio.
 - **ORION · SOUTIEN** : feu de suppression plus rapide, priorité tourelles et renforts, marqueur vert au-dessus de sa cible.
 - **VEGA · RÉPARATEUR** : se rapproche quand le bouclier passe sous 70 %, faisceau de réparation vert, +2,2 bouclier/s, annonce radio. Rôles affichés au menu et dans les pastilles HUD.
 - **Surfaces des mondes par seed** (idée MapSynth du vivier, recréée) : un preset + une seed par monde, couleurs des tuiles de terrain variées de façon déterministe — strates de rouille Mars, failles Europa, régolithe Lune, dunes Titan, soufre Io, glace Encelade, roche Orbite. Zéro mémoire texture en plus, identité des mondes conservée.
 - **Feux d'artifice de victoire** (idée Amsterdam du vivier) pendant l'orbite 360°, désactivés si « Réduire les flashs ».
-- Vitesses V3.8, explosions V3.6, tourelles destructibles, clipping réduit, musique par monde et contrôles deux pouces inchangés. Badge **V3.9 · RÔLES ESCADRON + MONDES SEED** au menu, validation iPhone avant merge.
+- Vitesses V3.8, explosions V3.6, tourelles destructibles, clipping réduit, musique par monde et contrôles deux pouces inchangés. Badge **V3.10 · BOMBE X + TONNEAUX GÂCHETTES** au menu.
 
 ## Version 3.8 — déplacement encore plus vif (fusionnée)
 
