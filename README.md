@@ -3,8 +3,22 @@
 Shoot'em up spatial 3D arcade autonome, en un seul `index.html` WebGL, sans asset externe : six mondes, une ceinture d'astéroïdes, une station orbitale, un méga-boss final et un escadron ami, **NOVA, ORION et VEGA**.
 
 - **Version stable : V3.10 — rôles d'escadron, mondes seed, bombe X et tonneaux gâchettes**, fusionnée dans `main` le 27 décembre 2026 après validation de Fred (« Merge et publie »).
-- **Jouer / tester :** ouvrir `index.html` dans un navigateur récent avec WebGL. Le lien de test iPhone de la branche en cours est épinglé sur le SHA exact dans la PR ; fermer l'ancien onglet avant de tester pour éviter le cache.
+- **Jouer / tester :** ouvrir `index.html` dans un navigateur récent avec WebGL. Le lien de test en mobilité de la branche en cours est épinglé sur le SHA exact dans la PR ; fermer l'ancien onglet avant de tester pour éviter le cache.
 - **GitHub Pages :** activé côté réglages, mais l'adresse `https://fff3347.github.io/SQUADRON-Mission-Mars/` répondait encore **404** au dernier contrôle du 25 décembre 2026, build coincé côté GitHub malgré un `index.html` racine correct. Tant que Pages ne répond pas, le lien épinglé de la PR reste la voie de test, et le lien SQUADRON du portail GAME-DOCK reste mort. C'est un réglage / état GitHub, pas un défaut du dépôt.
+
+## Version 3.12 — bombe 3 s + tonneau net (en test, non fusionnée)
+
+- **Bombe nova en projectile** : lancée devant le vaisseau, elle file loin (environ 90 unités en 3 s, traînée et clignotement en fin de course) et n'explose qu'au bout de **3 s**, au point d'arrivée — fini l'explosion instantanée à courte portée. Dégâts de zone inchangés, centrés sur la détonation.
+- **Tonneaux revus** : rotation complète 360° monotone et lissée, échelle du vaisseau constante. La bulle d'invulnérabilité qui entourait le vaisseau pendant le tonneau (l'effet « gonflement ») ne s'affiche plus pendant la manœuvre ; l'invulnérabilité, elle, est conservée.
+- Mentions « En mobilité » / « Tactile » dans l'interface. Badge **V3.12 · BOMBE 3S + TONNEAU NET**. Aucune fusion sans validation de Fred en mobilité.
+
+## Version 3.11 — menu pause plein écran (en test, non fusionnée)
+
+- Pause plein écran sur scène figée (le temps de jeu, la distance et la qualité adaptative s’arrêtent tant que le menu est ouvert), voile flouté laissant voir la scène derrière.
+- Quatre onglets : **Mission** (bouclier, bombes, score, cibles, temps, boost, état NOVA / ORION / VEGA avec rôles), **Contrôles** (clavier, manette, tactile), **Réglages** (volumes musique/effets, qualité graphique, commandes manette/tactile, son global — enregistrés sur l’appareil, appliqués immédiatement), **Sortie** (recommencer la mission en cours, retour accueil).
+- Barre d’actions toujours visible en bas, **REPRENDRE** mis en avant. Ouverture/fermeture : bouton tactile Ⅱ, P, Échap ou Start manette ; LB/RB ou ←/→ changent d’onglet en pause, A/B reprennent.
+- Recommencer repart du début de la mission en cours avec le score du début de mission (avant : repartait de Mars). Qualité manuelle désormais respectée (l’adaptation automatique ne l’écrase plus). Badge **V3.11 · MENU PAUSE** visible en bas à gauche pendant le test.
+- Aucune fusion sans validation de Fred en mobilité.
 
 ## Version 3.9 — rôles escadron + mondes seed (fusionnée dans V3.10)
 
